@@ -136,7 +136,7 @@
             }
           ]
         },
-        "description.txt": "'Organizo tours con grupos pequeños para descubrir, mientras nos divertimos, detalles inéditos de la ciudad. Empezando con anécdotas curiosas, pero también de la historia oficial que trato de contar de una manera atractiva, para descubrir la evolución de la ciudad de Brescia y de su provincia.'",
+        "description.txt": "'¡Descubre Brescia conmigo! Organizo rutas para grupos pequeños en las que nos divertimos mientras desvelamos los secretos mejor guardados de la ciudad. Me encanta transformar la historia oficial en una narrativa apasionante, salpicada de curiosidades, para que comprendas de forma amena cómo ha evolucionado nuestra ciudad y su provincia a lo largo de los siglos.'",
         "dicembre.yaml": {
           "title": "Dicembre",
           "id": "collapseDec",
@@ -818,7 +818,7 @@
         },
         "Xgiornate14mar.yaml": {
           "id": "Xgiornate14mar",
-          "title": "Eccome come si sono svolte le X Giornate di Brescia!",
+          "title": "Ecco come si sono svolte le X Giornate di Brescia!",
           "title2": "Per calarsi nel periodo del Risorgimento e capire come si viveva tra cospirazioni, alleanze e tentativi di rivolte",
           "subtitles": [
             {
@@ -1785,8 +1785,8 @@
           "subtitles": [
             {
               "subtitle-id": "0",
-              "subtitle-title": "Itinerarios clásicos pero nada aburridos",
-              "subtitle-smallfont1": "Brescia, mi ciudad, se presta a diferentes tipos de visitas guiadas. Descubre conmigo los tours de medio día o de día completo. Itinerarios históricos entre el Castillo y el centro de la ciudad, visitas guiadas al Parque Arqueológico y al Museo de Santa Giulia."
+              "subtitle-title": "Clásicos, pero sorprendentes",
+              "subtitle-smallfont1": "Brescia, mi ciudad, es un escenario inagotable de historias por descubrir. Te invito a explorarla conmigo a través de itinerarios de medio día o jornada completa, diseñados para revelar su verdadera esencia. Desde la fuerza del Castillo y el encanto del centro histórico, hasta la magia del Parque Arqueológico y el Museo de Santa Giulia, mis visitas guiadas transforman el recorrido tradicional en una experiencia inolvidable."
             }
           ],
           "vlinks": []
@@ -1798,7 +1798,7 @@
           "id": "Parque Arqueológico",
           "title": "Brescia",
           "title2": "Visita al Parque Arqueológico de Brescia y Victoria Alada",
-          "subtitle": "El segundo estilo pompeyo mejor conservado del norte de Italia",
+          "subtitle": "El segundo estilo pompeyano mejor conservado del norte de Italia",
           "img-src": "brescia_it_parcoarcheologico.jpg",
           "img-alt": "Itinerari classici - Visita al Parque Arqueológico de Brescia y Victoria Alada - Maddalena Carnaghi - La mia guida di Brescia",
           "img-title": "Itinerari classici - Visita al Parque Arqueológico de Brescia y Victoria Alada - Maddalena Carnaghi - La mia guida di Brescia",
@@ -1806,7 +1806,7 @@
           "itinerary-type": "¡todos!",
           "itinerary-content": "Plaza Foro, Plaza Labus, Parque Arqueológico",
           "itinerary-description": "El Parque incluye una visita a la celda de un templo perfectamente conservado de la época republicana; el podio y el suelo del Templo de la época Flavia, la visita a la Victoria Alada, la visita al primitivo Museo Patrio y el teatro.",
-          "itinerary-monument": "¡Un auténtico viaje en el tiempo! Comienza con un video que nos transporta al pasado y, en 4 minutos, ilustra la evolución que ha tenido este lugar, que siempre ha sido considerado el centro sagrado de la ciudad, incluso antes de la llegada de los romanos. Visitamos una celda de un templo de la época republicana, un hallazgo verdaderamente excepcional para el norte de Italia y que demuestra la romanización muy temprana de la zona. A continuación, nos dirigimos a la sala, recientemente rediseñada por el artista - arquitecto Juan Navarro Baldeveg para realzar el tesoro que alberga: la Victoria Alada, una estatua romana es del siglo I d.C. en bronce, erigida como símbolo de la ciudad. Una obra de excepcional belleza, que provoca emociones indescriptibles y que nos permite contar la época Flavia, el culto a la Victoria y plantear la hipótesis de que fue colocada precisamente para celebrar la batalla que convirtió a Vespasiano en emperador. A continuación, pasamos al conocimiento del templo de época imperial, encargado por Vespasiano y su reconstrucción de los siglos XIX y XX. Terminamos con una visita al teatro, que ha salido a la luz en gran medida gracias a la campaña de excavación implementada en 2023.",
+          "itinerary-monument": "¡Un auténtico viaje en el tiempo! Nuestra experiencia comienza con una inmersión visual: un vídeo de cuatro minutos que nos transporta al pasado para comprender la evolución de este lugar, el corazón sagrado de Brescia desde mucho antes de la llegada de los romanos. Iniciamos el recorrido visitando la celda de un templo de la época republicana, un hallazgo excepcional en el norte de Italia que atestigua la temprana romanización de la zona. A continuación, nos dirigiremos al espacio recientemente rediseñado por el prestigioso arquitecto Juan Navarro Baldeweg, un escenario creado específicamente para realzar nuestra joya más preciada: la Victoria Alada. Esta escultura de bronce del siglo I d.C. es el símbolo de la ciudad y una obra de una belleza que emociona. Su presencia nos permite descubrir la época Flavia y el culto a la Victoria, planteando la fascinante hipótesis de que fue erigida para celebrar la batalla que convirtió a Vespasiano en emperador. Completaremos el recorrido con el imponente Templo Capitolino de época imperial y su reconstrucción histórica de los siglos XIX y XX, para finalizar en el Teatro Romano, cuya grandiosidad ha salido a la luz recientemente gracias a las importantes campañas de excavación de 2023.",
           "itinerary-warning": "¡Reserva! Para preservar el espléndido estado de conservación del sitio, ingresamos en grupos contingentes cada veinte minutos. Por lo tanto, es bueno reservar, incluso para el guía (que tiene un boleto gratis pero debe ser contado) en el siguiente enlace -->",
           "itinerary-warning-link": "https://www.ticketlandia.com/m/fondazione-brescia-musei",
           "itinerary-warning-link-text": "Ticket Fondazione Brescia Musei",
@@ -1817,14 +1817,14 @@
           "soloid": "plazas",
           "title": "Brescia",
           "title2": "Visita a las plazas de las ciudad",
-          "subtitle": "Dos mil años y no sentirlos",
+          "subtitle": "Dos mil años de historia... ¡y qué bien llevados!",
           "img-src": "brescia_it_piazze.jpg",
           "img-alt": "Itinerarios clásicos - Visita a las plazas de la ciudad - Maddalena Carnaghi - La mia guida di Brescia",
           "img-title": "Itinerarios clásicos - Visita a las plazas de la ciudad - Maddalena Carnaghi - La mia guida di Brescia",
           "itinerary-duration": "2 horas",
           "itinerary-type": "para todos",
           "itinerary-content": "Plaza Foro, Plaza Paolo VI, Plaza Loggia y Plaza Vittoria",
-          "itinerary-description": "El gran historiador del arte, Philippe Daverio, dijo que caminar por Brescia significa sumergirse en la historia y tener la oportunidad de reconocer las capas del tiempo y los cambios de estilo. Aquí, en un agradable y corto paseo, se puede ver la estructura ortogonal romana de la ciudad y su corazón, el Foro. Seguimos sumergiéndonos en la Baja Edad Media pasando por la Torre de Hércules, la iglesia de San Marcos para llegar al impresionante Broletto, centro neurálgico de la ciudad en la Edad Media. En la plaza, los otros edificios representativos medievales eran las antiguas catedrales, de las cuales aún es visible el templo dedicado a Santa Maria Maggiore. Es una iglesia extraordinaria, una verdadera joya románica que nunca ha sido suficientemente valorada. Al entrar en la iglesia, te recibe la escultura más bella de principios del siglo XIV, la tumba de Berardo Maggi, y te envuelve un volumen enorme e inesperado: la iglesia mide 36 metros de diámetro y hoy representa un unicum en Italia. Las sorpresas que ofrece este lugar encantado no han terminado... ¡Pero no puedo decírtelas todas ahora! Luego continuamos hacia la plaza fuertemente deseada por los venecianos en la segunda mitad del siglo XV. ¡Es una hermosa plaza renacentista! ¡Casi como estar en Venecia! Los primeros en dar la bienvenida a la plaza son los dos autómatas que están en el reloj, llamados Tone y Batista por los brescianos. Continuamos descubriendo todos los elementos del Renacimiento veneciano y luego pasamos al Monumento dedicado a las X jornadas de Resistencia de Brescia bajo la ocupación austriaca y el Monumento dedicado a los caídos tras la explosión de la bomba en la plaza el 28 de mayo de 1974. Luego se pasa cerca del primer museo lapidario al aire libre de Italia y se cruza una hermosa logia que conduce a la Piazza Vittoria. Plaza construida entre 1929 y 1932, tras el destripamiento del antiguo barrio medieval de los pescaderos. Es una plaza de principios del '900 con todos los edificios más representativos: la oficina de correos, el seguro, el banco y también alberga el primer rascacielos de hormigón armado de Italia.",
+          "itinerary-description": "Como decía el gran historiador del arte Philippe Daverio, caminar por Brescia es sumergirse en una lección de historia viva, donde las épocas se superponen ante nuestros ojos. En un agradable paseo, descubriremos la Brescia romana a través de su estructura ortogonal y el imponente Foro, corazón de la antigua Brixia. Nuestro viaje continúa hacia la Baja Edad Media, recorriendo la Torre de Hércules hasta llegar al Broletto, el centro del poder civil medieval. Presidiendo la plaza, encontramos el Duomo Vecchio (o Rotonda), una joya románica única en Italia por su planta circular de 36 metros de diámetro. En su interior, nos recibe la magistral tumba de Berardo Maggi y un espacio arquitectónico que corta la respiración. Nuestro viaje continúa hacia la Baja Edad Media, recorriendo la Torre de Hércules hasta llegar al Broletto, el centro del poder civil medieval. Presidiendo la plaza, encontramos el Duomo Vecchio (o Rotonda), una joya románica única en Italia por su planta circular de 36 metros de diámetro. En su interior, nos recibe la magistral tumba de Berardo Maggi y un espacio arquitectónico que corta la respiración. La elegancia del Renacimiento veneciano nos espera en la Piazza della Loggia. Aquí, los autómatas del reloj, conocidos cariñosamente como Tone y Batista, marcan las horas en un entorno que evoca la belleza de Venecia. Pero la plaza también es memoria: allí rendiremos homenaje a los caídos de la masacre de 1974 y recordaremos la resistencia de las Diez Jornadas de Brescia. Finalmente, cruzaremos hacia la Piazza della Vittoria. Construida entre 1929 y 1932 sobre el antiguo barrio medieval, es un ejemplo fascinante de la arquitectura racionalista de principios del siglo XX, albergando el que fue el primer rascacielos de hormigón armado de Italia. Brescia es una caja de sorpresas... ¡las restantes, te las contaré en persona!",
           "itinerary-monument": "Parque Arqueológico de la antigua Brixia que incluye el podio del Templo de la época imperial y el Teatro (en los días y horarios en los que el museo está abierto, la visita a estos espacios es gratuita), la columna restante del antiguo Foro (y, si tienes tiempo, la Basílica); El Broletto y el Duomo Vecchio (de acuerdo con el horario de apertura de la iglesia se puede visitar el interior; se paga solo si el grupo es de más de 15 personas) y el Duomo Nuovo; El Palazzo della Loggia, el Monte di Pietà, Las prisiones, El Monumento a la Bella Italia, El reloj y el Memorial de Guerra en la Piazza della Loggia; Piazza della Vittoria con una vista general.",
           "itinerary-link": "mailto:lamiaguidadibrescia@proton.me?subject=Prenota_Brescia-Visita_alle_piazze della_città",
           "itinerary-link-text": "Reserva Brescia - Visita a las plazas de la ciudad"
@@ -1833,14 +1833,14 @@
           "id": "santagiulia",
           "title": "Brescia",
           "title2": "Visita al Museo de Santa Giulia",
-          "subtitle": "Un sorprendente cofre del tesoro que permite entrar en domus romanas perfectamente conservadas, atravesar una iglesia lombarda, pasear en el medio de un coro con frescos renacentistas en el interior de un monasterio benedictino que alberga un tesoro",
+          "subtitle": "Un viaje en el tiempo en el Museo de Santa Giulia",
           "img-src": "brescia_it_santagiulia.jpg",
           "img-alt": "Itinerarios clásicos - Visita al Museo de Santa Giulia - Maddalena Carnaghi - La mia guida di Brescia",
           "img-title": "Itinerarios clásicos - Visita al Museo de Santa Giulia - Maddalena Carnaghi - La mia guida di Brescia",
           "itinerary-duration": "1 hora y media, 2 horas",
           "itinerary-type": "¡todos!",
           "itinerary-content": "los hallazgos más significativos contenidos en el Museo de la Ciudad. Imprescindibles: los bronces, las Domus dell'Ortaglia, la iglesia de San Salvatore y su cripta, el Coro de las Monjas y Santa María en Solario",
-          "itinerary-description": "Normalmente, cuando se piensa en un museo, se visualiza un contenedor de obras únicas, hermosas e importantes. El nuestro es mucho más: es un monasterio encargado por la esposa del último rey lombardo, Desiderio, en el siglo VIII. Y se ha conservado como monasterio a lo largo del tiempo, ampliándose por ejemplo con una capilla del siglo XII, Santa María in Solario, que  alberga el tesoro del Monasterio y, a finales del siglo XV, un Coro para las Monjas pintado en los años treinta del siglo siguiente. Excavando el huerto de las monjas, encontraron algunas domus romanas que están muy bien conservadas también en lo que respecta a las paredes. El Museo de Santa Giulia forma parte del patrimonio de la Unesco, cubre más de 14.000 metros cuadrados y presenta 12.000 obras desde la prehistoria hasta el Renacimiento.",
+          "itinerary-description": "Déjate sorprender por un auténtico cofre del tesoro donde los siglos se entrelazan. En Santa Giulia, la historia no se lee, se recorre: desde la intimidad de las domus romanas perfectamente preservadas hasta la mística arquitectura de una iglesia lombarda. Podrás caminar entre los frescos renacentistas de un coro monástico y descubrir los secretos de un antiguo monasterio benedictino que custodia tesoros de incalculable valor.",
           "itinerary-warning": "La reserva al Museo es recomendable, pero necesaria para grupos en el siguiente enlace:",
           "itinerary-warning-link": "https://www.ticketlandia.com/m/fondazione-brescia-musei",
           "itinerary-warning-link-text": "Ticket Fondazione Brescia Musei",
@@ -1858,8 +1858,7 @@
           "title2": "inspirados en programas ministeriales escolares.",
           "subtitles": [
             {
-              "subtitle-smallfont1": "Siendo una profesora, creo que tengo el enfoque perfecto",
-              "subtitle-smallfont2": "para acompañar a estudiantes de todos los niveles de escuelas",
+              "subtitle-smallfont1": "Como docente, cuento con las herramientas pedagógicas idóneas para acompañar a alumnos de todos los niveles educativos. Mi enfoque no se limita a transmitir datos, sino a adaptar el discurso histórico de forma didáctica y estimulante, convirtiendo la visita en una extensión del aula donde el patrimonio de Brescia cobra vida para los estudiantes.",
               "subtitle-mail-link": "mailto:lamiaguidadibrescia@proton.me?subject=Prenota_itinerari_didattici",
               "subtitle-mail-link-text": "Reserva - Itinerarios educativos"
             }
@@ -2224,7 +2223,7 @@
           "title2": null,
           "subtitles": [
             {
-              "subtitle-smallfont1": "¿Quieres ser guiado en el descubrimiento de la ciudad, las colecciones, los monumentos o mirar lo que ya conoces con otros ojos?"
+              "subtitle-smallfont1": "¿Quieres descubrir los secretos de la ciudad o volver a ver sus monumentos de siempre con otros ojos? Te acompaño a explorar las colecciones y rincones de Brescia de una forma única."
             }
           ]
         },
@@ -2402,7 +2401,7 @@
               "event-header2": "ore 10:00",
               "event-header3": "",
               "event-header4": "",
-              "event-text": "Per chi si reca spesso in castello ma vorrebbe conoscere meglio la sua storia e la sua evoluzione e scoprire quella maledetta strada del Soccorso che per ben 2 volte ha portato i bresciani al massacro. Ricorrono in questi giorni le X Giornate di Brescia (23 marzo, 1 aprile 1849).",
+              "event-text": "Per chi si reca spesso in castello ma vorrebbe conoscere meglio la sua storia e la sua evoluzione e scoprire quella maledetta strada del Soccorso che per ben 2 volte ha portato i bresciani al massacro.",
               "event-link": "mailto:lamiaguidadibrescia@proton.me?subject=Scopriamo_il_castello",
               "event-link-text": "Contattami per saperne di più"
             }
@@ -3095,7 +3094,7 @@
         "Resistenza18apr.yaml": {
           "id": "Resistenza18apr",
           "title": "Gli anni tra il 1943 e il 1945 vissuti a Brescia",
-          "title2": "Come si muovevano i partigiani e le partigiane in città, tra i luoghi di potere della RSI",
+          "title2": "Come si muovevano i partigiani e le partigiane in città tra i luoghi di potere della RSI",
           "subtitles": [
             {
               "subtitle-title": "Un nuovo tour in grado di rievocare come si viveva nel periodo della Resistenza: tra i nascondigli dei partigiani, i percorsi delle staffette, i luoghi delle torture e dei processi sommari, dell'arruolamento delle S.S. e le grandi storie di coloro che hanno liberato l'Italia dal Nazifascismo",
@@ -3134,7 +3133,7 @@
         },
         "Xgiornate14mar.yaml": {
           "id": "Xgiornate14mar",
-          "title": "Eccome come si sono svolte le X Giornate di Brescia!",
+          "title": "Ecco come si sono svolte le X Giornate di Brescia!",
           "title2": "Per calarsi nel periodo del Risorgimento e capire come si viveva tra cospirazioni, alleanze e tentativi di rivolte",
           "subtitles": [
             {
@@ -3746,7 +3745,7 @@
             },
             {
               "subtitle-id": "3",
-              "subtitle-title": "e se vuoi lasciami una recensione su google",
+              "subtitle-title": "e, se vuoi, lasciami una recensione su google",
               "subtitle-smallfont1": "<a class=\"text-reset text-decoration-none\" href=\"https://g.co/kgs/8CbmjNv\" target=\"_blank\" rel=\"noopener noreferrer\"><i class=\"px-3 fa-brands fa-google\"></i>\"Un percorso tra le vie di Brescia, un tuffo nella storia e nelle storie d'amore e di passioni travolgenti! Maddalena è una guida preparata e competente e il suo plus è il taglio squisitamente ironico che sa dare alla narrazione! Un' ora e mezza, o poco più, piacevole e avvincente! Bravissima...\"</a>"
             },
             {
@@ -3811,7 +3810,7 @@
             },
             {
               "subtitle-id": "2",
-              "subtitle-title": "Eccome come si sono svolte le X Giornate di Brescia!",
+              "subtitle-title": "Ecco come si sono svolte le X Giornate di Brescia!",
               "subtitle-link": "evidenza#Xgiornate14mar",
               "subtitle-link-text": "per saperne di più",
               "subtitle-smallfont1": "Sabato 14 marzo ore 15:00"
