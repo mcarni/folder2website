@@ -586,27 +586,27 @@
           "subtitles": [
             {
               "subtitle-id": "1",
-              "subtitle-title": "El barrio Carmine",
+              "subtitle-title": "El Barrio del Carmine:",
               "subtitle-video": "https://www.youtube.com/embed/DKBG_fWxU_g",
-              "subtitle-smallfont1": "Un rincón realmente sorprendente, que nos permite evocar cómo vivía la gente en el pasado"
+              "subtitle-smallfont1": "Un rincón sorprendente que te transportará al pasado para mostrarte la auténtica vida bresciana."
             },
             {
               "subtitle-id": "2",
               "subtitle-title": "La Strada del Soccorso",
               "subtitle-video": "https://www.youtube.com/embed/X7tsP5tpUFM",
-              "subtitle-smallfont1": "Para conocer el hermoso camino que, por desgracia, llevó a nuestra ciudad a capitular dos veces..."
+              "subtitle-smallfont1": "Descubre el hermoso –y fatal– pasadizo secreto que forzó la rendición de nuestra ciudad por partida doble."
             },
             {
               "subtitle-id": "3",
               "subtitle-title": "Las murallas de la ciudad",
               "subtitle-video": "https://www.youtube.com/embed/PqojzoJZAXw",
-              "subtitle-smallfont1": "Para entender cómo era la fisonomía de la ciudad en la época romana y cómo se ha transformado con el tiempo"
+              "subtitle-smallfont1": "¿Cómo era la ciudad en la época romana? Entiende su fisionomía y su espectacular evolución arquitectónica."
             },
             {
               "subtitle-id": "4",
               "subtitle-title": "La Fuente di Mompiano",
               "subtitle-video": "https://www.youtube.com/embed/ddt5DhuLfvc",
-              "subtitle-smallfont1": "Una joya poco conocida cuya historia está entrelazada con la evolución de nuestra ciudad"
+              "subtitle-smallfont1": "Un secreto bajo tierra. Explora esta joya poco conocida cuya historia es vital para entender la ciudad."
             }
           ]
         },
@@ -633,11 +633,11 @@
         },
         "2mila15mar.yaml": {
           "id": "2mila15mar",
-          "title": "Duemila anni di storia e non sentirli",
-          "title2": "Visita guidata tra le Piazze di Brescia, passando per il Corridoio Unesco nel Monastero di Santa Giulia e sul podio del Tempio Capitolino, visitando il Duomo Vecchio per poi proseguire con il Duomo Nuovo, il Broletto, Piazza Loggia e, per concludere, Piazza Vittoria.",
+          "title": "Dos mil años de historia... ¡y qué bien llevados!",
+          "title2": "El itinerario: Un viaje en el tiempo que arranca en la época romana y nos lleva hasta el año 1932, recorriendo los lugares más emblemáticos de Brescia: El legado romano y medieval: Pasearemos por el Corredor de la UNESCO en el Monasterio de Santa Giulia y subiremos al podio del impresionante Templo Capitolino. El corazón religioso: Contrastaremos la majestuosidad del Duomo Vecchio (Catedral Vieja) y el Duomo Nuovo (Catedral Nueva), junto al histórico palacio del Broletto. La elegancia de sus plazas: Disfrutaremos de la belleza renacentista de Piazza Loggia y concluiremos el recorrido en la monumental Piazza Vittoria.",
           "subtitles": [
             {
-              "subtitle-title": "Tanti aneddoti curiosi per scoprire la nostra città: si parte dal periodo romano e si arriva al 1932!",
+              "subtitle-title": "La experiencia: Un recorrido salpicado de anécdotas curiosas y secretos locales para descubrir el verdadero carácter de la ciudad.",
               "subtitle-when": "Il percorso inizia domenica 15 marzo ore 10:30",
               "subtitle-mail-link": "mailto:lamiaguidadibrescia@proton.me?subject=Due_mila_anni",
               "subtitle-mail-link-text": "Contattami per saperne di più"
@@ -778,11 +778,11 @@
         },
         "Resistenza18apr.yaml": {
           "id": "Resistenza18apr",
-          "title": "Gli anni tra il 1943 e il 1945 vissuti a Brescia",
-          "title2": "Come si muovevano i partigiani e le partigiane in città, tra i luoghi di potere della RSI",
+          "title": "Brescia en guerra: Los años de la Resistencia (1943-1945)",
+          "title2": "La vida bajo la ocupación: Un viaje en el tiempo para comprender cómo se movían los partisanos y las partisanas por la ciudad, esquivando los centros de poder de la República Social Italiana (RSI). Rutas clandestinas: Caminaremos entre los escondites secretos de la resistencia y los peligrosos trayectos que recorrían las staffette (las mensajeras de la Resistencia). Lugares de memoria: Visitaremos los escenarios reales de las torturas, los juicios sumarios y los cuarteles de alistamiento de las SS.",
           "subtitles": [
             {
-              "subtitle-title": "Un nuovo tour in grado di rievocare come si viveva nel periodo della Resistenza: tra i nascondigli dei partigiani, i percorsi delle staffette, i luoghi delle torture e dei processi sommari, dell'arruolamento delle S.S. e le grandi storie di coloro che hanno liberato l'Italia dal Nazifascismo",
+              "subtitle-title": "Grandes historias de libertad: Recordaremos las heroicas vivencias de aquellos hombres y mujeres que lucharon para liberar a Italia del nazifascismo.",
               "subtitle-smallfont1": "<p>In collaborazione con :</p> <a class=\"text-reset text-decoration-none\" href=\"https://www.centrosanclemente.it/livello-unico/visita-guidata-storia-brescia-le-x-giornate.html\" target=\"_blank\" rel=\"noopener noreferrer\"><img src=\"/images/logo-centrosanclemente-h50.png\" alt=\"Centro San Clemente Link\"></a>",
               "subtitle-when": "Sabato 18 aprile ore 15:00.",
               "subtitle-mail-link": "mailto:lamiaguidadibrescia@proton.me?subject=Carmine",
@@ -792,11 +792,11 @@
         },
         "Sirmione13mar.yaml": {
           "id": "Sirmione13mar",
-          "title": "Sirmione al tramonto",
-          "title2": "la penisola da riscoprire con una visita guidata in barca e tra le viuzze sul far della sera",
+          "title": "La experiencia: Redescubre la península más famosa del lago con una visita guiada que combina la magia de un paseo en barco y el encanto de sus callejuelas al caer la tarde.",
+          "title2": "Perspectiva única: El majestuoso Castillo Scaligero y las murallas de protección vistos desde el agua.",
           "subtitles": [
             {
-              "subtitle-title": "Il castello scaligero visto dall'acqua, le mura di protezione, le bolle dell'acqua termale, la casa di Maria Callas e le Grotte di Catullo da un punto di vista inedito",
+              "subtitle-title": "Secretos de la naturaleza: El sorprendente fenómeno de las burbujas de la fuente termal hirviente. Historia y glamour: La elegancia de la villa que fue el hogar de la diva Maria Callas. Arqueología desde el lago: Las impresionantes Grotte di Catullo desde un punto de vista inédito y espectacular bajo la luz del ocaso.",
               "subtitle-when": "Venerdì 13 marzo ore 18:00",
               "subtitle-mail-link": "mailto:lamiaguidadibrescia@proton.me?subject=Sirmione_al_tramonto",
               "subtitle-mail-link-text": "Contattami per saperne di più"
@@ -818,11 +818,11 @@
         },
         "Xgiornate14mar.yaml": {
           "id": "Xgiornate14mar",
-          "title": "Ecco come si sono svolte le X Giornate di Brescia!",
-          "title2": "Per calarsi nel periodo del Risorgimento e capire come si viveva tra cospirazioni, alleanze e tentativi di rivolte",
+          "title": "¡Así se vivieron las Diez Jornadas de Brescia!",
+          "title2": "Inmersión en el Risorgimento: Un viaje en el tiempo para comprender cómo se vivía en una época marcada por las conspiraciones, las alianzas secretas y los intentos de revolución.",
           "subtitles": [
             {
-              "subtitle-title": "Le X Giornate attraverso il racconto di chi le ha vissute, i momenti salienti e i personaggi più significativi",
+              "subtitle-title": "Historia en primera persona: Reviviremos las Diez Jornadas a través de los relatos reales de quienes las protagonizaron y sufrieron en primera línea. Momentos y héroes claves: Analizaremos los episodios más cruciales de la revuelta y conoceremos a los personajes más significativos de la resistencia bresciana.",
               "subtitle-smallfont1": "<p>In collaborazione con :</p> <a class=\"text-reset text-decoration-none\" href=\"https://www.centrosanclemente.it/livello-unico/visita-guidata-storia-brescia-le-x-giornate.html\" target=\"_blank\" rel=\"noopener noreferrer\"><img src=\"/images/logo-centrosanclemente-h50.png\" alt=\"Centro San Clemente Link\"></a>",
               "subtitle-when": "Sabato 14 marzo ore 15:00",
               "subtitle-mail-link": "mailto:lamiaguidadibrescia@proton.me?subject=X_Giornate",
@@ -891,11 +891,11 @@
         },
         "carmine19apr.yaml": {
           "id": "carmine19apr",
-          "title": "Il Quartiere del Carmine come non lo avete mai visto",
-          "title2": "Per conoscere l'evoluzione del Quartiere: da quando, nel Medioevo, era la zona produttiva della città .....fino dall'oggi",
+          "title": "Secretos y esencia del Barrio del Carmine, uno de los lugares con más personalidad de Brescia.",
+          "title2": "Del taller a la vanguardia: Un viaje por la evolución de la zona; desde sus orígenes en la Edad Media como el corazón industrial y productivo de Brescia, hasta su vibrante realidad actual. Identidad única: Un recorrido diseñado para desvelar los secretos, leyendas y la historia de los canales ocultos que dieron forma al barrio.",
           "subtitles": [
             {
-              "subtitle-title": "Un nuovo tour per raccontare l'origine del Carmine e valorizzare le sue peculiarità che, una volta scoperte, non possono che farvi perdutamente innamorare della sua unicità.",
+              "subtitle-title": "Amor a primera vista: Descubriremos esas peculiaridades y rincones escondidos que, una vez que los conoces, hacen que te enamores perdidamente de su autenticidad.",
               "subtitle-when": "Domenica 19 aprile ore 10:00.",
               "subtitle-mail-link": "mailto:lamiaguidadibrescia@proton.me?subject=Carmine",
               "subtitle-mail-link-text": "Contattami per saperne di più"
@@ -943,11 +943,11 @@
         },
         "castello7mar.yaml": {
           "id": "castello7mar",
-          "title": "All'attacco! Il castello di Brescia dalla Strada del soccorso",
-          "title2": "Per comprendere, attraverso l'evoluzione del castello e le sue strutture di difesa, anche la storia della nostra città",
+          "title": "¡Al ataque! El Castillo de Brescia desde la Ruta del Socorro (Strada del Soccorso)",
+          "title2": "Historia viva: Un viaje a través de la evolución de la fortaleza y sus imponentes estructuras de defensa para comprender los secretos y el pasado de la ciudad.",
           "subtitles": [
             {
-              "subtitle-title": "Per scoprire tutto quello che c'è da sapere sul castello e sui due assedi che Brescia ha subito.",
+              "subtitle-title": "Secretos militares: Todo lo que necesitas saber sobre los dos grandes asedios históricos que marcaron el destino de Brescia. Un acceso legendario: Recorreremos la mítica Strada del Soccorso, la vía de escape y auxilio oculta en las murallas del castillo.",
               "subtitle-when": "Sabato 7 marzo ore 14:45",
               "subtitle-mail-link": "mailto:lamiaguidadibrescia@proton.me?subject=Castello_di_Brescia",
               "subtitle-mail-link-text": "Contattami per saperne di più"
@@ -1026,7 +1026,7 @@
             }
           ]
         },
-        "tabTitle": "Itinerari in evidenza - Maddalena Carnaghi - La mia guida di Brescia",
+        "tabTitle": "'Itinerari in evidenza - Maddalena Carnaghi - La mia guida di Brescia'",
         "tiporto16.yaml": {
           "id": "tiporto17",
           "title": "Ti porto a Brescia!",
@@ -1456,7 +1456,7 @@
         "dascoprire.yaml": {
           "title": "Brescia da scoprire",
           "id": "bresciadascoprire",
-          "title2": "<em>Una serie di video per conoscere particolari inediti della nostra bellissima città</em>",
+          "title2": "<em>Una colección de vídeos para descubrir Brescia</em>",
           "subtitles": [
             {
               "subtitle-id": "1",
@@ -1476,42 +1476,42 @@
           "subtitles": [
             {
               "subtitle-id": "0",
-              "subtitle-title": "All'attacco! Il castello di Brescia dalla Strada del soccorso",
+              "subtitle-title": "¡Al ataque! El Castillo de Brescia desde la Ruta del Socorro (Strada del Soccorso)",
               "subtitle-link": "evidenza#castello7mar",
               "subtitle-link-text": "per saperne di più",
               "subtitle-smallfont1": "Sabato 7 marzo ore 14:45"
             },
             {
               "subtitle-id": "1",
-              "subtitle-title": "Sirmione al tramonto",
+              "subtitle-title": "La experiencia: Redescubre la península más famosa del lago con una visita guiada que combina la magia de un paseo en barco y el encanto de sus callejuelas al caer la tarde.",
               "subtitle-link": "evidenza#Sirmione13mar",
               "subtitle-link-text": "per saperne di più",
               "subtitle-smallfont1": "Venerdì 13 marzo ore 18:00"
             },
             {
               "subtitle-id": "2",
-              "subtitle-title": "Eccome come si sono svolte le X Giornate di Brescia!",
+              "subtitle-title": "¡Así se vivieron las Diez Jornadas de Brescia!",
               "subtitle-link": "evidenza#Xgiornate14mar",
               "subtitle-link-text": "per saperne di più",
               "subtitle-smallfont1": "Sabato 14 marzo ore 15:00"
             },
             {
               "subtitle-id": "3",
-              "subtitle-title": "Duemila anni di storia e non sentirli",
+              "subtitle-title": "Dos mil años de historia... ¡y qué bien llevados!",
               "subtitle-link": "evidenza#2mila15mar",
               "subtitle-link-text": "per saperne di più",
               "subtitle-smallfont1": "Domenica 15 marzo ore 10:30"
             },
             {
               "subtitle-id": "4",
-              "subtitle-title": "Come si viveva a Brescia tra il 1943 e il 1945",
+              "subtitle-title": "Brescia en guerra: Los años de la Resistencia (1943-1945)",
               "subtitle-link": "evidenza#Resistenza18apr",
               "subtitle-link-text": "per saperne di più",
               "subtitle-smallfont1": "Sabato 18 aprile ore 15:00"
             },
             {
               "subtitle-id": "5",
-              "subtitle-title": "Il Carmine è un quartiere sorprendente: scopriamolo insieme!",
+              "subtitle-title": "Secretos y esencia del Barrio del Carmine, uno de los lugares con más personalidad de Brescia.",
               "subtitle-link": "evidenza#carmine19apr",
               "subtitle-link-text": "per saperne di più",
               "subtitle-smallfont1": "Domenica 19 aprile ore 10:00"
@@ -1704,13 +1704,13 @@
           "subtitles": [
             {
               "subtitle-id": "0",
-              "subtitle-smallfont-azzurrino": "<strong>Regala un cupón para mis visitas guiadas</strong>",
-              "subtitle-smallfont1": "El cupón mínimo corresponde a la participación en dos tours 18 euros (9 euros + 9 euros), pero también puedes regalar una visita exclusiva ¡Hablamolo!"
+              "subtitle-smallfont-azzurrino": "<strong>Regala cultura: Cupones para mis visitas guiadas</strong>",
+              "subtitle-smallfont1": "¿Cómo funciona? Cupón básico (18 €): Válido para la participación de una persona en dos tours a elegir (o para dos personas en un mismo tour). [Precio base: 9 € por tour]. Cupón exclusivo: Si buscas un detalle único, también puedes regalar una visita guiada privada y exclusiva. ¡Escríbeme! Cuéntame tu idea y preparemos juntos el regalo perfecto."
             },
             {
               "subtitle-id": "1",
               "subtitle-smallfont-azzurrino": "<strong>¡Elige el itinerario ylisto!</strong>",
-              "subtitle-smallfont1": "Haz clic en el enlace de abajo y elige el itinerario que mejor se adapta a ti o a la persona a quien lo quieres regalar"
+              "subtitle-smallfont1": "Descubre todas las opciones disponibles haciendo clic en el enlace de abajo. Encuentra el itinerario perfecto para ti o sorprende a alguien especial con un regalo inolvidable. Al final, en contactos: ¡Escríbeme!"
             }
           ],
           "vlinks": [
@@ -1805,9 +1805,9 @@
           "itinerary-duration": "1 hora",
           "itinerary-type": "¡todos!",
           "itinerary-content": "Plaza Foro, Plaza Labus, Parque Arqueológico",
-          "itinerary-description": "El Parque incluye una visita a la celda de un templo perfectamente conservado de la época republicana; el podio y el suelo del Templo de la época Flavia, la visita a la Victoria Alada, la visita al primitivo Museo Patrio y el teatro.",
+          "itinerary-description": "El Parque Arqueológico incluye la visita a la celda del templo republicano (con sus pinturas originales), el podio y los suelos del Templo Capitolino (época Flavia), la renovada sala de la Victoria Alada, el antiguo Museo Patrio y el Teatro Romano.",
           "itinerary-monument": "¡Un auténtico viaje en el tiempo! Nuestra experiencia comienza con una inmersión visual: un vídeo de cuatro minutos que nos transporta al pasado para comprender la evolución de este lugar, el corazón sagrado de Brescia desde mucho antes de la llegada de los romanos. Iniciamos el recorrido visitando la celda de un templo de la época republicana, un hallazgo excepcional en el norte de Italia que atestigua la temprana romanización de la zona. A continuación, nos dirigiremos al espacio recientemente rediseñado por el prestigioso arquitecto Juan Navarro Baldeweg, un escenario creado específicamente para realzar nuestra joya más preciada: la Victoria Alada. Esta escultura de bronce del siglo I d.C. es el símbolo de la ciudad y una obra de una belleza que emociona. Su presencia nos permite descubrir la época Flavia y el culto a la Victoria, planteando la fascinante hipótesis de que fue erigida para celebrar la batalla que convirtió a Vespasiano en emperador. Completaremos el recorrido con el imponente Templo Capitolino de época imperial y su reconstrucción histórica de los siglos XIX y XX, para finalizar en el Teatro Romano, cuya grandiosidad ha salido a la luz recientemente gracias a las importantes campañas de excavación de 2023.",
-          "itinerary-warning": "¡Reserva! Para preservar el espléndido estado de conservación del sitio, ingresamos en grupos contingentes cada veinte minutos. Por lo tanto, es bueno reservar, incluso para el guía (que tiene un boleto gratis pero debe ser contado) en el siguiente enlace -->",
+          "itinerary-warning": "Para garantizar la conservación de este patrimonio, el acceso se realiza en grupos reducidos cada veinte minutos. Por ello, es imprescindible reservar con antelación, incluyendo la entrada gratuita del guía para el cómputo total de personas. Puede gestionar sus pases aquí: ",
           "itinerary-warning-link": "https://www.ticketlandia.com/m/fondazione-brescia-musei",
           "itinerary-warning-link-text": "Ticket Fondazione Brescia Musei",
           "itinerary-link": "mailto:lamiaguidadibrescia@proton.me?subject=Prenota_Brescia-Visita_al_Parco_Archeologico_di_Brixia_e_Vittoria_Alata",
@@ -1824,8 +1824,8 @@
           "itinerary-duration": "2 horas",
           "itinerary-type": "para todos",
           "itinerary-content": "Plaza Foro, Plaza Paolo VI, Plaza Loggia y Plaza Vittoria",
-          "itinerary-description": "Como decía el gran historiador del arte Philippe Daverio, caminar por Brescia es sumergirse en una lección de historia viva, donde las épocas se superponen ante nuestros ojos. En un agradable paseo, descubriremos la Brescia romana a través de su estructura ortogonal y el imponente Foro, corazón de la antigua Brixia. Nuestro viaje continúa hacia la Baja Edad Media, recorriendo la Torre de Hércules hasta llegar al Broletto, el centro del poder civil medieval. Presidiendo la plaza, encontramos el Duomo Vecchio (o Rotonda), una joya románica única en Italia por su planta circular de 36 metros de diámetro. En su interior, nos recibe la magistral tumba de Berardo Maggi y un espacio arquitectónico que corta la respiración. Nuestro viaje continúa hacia la Baja Edad Media, recorriendo la Torre de Hércules hasta llegar al Broletto, el centro del poder civil medieval. Presidiendo la plaza, encontramos el Duomo Vecchio (o Rotonda), una joya románica única en Italia por su planta circular de 36 metros de diámetro. En su interior, nos recibe la magistral tumba de Berardo Maggi y un espacio arquitectónico que corta la respiración. La elegancia del Renacimiento veneciano nos espera en la Piazza della Loggia. Aquí, los autómatas del reloj, conocidos cariñosamente como Tone y Batista, marcan las horas en un entorno que evoca la belleza de Venecia. Pero la plaza también es memoria: allí rendiremos homenaje a los caídos de la masacre de 1974 y recordaremos la resistencia de las Diez Jornadas de Brescia. Finalmente, cruzaremos hacia la Piazza della Vittoria. Construida entre 1929 y 1932 sobre el antiguo barrio medieval, es un ejemplo fascinante de la arquitectura racionalista de principios del siglo XX, albergando el que fue el primer rascacielos de hormigón armado de Italia. Brescia es una caja de sorpresas... ¡las restantes, te las contaré en persona!",
-          "itinerary-monument": "Parque Arqueológico de la antigua Brixia que incluye el podio del Templo de la época imperial y el Teatro (en los días y horarios en los que el museo está abierto, la visita a estos espacios es gratuita), la columna restante del antiguo Foro (y, si tienes tiempo, la Basílica); El Broletto y el Duomo Vecchio (de acuerdo con el horario de apertura de la iglesia se puede visitar el interior; se paga solo si el grupo es de más de 15 personas) y el Duomo Nuovo; El Palazzo della Loggia, el Monte di Pietà, Las prisiones, El Monumento a la Bella Italia, El reloj y el Memorial de Guerra en la Piazza della Loggia; Piazza della Vittoria con una vista general.",
+          "itinerary-description": "Como decía el gran historiador del arte Philippe Daverio, caminar por Brescia es sumergirse en una lección de historia viva, donde las épocas se superponen ante nuestros ojos. En un agradable paseo, descubriremos la Brescia romana a través de su estructura ortogonal y el imponente Foro, corazón de la antigua Brixia. Nuestro viaje continúa hacia la Baja Edad Media, recorriendo la Torre de Hércules hasta llegar al Broletto, el centro del poder civil medieval. Presidiendo la plaza, encontramos el Duomo Vecchio (o Rotonda), una joya románica única en Italia por su planta circular de 36 metros de diámetro. En su interior, nos recibe la magistral tumba de Berardo Maggi y un espacio arquitectónico que corta la respiración. La elegancia del Renacimiento veneciano nos espera en la Piazza della Loggia. Aquí, los autómatas del reloj, conocidos cariñosamente como Tone y Batista, marcan las horas en un entorno que evoca la belleza de Venecia. Pero la plaza también es memoria: allí rendiremos homenaje a los caídos de la masacre de 1974 y recordaremos la resistencia de las Diez Jornadas de Brescia. Finalmente, cruzaremos hacia la Piazza della Vittoria. Construida entre 1929 y 1932 sobre el antiguo barrio medieval, es un ejemplo fascinante de la arquitectura racionalista de principios del siglo XX, albergando el que fue el primer rascacielos de hormigón armado de Italia.",
+          "itinerary-monument": "Parque Arqueológico de la Antigua Brixia: Incluye el podio del Templo Capitolino y el Teatro Romano. (Acceso gratuito a estos espacios exteriores según horario del museo). El Foro Romano: Restos de la columna original y la Basílica. Complejo Catedralicio: El Duomo Nuovo y el Duomo Vecchio. (Entrada al interior sujeta a horarios de culto; grupos de más de 15 personas requieren pago de tasa). Piazza della Loggia: Palazzo della Loggia, el Monte di Pietà, las antiguas prisiones y el Reloj Astronómico. Piazza della Vittoria: Vista general del conjunto racionalista y el rascacielos de Marcello Piacentini.",
           "itinerary-link": "mailto:lamiaguidadibrescia@proton.me?subject=Prenota_Brescia-Visita_alle_piazze della_città",
           "itinerary-link-text": "Reserva Brescia - Visita a las plazas de la ciudad"
         },
@@ -1841,6 +1841,7 @@
           "itinerary-type": "¡todos!",
           "itinerary-content": "los hallazgos más significativos contenidos en el Museo de la Ciudad. Imprescindibles: los bronces, las Domus dell'Ortaglia, la iglesia de San Salvatore y su cripta, el Coro de las Monjas y Santa María en Solario",
           "itinerary-description": "Déjate sorprender por un auténtico cofre del tesoro donde los siglos se entrelazan. En Santa Giulia, la historia no se lee, se recorre: desde la intimidad de las domus romanas perfectamente preservadas hasta la mística arquitectura de una iglesia lombarda. Podrás caminar entre los frescos renacentistas de un coro monástico y descubrir los secretos de un antiguo monasterio benedictino que custodia tesoros de incalculable valor.",
+          "itinerary-monument": "Mucho más que un museo. A diferencia de las galerías convencionales, el Museo de Santa Giulia no es solo un contenedor de arte, sino un viaje vivo a través del tiempo. Fundado en el siglo VIII por la esposa de Desiderio, el último rey longobardo, este antiguo monasterio ha crecido orgánicamente a lo largo de los siglos. Hoy, sus más de 14.000 metros cuadrados custodian 12.000 obras que abarcan desde la Prehistoria hasta el Renacimiento. En su interior, el visitante puede descubrir: Santa María in Solario: Una capilla del siglo XII que custodia el tesoro monástico. El Coro de las Monjas: Una joya de finales del XV con frescos vibrantes del siglo XVI. Domus romanas: Extraordinarias viviendas halladas bajo el antiguo huerto, con muros y decoraciones sorprendentemente conservados. Declarado Patrimonio de la Humanidad por la UNESCO, Santa Giulia es un testimonio arquitectónico único en Europa.",
           "itinerary-warning": "La reserva al Museo es recomendable, pero necesaria para grupos en el siguiente enlace:",
           "itinerary-warning-link": "https://www.ticketlandia.com/m/fondazione-brescia-musei",
           "itinerary-warning-link-text": "Ticket Fondazione Brescia Musei",
@@ -1882,9 +1883,9 @@
           "img-src": "garda_it_barca.jpg",
           "img-alt": "Itinerarios por el lago - Tour Lago de Garda- Maddalena Carnaghi - La mia guida di Brescia",
           "img-title": "Itinerarios por el lago - Tour Lago de Garda - Maddalena Carnaghi - La mia guida di Brescia",
-          "itinerary-duration": "por definir",
-          "itinerary-type": "todos",
-          "itinerary-content": "El paseo en barco se puede crear según sus necesidades: puede durar media hora alrededor de la península de Sirmione, puede durar una hora y media hasta Isola del Garda o puede durar 3 horas o más, bordeando las costas del lago. En el caso de los recorridos largos, puede explorar la costa occidental y lombarda, admirando el Vittoriale y el Golfo de Salò y, en la orilla opuesta, la oriental, admirar las maravillosas villas ubicadas en la costa escarpada y natural y la magnífica Punta San Vigilio. ¡Escríbeme para saber más!",
+          "itinerary-duration": "Personalizada (a definir según tus preferencias).",
+          "itinerary-type": "Todo tipo de público (familias, parejas, grupos de amigos).",
+          "itinerary-content": "Diseñamos el paseo en barco a la medida de tus sueños. Tú eliges la duración y el destino: Paseo Express (30 min): Un recorrido encantador alrededor de la emblemática península de Sirmione. Tour Intermedio (1 hora y media): Una navegación exclusiva hasta la espectacular Isola del Garda. Gran Tour (3 horas o más): Una experiencia completa bordeando las costas del lago. Podrás explorar la costa occidental (lombarda), admirando el Vittoriale y el Golfo de Salò; o cruzar a la costa oriental (véneta) para maravillarte con la naturaleza escarpada, sus villas de ensueño y la idílica Punta San Vigilio. ¿Diseñamos tu ruta? ¡Contáctame hoy mismo para personalizar tu experiencia en el Lago de Garda!",
           "itinerary-link": "mailto:lamiaguidadibrescia@proton.me?subject=Prenota_Lago_di_Garda-Tour_in_barca",
           "itinerary-link-text": "Reservar Lago de Garda - Paseo en barco"
         },
@@ -1897,9 +1898,9 @@
           "img-alt": "Rutas de los lagos - Tour lago d'Iseo - Maddalena Carnaghi - La mia guida di Brescia",
           "img-title": "Rutas de los lagos - Tour lago d'Iseo - Maddalena Carnaghi - La mia guida di Brescia",
           "itinerary-duration": "medio día o día completo",
-          "itinerary-type": "todos",
-          "itinerary-content": "hay un sinfín de posibilidades que van desde la cata de vinos en Franciacorta, hasta el descubrimiento de un monasterio del año 1000, pasando por el paseo por la reserva natural de Torbiere. Propongo la visita de dos horas de Iseo y paseo en barco, posiblemente con el recorrido por las tres islas con parada en Montisola. Descubrimiento de la orilla del lago de Peschiera Maraglio para admirar los impresionantes rincones de la isla",
-          "itinerary-description": "Iseo es una perla de la Edad Media: es maravilloso perderse por sus estrechas calles para descubrir la plaza con el monumento a Garibaldi, la pequeña iglesia del Mercado y luego continuar hacia la Pieve di Sant'Andrea con su característico aspecto medieval. En la plaza delante de la iglesia hay otro tesoro: la Iglesia de San Silvestro con una danza de la muerte recién descubierta. Puedes continuar la visita hacia el castillo o bajar a la plaza donde las lavanderas solían reunirse y conocer el Arsenal veneciano. El descubrimiento del lago continúa embarcándose para llegar a la isla lacustre habitada más grande de Europa: MonteIsola. Una vez en Peschiera Maraglio, un paseo permite aprender cómo vivía la gente en la isla en el pasado: la artesanía antigua, la construcción de los barcos y las comidas tradicionales. Un paseo muy agradable acompañará al visitante a descubrir el lago, los antiguos castillos y a ver la isla de San Paolo.",
+          "itinerary-type": "Todos los públicos.",
+          "itinerary-content": "Un recorrido único que combina la esencia medieval de Iseo y el encanto marinero de Monte Isola (la isla lacustre habitada más grande de Europa). ¿Quieres personalizar tu experiencia? El Lago de Iseo ofrece un sinfín de posibilidades. Podemos ampliar tu excursión de día completo incluyendo: Una exclusiva cata de vinos en la famosa región de Franciacorta. El descubrimiento de un monasterio del año 1000. Un paseo por la Reserva Natural de las Torbiere del Sebino.",
+          "itinerary-description": "Descubre Iseo, una auténtica joya medieval. Nos perderemos por sus pintorescas callejuelas para descubrir la emblemática Plaza Garibaldi, la encantadora Iglesia del Mercado y la histórica Pieve di Sant'Andrea. Justo enfrente, desvelaremos un tesoro oculto: la Iglesia de San Silvestro y su fascinante fresco de la 'Danza de la Muerte', descubierta recientemente. Completaremos el paseo conociendo el antiguo Arsenal veneciano y el castillo. La aventura continúa a bordo de un barco para navegar por las tres islas del lago, con parada en Monte Isola. En el pintoresco pueblo de Peschiera Maraglio, pasearemos junto al agua para descubrir las tradiciones locales: desde la artesanía antigua y la construcción de embarcaciones típicas, hasta su gastronomía tradicional, todo ello con unas vistas espectaculares a la isla de San Paolo y los antiguos castillos ribereños.",
           "itinerary-link": "mailto:lamiaguidadibrescia@proton.me?subject=Prenota_Lago_d'_Iseo",
           "itinerary-link-text": "Reserva Lago d'Iseo - Ruta del lago"
         },
@@ -1913,10 +1914,10 @@
           "img-alt": "Ruta de los lagos - Desenzano - Maddalena Carnaghi - La mia guida di Brescia",
           "img-title": "Ruta de los lagos - Desenzano - Maddalena Carnaghi - La mia guida di Brescia",
           "itinerary-duration": "1 hora 1/2 y media, 2 horas",
-          "itinerary-type": "todos",
-          "itinerary-content": "Parque Arqueológico de la Domus Romana (interior), Iglesia de Santa Maria Maddalena (interior), Piazza Malvezzi, Porto Vecchio y Castillo",
-          "itinerary-description": "¡Un viaje en el tiempo que guarda sorpresas incluso para quienes ya conocen la ciudad más poblada del lago! Empezando por la Villa Romana, que ofrece, no solo hermosos mosaicos, sino también una idea de cómo vivían los antiguos romanos y una muestra representativa de la evolución de la villa romana. Caminando por un callejón estrecho, se llega a la iglesia de Santa Maria Maddalena, un hermoso templo que nos ofrece una joya absoluta: la Última Cena de Gian Battista Tiepolo. La puerta lateral de la iglesia da a la plaza central que nos acerca a la historia de Sant'Angela Merici y a las vicisitudes que se alternaron en la Piazza Malvezzi. No hay que perderse la explicación del Puerto Viejo y, para los que aún no estén cansados, la subida al Castillo - Ricetto.",
-          "itinerary-warning": "Reserva necesaria en la Domus Romana para grupos en el siguiente enlace:",
+          "itinerary-type": "¡Para todos! Un recorrido cómodo y variado que combina cultura, paseo marítimo e historia.",
+          "itinerary-content": "Un itinerario completo por los tesoros de Desenzano, combinando accesos a interiores y rincones panorámicos: Villa Romana (Interior): Visitaremos el espectacular Parque Arqueológico de la Domus Romana para admirar sus famosos mosaicos. Iglesia de Santa Maria Maddalena (Interior): Un templo de gran belleza que custodia obras de arte sorprendentes (como \"La Última Cena\" de Tiepolo). Paseo histórico y monumental (Exterior): La vibrante Piazza Malvezzi, corazón de la vida de la ciudad. El pintoresco Porto Vecchio (Puerto Viejo), con su inconfundible estampa postal. El Castillo de Desenzano, que corona la colina ofreciendo unas vistas panorámicas inigualables del lago.",
+          "itinerary-description": "¡Un viaje en el tiempo que esconde sorpresas incluso para quienes creen conocer la ciudad más poblada del Lago de Garda! Durante este recorrido descubriremos: Esplendor romano: Comenzaremos en la Villa Romana, que alberga espectaculares mosaicos policromados y nos ofrece una radiografía perfecta de cómo era la vida cotidiana y la evolución arquitectónica de estas residencias imperiales. Una obra maestra oculta: Paseando por un pintoresco callejón, llegaremos a la Iglesia de Santa Maria Maddalena. Este hermoso templo custodia una joya absoluta de la historia del arte: La Última Cena del gran maestro Gian Battista Tiepolo. Historias de la plaza: Cruzando la puerta lateral del templo nos situaremos en la Piazza Malvezzi, el corazón histórico de la ciudad, donde reviviremos las vicisitudes del pasado y los pasos de Sant'Angela Merici. Postales del lago: No nos perderemo la fascinante historia de las idas y venidas comerciales del Porto Vecchio (Puerto Viejo). El broche de oro: Para quienes deseen exprimir al máximo la visita, coronaremos el tour con la subida al Castillo - Ricetto, el mirador fortificado que domina el lago.",
+          "itinerary-warning": "Para realizar la visita en grupo, es obligatorio reservar con antelación las entradas a la Villa Romana (Domus). Gestiona las entradas para tu grupo en este enlace: ",
           "itinerary-warning-link": "https://museidelgarda.ticka.it/",
           "itinerary-warning-link-text": "Ticket Musei del Garda",
           "itinerary-link": "mailto:lamiaguidadibrescia@proton.me?subject=Prenota_Lago_di_Garda-Desenzano",
@@ -1928,16 +1929,16 @@
           "subtitles": [
             {
               "subtitle-title": "Explorar los lagos con una guía turística es como verlos por primera vez",
-              "subtitle-smallfont1": "Descubre los tours por el lago conmigo:",
-              "subtitle-smallfont2": "Lago de Garda: puedes pasar un día completo o medio día en el lago de Garda, entre Sirmione, por ejemplo, visitando las Grutas de Catulo o la Rocca Scaligera y Desenzano.",
-              "subtitle-smallfont3": "O visite Salò o el Vittoriale, o tal vez navegue a lo largo de las orillas del lago y descubra los pueblos característicos",
-              "subtitle-smallfont4": "Lago de Iseo: propongo un recorrido que combina la belleza del paisaje con la historia del lugar"
+              "subtitle-smallfont1": "Descubre los tours por el lago conmigo: Explora el encanto y los paisajes espectaculares de los grandes lagos de la provincia de Brescia. Elige el formato que prefieras (medio día o jornada completa) y diseñemos el itinerario ideal:",
+              "subtitle-smallfont2": "Lago de Garda: Historia, villas y paisajes de ensueño. El lago más grande de Italia ofrece infinitas posibilidades. Podemos adaptarlo a tus gustos visitando: Sirmione: Pasea por su encantador casco histórico, asómate a la imponente fortaleza de la Rocca Scaligera o explora los restos arqueológicos de las Grutas de Catulo.",
+              "subtitle-smallfont3": "Desenzano y Salò: Disfruta de la elegancia de sus paseos marítimos, sus tiendas y su vibrante atmósfera. El Vittoriale degli Italiani: Adéntrate en la fascinante y excéntrica ciudadela de Gabriele D'Annunzio en Gardone Riviera. Paseos en barco: Navega a lo largo de las orillas para descubrir villas señoriales y pueblos característicos desde el agua.",
+              "subtitle-smallfont4": "Lago de Iseo: Naturaleza, arte y tradición. Te propongo un recorrido íntimo y sugerente que combina la belleza sobrecogedora de los paisajes prealpinos con la rica historia local. Un itinerario ideal para dejarse cautivar por el encanto de sus pueblos ribereños y la silueta única de Monte Isola."
             }
           ]
         },
         "menu": "Lo itinerarios de los lagos",
         "nav": "8",
-        "pageTitle": "Los itinerarios de los lagos",
+        "pageTitle": "'Los itinerarios de los lagos'",
         "risorgimento.yaml": {
           "id": "risorgimento",
           "title": "Brescia",
@@ -1983,9 +1984,9 @@
           "img-alt": "Rutas de los Lagos - Salò - Maddalena Carnaghi - La mia guida di Brescia",
           "img-title": "Rutas de los lagos - Salò - Maddalena Carnaghi - La mia guida di Brescia",
           "itinerary-duration": "1 hora y media",
-          "itinerary-type": "todos",
-          "itinerary-content": "visita y paseo en el Golfo de Salò que incluye Piazza Carmine, la puerta de entrada al antiguo pueblo, los palacios y villas utilizados en el período de la República Social Italiana, la suntuosa iglesia de Santa María, el palacio de la Magnífica Patria, los palacios a orillas del lago y las estatuas de dos de los principales protagonistas.",
-          "itinerary-description": "En mi opinión, es el pueblo más elegante del lago: pocas pero bien seleccionadas tiendas y un paisaje con vistas al fabuloso Golfo de Salò. La iglesia es bellísima. Salò permite comprender gratamente el desarrollo del lago de Garda en la historia desde un punto de vista privilegiado: un hermoso golfo mantenido en su belleza con elegantes edificios que van desde la Edad Media hasta principios del siglo XX. El paseo por la orilla del lago es realmente relajante y permite descubrir los edificios utilizados durante el período de la República Social Italiana, así como el estilo Art Nouveau de los hermosos edificios con vistas al lago y el extraordinario Palazzo della Magnifica Patria. Asimismo, la Iglesia de Santa Maria Assunta es una verdadera joya del Renacimiento y en su interior se pueden admirar, además de una extraordinaria articulación arquitectónica, obras de Zenon Veronese, Romanino y Andrea Celesti. Por no hablar del Cristo de madera considerado por Andrea Mantegna \"el más bello jamás visto\".",
+          "itinerary-type": "Todos los públicos (familias, parejas y viajeros solitarios)",
+          "itinerary-content": "Un fascinante recorrido y paseo por el Golfo de Salò. Descubriremos la Piazza Carmine y la puerta de entrada al antiguo pueblo, así como los palacios y villas históricos que cobraron protagonismo durante la República Social Italiana. También visitaremos la suntuosa iglesia de Santa María, el Palacio de la Magnífica Patria, las elegantes residencias a orillas del lago y las estatuas de dos de los personajes más ilustres de la ciudad.",
+          "itinerary-description": "Salò es, sin duda, el destino más elegante y sofisticado del Lago de Garda. Un lugar donde la historia, el arte y el relax se unen frente a un golfo espectacular. Un viaje a través del tiempo: Descubre la evolución del lago desde un punto de vista privilegiado. Su bellísima arquitectura te llevará en un recorrido histórico único, con elegantes palacios que van desde la Edad Media y el Renacimiento hasta el encanto Art Nouveau de principios del siglo XX. Paseos con historia: Recorrer su relajante paseo marítimo es descubrir los secretos de la República Social Italiana y admirar la majestuosidad del Palazzo della Magnifica Patria. Una joya renacentista: La Iglesia de Santa Maria Assunta te sorprenderá con su imponente arquitectura y tesoros artísticos incomparables, incluyendo obras de Romanino, Zenon Veronese y Andrea Celesti. Además, podrás contemplar el legendario Cristo de madera, considerado por Andrea Mantegna como \"el más bello jamás visto\".",
           "itinerary-link": "mailto:lamiaguidadibrescia@proton.me?subject=Prenota_Lago_di_Garda-Salò",
           "itinerary-link-text": "Reserva Lago de Garda - Salò"
         },
@@ -1998,10 +1999,10 @@
           "img-alt": "Rutas de los lagos - Sirmione - Maddalena Carnaghi - La mia guida di Brescia",
           "img-title": "Rutas de los lagos - Sirmione - Maddalena Carnaghi - La mia guida di Brescia",
           "itinerary-duration": "2h / 2 horas y media",
-          "itinerary-type": "¡Todos! El Parque Arqueológico tiene puntos con pequeños desniveles y mejor caminar con calzado deportivo",
-          "itinerary-content": "Parque arqueológico llamado \"Grotte di Catullo\", Rocca Scaligera, el pueblo, la orilla del lago, la iglesia de Santa Maria Maggiore y la Capilla de Sant&#39Anna al Ponte. También es posible un itinerario más corto que no entre ni en el castillo, ni en el parque arqueológico",
-          "itinerary-description": "Sirmione, definida como una \"perla\" por el poeta Catulo, es realmente un lugar mágico donde la belleza de la naturaleza encuentra la solemnidad que los hombres de la época romana y medieval tuvieron a bien darle. Es ciertamente cautivador caminar por las estrechas calles donde reverbera el lago y descubrir juntos el período de la fundación Scaligera del castillo, la estructura de la pequeña iglesia protegida por las murallas y la enorme villa romana increíblemente ubicada en la punta de la península. Durante el paseo por la orilla del lago también se puede admirar la variedad del paisaje lacustre, las propiedades del agua del manantial de Boyola y ver la casa de María Callas.",
-          "itinerary-warning": "Es necesario reservar para grupos en la Rocca Scaligera y las Grutas de Catulo en el siguiente enlace",
+          "itinerary-type": "¡Para todos! (Nota práctica: Como el Parque Arqueológico tiene algunas zonas con desniveles y pavimento irregular, se recomienda llevar calzado cómodo o deportivo).",
+          "itinerary-content": "Itinerario Completo: Un recorrido fascinante que incluye la entrada al Parque Arqueológico de las Grutas de Catulo (las ruinas de la villa romana más impresionante del norte de Italia) y la majestuosa fortaleza de la Rocca Scaligera. Además, pasearemos por el encantador pueblo, la orilla del lago y descubriremos la Iglesia de Santa Maria Maggiore y la pintoresca Capilla de Sant'Anna al Ponte. Itinerario Corto (Esencial): Una opción más ligera y económica, ideal si prefieres un paseo panorámico por el pueblo y la orilla del lago, sin entrar en el castillo ni en el parque arqueológico.",
+          "itinerary-description": "Sirmione, la indiscutible “perla del Lago de Garda”, es un lugar verdaderamente mágico donde la belleza desbordante de la naturaleza se funde con la solemnidad de su historia romana y medieval. Caminar por sus estrechas callejuelas, donde reverbera el azul del lago, es una experiencia cautivadora. Durante este recorrido descubriremos: El legado medieval: La historia y fundación de la imponente fortaleza Scaligera y los secretos de la pequeña iglesia protegida por las murallas. Esplendor romano: La enorme e increíble villa romana (las Grutas de Catulo), ubicada estratégicamente en la punta misma de la península. Naturaleza y Glamour: Un agradable paseo por la orilla del lago para admirar el paisaje cambiante, conocer las propiedades termales del célebre manantial de Boiola y contemplar la que fuera la villa residencial de la mítica diva de la ópera, María Callas.",
+          "itinerary-warning": "Para las visitas en grupo, es obligatorio reservar las entradas con antelación tanto para la Rocca Scaligera como para las Grutas de Catulo. Gestiona tus entradas aquí:",
           "itinerary-warning-link": "https://museiitaliani/musei",
           "itinerary-warning-link-text": "Musei italiani",
           "itinerary-link": "mailto:lamiaguidadibrescia@proton.me?subject=Prenota_Lago_di_Garda-Sirmione",
@@ -2017,10 +2018,10 @@
           "img-alt": "Rutas de los lagos - Il Vittoriale degli Italiani - Maddalena Carnaghi - La mia guida di Brescia",
           "img-title": "Rutas de los lagos - Il Vittoriale degli Italiani - Maddalena Carnaghi - La mia guida di Brescia",
           "itinerary-duration": "2 horas / 2 horas y media",
-          "itinerary-type": "para caminantes. La ruta incluye desniveles del terreno. Mejor usar zapatos deportivos",
-          "itinerary-content": "el parque Vittoriale (no se incluye la visita a la Prioria)",
-          "itinerary-description": "Este es mi lugar favorito de todo el lago: un parque de 9 hectáreas con esculturas, plantas maravillosas, un navío de guerra (¡verdadero!), una lancha (¡verdadera!) y todo lo que salió de la mente del poeta-soldado (¡un loco!) Gabriele d’Annunzio. Completar la visita entrando en la casa situada en el mismo parque es sin duda ¡una aventura inenarrable! Se saben y se dicen muchas cosas sobre Gabriele d'Annunzio, pero el recorrido por su parque es una forma de disipar algunos mitos, de comprender sus ideas, sus obsesiones y sus hazañas. El paseo permite comprender la difícil relación con Mussolini, su papel de líder carismático, así como las hazañas en Viena y Fiume. Además de la parte histórica, visitar el parque que él mismo consideraba 'un libro de piedra' también permite conocer su ironía, sus referencias histórico-artísticas, su amor por el lujo y, gracias también a las anécdotas, captar su vida llevada al máximo.",
-          "itinerary-warning": "Es necesario reservar en el Vittoriale degli Italiani en el siguiente enlace:",
+          "itinerary-type": " Amantes de las caminatas. El recorrido incluye desniveles en el terreno, por lo que se recomienda el uso de calzado deportivo cómodo.",
+          "itinerary-content": "Los espectaculares jardines y el parque del Vittoriale (la visita al interior de la casa -Prioria- no está incluida).",
+          "itinerary-description": "Descubre uno de los rincones más fascinantes y sorprendentes de todo el Lago de Garda: un majestuoso parque de 9 hectáreas que alberga esculturas vanguardistas, una vegetación maravillosa y auténticas joyas históricas, ¡incluyendo un navío de guerra y una lancha torpedera reales! Todo este universo nació de la mente brillante y excéntrica del célebre poeta y soldado Gabriele d’Annunzio. Recorrer este 'libro de piedra' —como él mismo lo llamaba— es la mejor manera de disipar mitos, comprender sus obsesiones, su amor por el lujo y sus grandes hazañas. A través de anécdotas e historias fascinantes, comprenderás su compleja relación con Mussolini, su rol como líder carismático y episodios históricos como los de Viena y Fiume. Una oportunidad única para conocer a fondo una vida llevada al extremo.",
+          "itinerary-warning": "Para realizar este tour, es imprescindible reservar previamente tu entrada al parque en el sitio oficial a través del siguiente enlace: ",
           "itinerary-warning-link": "https://bottega.vittoriale.it/#/",
           "itinerary-warning-link-text": "Ticket Museo del Vittoriale degli Italiani",
           "itinerary-link": "mailto:lamiaguidadibrescia@proton.me?subject=Prenota_Lago_di_Garda-Vittoriale_degli_Italinani",
@@ -2037,10 +2038,10 @@
           "img-alt": "Los itinerarios históricos - Itinerari alto medievali - Maddalena Carnaghi - La mia guida di Brescia",
           "img-title": "Los itinerarios históricos - Itinerari alto medievali - Maddalena Carnaghi - La mia guida di Brescia",
           "itinerary-duration": "1 hora y media",
-          "itinerary-type": "Apasionados del arte lombardo, para quienes quieren descubrir mejor nuestros orígenes y para quienes quieren desmentir el mito de los invasores bárbaros.",
-          "itinerary-content": "La visita guiada tiene lugar dentro de la sección lombarda del Museo de Santa Giulia pero, si tienes tiempo, podría continuar y terminar en la Piazza Vittoria, donde se encontraba la Curia Ducis",
-          "itinerary-description": "Partiendo de las tumbas, se explorará el origen de la población lombarda. Repasaremos el viaje que comenzó en Escania, el paso por Panonia y el momento del cruce de los Alpes Julianos. A través de los objetos del ajuar, se analizarán sus usos y costumbres. A continuación, pasaremos al conocimiento de los artefactos metálicos y las inscripciones grabadas en las planchas. Finalmente, entraremos en la increíble iglesia de San Salvatore. Entenderemos su evolución, el significado para el que fue construida y todos los aparatos decorativos que la componen. Aunque carolingia, recomendamos una visita a la Cruz conocida como la Cruz de Desiderio.",
-          "itinerary-warning": "Se recomienda reservar para el Museo y es obligatorio si vais en grupo, en el siguiente enlace:",
+          "itinerary-type": "Apasionados del arte medieval, personas con curiosidad por descubrir los orígenes de la región y cualquiera que quiera desmentir el mito de los \"bárbaros\" invasores descubriendo la refinada cultura longobarda.",
+          "itinerary-content": "El recorrido principal se realiza dentro de la sección longobarda del Museo de Santa Giulia. Un extra para tu visita: Si dispones de un poco más de tiempo, podemos ampliar el itinerario y terminar en la Piazza Vittoria, el lugar histórico donde se alzaba la antigua Curia Ducis.",
+          "itinerary-description": "Partiendo de las tumbas medievales, exploraremos el fascinante origen de la población longobarda. Reconstruiremos su gran epopeya migratoria: el viaje que comenzó en Escania (Escandinavia), su asentamiento en Panonia y el histórico cruce de los Alpes Julianos. Durante este recorrido: Descubriremos sus costumbres: A través de las piezas de los ajuares funerarios, analizaremos el día a día, las tradiciones y los mitos de este pueblo. Orfebrería y epigrafía: Admiraremos sus icónicos artefactos metálicos y descifraremos las inscripciones grabadas en las láminas de oro. La joya del recorrido: Entraremos en la increíble Iglesia de San Salvatore. Comprenderemos su evolución arquitectónica, el motivo de su fundación y la riqueza de sus aparatos decorativos. Un tesoro imperdible: Como broche de oro, contemplaremos la célebre Cruz de Desiderio, una obra cumbre de la orfebrería (de época carolingia) que te dejará sin aliento.",
+          "itinerary-warning": "Se recomienda reservar la entrada al Museo con antelación. La reserva es obligatoria para grupos. Reserva tus entradas aquí:",
           "itinerary-warning-link": "https://www.ticketlandia.com/m/fondazione-brescia-musei",
           "itinerary-warning-link-text": "Ticket Fondazione Brescia Musei",
           "itinerary-link": "mailto:lamiaguidadibrescia@proton.me?subject=Prenota_Brescia-Itinerari_alto_medievali",
@@ -2055,9 +2056,10 @@
           "img-alt": "Itinerarios históricos - Itinerario tardomedieval - Maddalena Carnaghi - La mia guida di Brescia",
           "img-title": "Itinerarios históricos - Itinerario tardomedieval - Maddalena Carnaghi - La mia guida di Brescia",
           "itinerary-duration": "1h y media",
-          "itinerary-type": "para quienes quieran saber más sobre la Edad Media en Brescia.",
+          "itinerary-type": "Apasionados de la historia medieval y personas curiosas que quieran descubrir los secretos, leyendas y la arquitectura de la Brescia de la Edad Media.",
+          "itinerary-monument": "Pasearemos por el corazón del casco antiguo de la ciudad para descubrir la historia y los misterios que esconden las fachadas de sus edificios más emblemáticos: Santa Maria in Solario: El monasterio que custodia tesoros medievales. La Torre d'Ercole: Testigo de las antiguas murallas y fortificaciones. La Chiesa di San Marco: Un rincón medieval con encanto. Il Broletto: El palacio público más antiguo de la región, corazón del poder comunal. El Duomo Vecchio: La fascinante catedral románica de planta circular (Catedral Vieja). San Faustino in Riposo: Una pequeña joya románica escondida.",
           "itinerary-content": "La visita guiada tiene lugar en el casco antiguo de la ciudad. Se analizarán los siguientes edificios (externos): Santa María en Solario, la Torre d'Ercole, la Chiesa di San Marco, Il Broletto, el Duomo Vecchio y San Faustino in Riposo",
-          "itinerary-description": "La visita comienza en la Piazza Tebaldo Brusato, que ejemplifica el concepto de plaza en la Edad Media y se adscribía a las murallas. Se continúa con el concepto de monasterio, ejemplificado por Monasterio de Santa Giulia y la reconstrucción de sus áreas (los claustros, el xenodoquio) y luego la ruta sigue con la visual de casas que manifiestan una estructura medieval hasta llegar a la Piazza Paolo VI, donde se encuentra el palacio dicho Broletto y la antigua catedral dedicada a Santa María Mayor (Duomo Vecchio). Imperdible la iglesia de San Faustino en Riposo con su rarísimo tejado troncónico. (para quienes tengan 40 minutos más, se aconseja añadir la visita a la Iglesia de San Francisco).",
+          "itinerary-description": "Comenzaremos nuestro viaje en la Piazza Tebaldo Brusato, el rincón perfecto para comprender el concepto de plaza en la Edad Media y su relación con las antiguas murallas de la ciudad. A lo largo de esta ruta medieval descubriremos: La vida monástica: Analizaremos la estructura del imponente Monasterio de Santa Giulia, conociendo la función de sus claustros y del antiguo xenodochium (el hospital para peregrinos). Arquitectura civil: Pasearemos contemplando las fachadas de las casas que aún conservan su fisonomía y estructura medieval auténtica. El corazón de la Brescia medieval: Llegaremos a la Piazza Paolo VI, donde se alzan el palacio del Broletto (antigua sede del gobierno municipal) y el Duomo Vecchio, la fascinante catedral románica dedicada a Santa María Mayor. Una joya oculta: Admiraremos la singular Iglesia de San Faustino in Riposo, famosa por su rarísimo y espectacular tejado troncocónico.",
           "itinerary-link": "mailto:lamiaguidadibrescia@proton.me?subject=Reserva_Brescia-Itinerari_basso_medievali",
           "itinerary-link-text": "Reserva Brescia - Itinerario tardomedieval"
         },
@@ -2068,15 +2070,15 @@
           "subtitles": [
             {
               "subtitle-title": "Exploración para todos los gustos y épocas",
-              "subtitle-smallfont1": "Brescia, mi ciudad, se ofrece a diferentes tipos de visitas guiadas. Descubre conmigo las visitas guiadas de medio día o de día completo;",
-              "subtitle-smallfont2": "recorramos juntos los itinerarios históricos entre el castillo y el centro de la ciudad,",
-              "subtitle-smallfont3": "visitas guiadas al Parque Arqueológico y al Museo de Santa Giulia."
+              "subtitle-smallfont1": "Brescia, mi ciudad, te espera con un sinfín de historias por descubrir. Acompáñame en mis recorridos de medio día o de día completo:",
+              "subtitle-smallfont2": "Itinerarios históricos: paseemos juntos por el imponente Castillo y el corazón del centro de la ciudad.",
+              "subtitle-smallfont3": "Viajes en el tiempo: tours guiados por el Parque Arqueológico y el Museo de Santa Giulia."
             }
           ]
         },
         "menu": "Itinerarios históricos",
         "nav": "7",
-        "pageTitle": "\"Itinerarios históricos\"",
+        "pageTitle": "Itinerarios históricos",
         "rinascimentale.yaml": {
           "id": "rinascimentale",
           "title": "Brescia",
@@ -2086,11 +2088,11 @@
           "img-alt": "Itinerarios históricos - Itinerarios renacentistas - Maddalena Carnaghi - La mia guida di Brescia",
           "img-title": "Itinerarios históricos - Itinerarios renacentistas - Maddalena Carnaghi - La mia guida di Brescia",
           "itinerary-duration": "1h y media",
-          "itinerary-type": "¡Para todos!",
-          "itinerary-content-opt1": "Visita a la Pinacoteca de Arte Tosio Martinengo: la mejor manera de sumergirse en la pintura lombarda del siglo XVI.",
-          "itinerary-content-opt2": "Un viaje por la pintura y la arquitectura renacentistas. Visita a una de las iglesias que mejor ofrecen la oportunidad de aprender sobre el siglo XVI lombardo en pintura (Capilla del Santísimo Sacramento en la Iglesia de San Giovanni Evangelista o Iglesia de San Cristo) y la Piazza della Loggia.",
-          "itinerary-content-opt3": "Itinerario relacionado con la arquitectura del Renacimiento veneciano. Visita a la Piazza della Loggia, el exterior de la iglesia de Santa Maria dei Miracoli y el ábside de la Catedral Antigua.",
-          "itinerary-content-opt4": "Itinerario dedicado al Tercer Camino de la pintura del siglo XVI. Capilla del Santísimo Sacramento en la Iglesia de San Giovanni, Iglesia del Santísimo Cuerpo de Cristo, ábside de la Catedral Antigua y la colegiata de los Santos Nazaro y Celso con el políptico de Ticiano.",
+          "itinerary-type": "¡Para todos! Tanto para quienes tienen un primer contacto con la ciudad como para amantes del arte que buscan descubrir joyas ocultas.",
+          "itinerary-content-opt1": "Opción 1: La Pinacoteca Tosio Martinengo: La mejor manera de sumergirse en la riqueza de la pintura lombarda y bresciana del siglo XVI a través de una colección artística de primer nivel.",
+          "itinerary-content-opt2": "Opción 2: Pintura y Arquitectura del Renacimiento: Un recorrido que combina la majestuosidad de la Piazza della Loggia con la riqueza pictórica del siglo XVI lombardo, a elegir entre la Iglesia de San Cristo (la \"Capilla Sixtina\" de Brescia) o la Capilla del Santísimo Sacramento en la Iglesia de San Giovanni Evangelista.",
+          "itinerary-content-opt3": "Opción 3: El Renacimiento Veneciano: Un itinerario centenario centrado en la huella de Venecia en la ciudad. Descubriremos los secretos arquitectónicos de la Piazza della Loggia, la espectacular fachada exterior de la Chiesa di Santa Maria dei Miracoli y el ábside del Duomo Vecchio.",
+          "itinerary-content-opt4": "Opción 4: La \"Tercera Vía\" del Siglo XVI: Una ruta exclusiva dedicada a los grandes maestros de la pintura bresciana (Moretto, Romanino y Savoldo). Incluye la Capilla del Santísimo Sacramento (San Giovanni), la Iglesia del Santissimo Corpo di Cristo, il Duomo Vecchio y la Colegiata de los Santos Nazaro y Celso, donde custodiaremos el célebre Políptico Averoldi de Tiziano.",
           "itinerary-link": "mailto:lamiaguidadibrescia@proton.me?subject=Prenota_Brescia-Itinerari_rinascimentali",
           "itinerary-link-text": "Reserva Brescia - Itinerarios renacentistas"
         },
@@ -2103,9 +2105,9 @@
           "img-alt": "Itinerarios históricos - Itinerarios del Risorgimento - Maddalena Carnaghi - La mia guida di Brescia",
           "img-title": "Itinerarios históricos - Itinerarios del Risorgimento - Maddalena Carnaghi - La mia guida di Brescia",
           "itinerary-duration": "1h y media",
-          "itinerary-type": "para quienes quieran saber más sobre el Risorgimento de Brescia",
-          "itinerary-content": "El Museo del Risorgimento conocido como \"La Leonessa de Italia.\"",
-          "itinerary-description": "el Risorgimento explicado de forma clara, intentando penetrar lo máximo posible en las emociones de quienes vivieron en aquella época.",
+          "itinerary-type": "Apasionados de la historia decimonónica, amantes de las gestas heroicas y cualquiera que quiera descubrir por qué Brescia se ganó el glorioso título de \"La Leona de Italia\".",
+          "itinerary-content": "Nos sumergiremos en una visita guiada dentro del Museo del Risorgimento Leonessa d’Italia (ubicado en el icónico Castillo de Brescia). A través de su moderna e interactiva colección, reviviremos los ideales, las batallas y el valor de los ciudadanos durante los célebres Diez Días de Brescia (Dieci Giornate) y el camino hacia la unificación italiana.",
+          "itinerary-description": "El Risorgimento explicado de forma clara, amena y rigurosa. En este recorrido no nos limitaremos a hablar de fechas y estrategias militares; viajaremos al pasado para conectar con las emociones, los miedos, las esperanzas e ideales di quienes vivieron en aquella época tan crucial. Una experiencia inmersiva para comprender la historia desde el lado más humano y vibrante de \"La Leona de Italia\".",
           "itinerary-warning": "Se recomienda reservar para el Museo y es obligatorio si vais en grupo, en el siguiente enlace:",
           "itinerary-warning-link": "https://www.ticketlandia.com/m/fondazione-brescia-musei",
           "itinerary-warning-link-text": "Ticket Fondazione Brescia Musei",
@@ -2116,17 +2118,18 @@
           "id": "romano",
           "title": "Brescia",
           "title2": "Itinerarios romanos",
-          "subtitle": "de los galos a los romanos es un momento",
+          "subtitle": "de los galos a los romanos es un momento!",
           "img-src": "brescia_it_romano.jpg",
           "img-alt": "Itinerarios históricos - Itinerarios romanos - Maddalena Carnaghi - La mia guida di Brescia",
           "img-title": "Itinerarios históricos - Itinerarios romanos - Maddalena Carnaghi - La mia guida di Brescia",
           "itinerary-duration": "1h y media",
-          "itinerary-type": "Apasionados por el arte romano, los que estén interesados en aprender más sobre la evolución del arte en la época del contacto entre las poblaciones celtas y los romanos y quieran entender cómo vivían, cómo era Brixia.",
-          "itinerary-content-opt1": "el Parque Arqueológico de Brixia (con una visita a la celda de un templo perfectamente conservado de la época republicana; una visita a la Victoria Alada, una visita al primitivo Museo Patrio)",
-          "itinerary-content-opt2": "visita al aire libre sin necesidad de comprar entrada y, en este caso, se pueden visitar el Pronaos y el teatro del Parque Arqueológico de Brixia, la columna del foro romano, la basílica, un cardo y posiblemente fragmentos de los baños romanos",
-          "itinerary-content-opt3": "La sección romana del Museo de Santa Giulia.",
-          "itinerary-description": "Brixia, la capital de la Galia Cisalpina, decidió entrar en la órbita romana muy pronto y, a diferencia de otras tribus celtas, se romanizó temprano. Esto implica la posibilidad de visitar frescos ya del periodo republicano y luego seguir su evolución a lo largo del tiempo. En particular, se pueden ver mosaicos muy bien conservados que también muestran las habilidades técnicas de los trabajadores locales. Es posible comprender bien las estructuras habitacionales de los ciudadanos más ricos, la domus, gracias también a la buena conservación de las paredes y de los suelos. También se puede ver el sistema de calefacción activa en la ciudad romana, el hipocausto y la división de las habitaciones y sus usos.",
-          "itinerary-warning": "se requiere reservar si se quiere visitar el Parque Arqueológico de Brixia, ya que, para preservar el espléndido estado de conservación del yacimiento, se entra en grupos contingentes cada veinte minutos. Por tanto, es recomendable reservar, incluso para el guía (que tiene una entrada gratuita pero debe ser contada) en el siguiente enlace:",
+          "itinerary-type": "Apasionados del arte romano y mentes curiosas que quieran descubrir cómo era la vida en la antigua Brixia, así como la fascinante evolución cultural entre celtas y romanos.",
+          "itinerary-content-opt1": "Opción 1: El Parque Arqueológico a fondo. Descubriremos el Parque Arqueológico de Brixia, incluyendo el interior de una celda del templo de la época republicana perfectamente conservada, la icónica Victoria Alada y el primitivo Museo Patrio.",
+          "itinerary-content-opt2": "Opción 2: Recorrido al aire libre (Sin entrada). Una ruta exterior ideal para pasear sin necesidad de entrada. Admiraremos el Pronao, el teatro romano, la columna del foro, la basílica, un cardo y los vestigios de las termas romanas.",
+          "itinerary-content-opt3": "Opción 3: El legado en Santa Giulia. Una inmersión guiada centrada exclusivamente en la impresionante sección romana del Museo de Santa Giulia.",
+          "itinerary-description": "Brixia, la capital de la Galia Cisalpina, se alió con Roma de forma temprana, lo que permitió una romanización pacífica y única a diferencia de otras tribus celtas. Gracias a esto, hoy podemos admirar frescos que datan del período republicano y seguir su evolución a lo largo de los siglos.",
+          "itinerary-monument": "Mosaicos espectaculares: Obras magníficamente conservadas que demuestran la increíble destreza de los artesanos locales. La vida en una Domus: Comprenderás cómo vivían las familias más ricas de la ciudad gracias al excelente estado de conservación de muros y pavimentos. Ingeniería romana: Veremos de cerca el hipocausto (el avanzado sistema de calefacción central) y la distribución y uso de las distintas estancias.",
+          "itinerary-warning": "Para garantizar la preservación de este magnífico yacimiento arqueológico, el acceso al Parque se realiza exclusivamente en grupos reducidos con turnos cada 20 minutos. Es imprescindible reservar las entradas con antelación, incluyendo la del guía (que es gratuita, pero obligatoria por cuestiones de aforo).",
           "itinerary-warning-link": "https://www.ticketlandia.com/m/fondazione-brescia-musei",
           "itinerary-warning-link-text": "Ticket Fondazione Brescia Musei",
           "itinerary-link": "mailto:lamiaguidadibrescia@proton.me?subject=Prenota_Brescia-Itinerari_romani",
@@ -2141,12 +2144,12 @@
           "img-alt": "Itinerarios históricos - Itinerarios sobre los lugares de la RSI y la Resistencia - Maddalena Carnaghi - La mia guida di Brescia",
           "img-title": "Itinerarios históricos - Itinerarios sobre los lugares de la RSI y la Resistencia - Maddalena Carnaghi - La mia guida di Brescia",
           "itinerary-duration": "1h y media",
-          "itinerary-type": "¡Para todos!",
-          "itinerary-content-opt1": "Un itinerario general que lleva por los lugares de los partisanos, el poder del RSI y la tortura para evocar los episodios más destacados en los que se cumplió la historia y donde nació la Resistencia.",
-          "itinerary-content-opt2": "Itinerario sobre los lugares de poder de la República Social Italiana. Los lugares de represión, de tortura, de espionaje y los personajes destacados.",
-          "itinerary-content-opt3": "Itinerario sobre los lugares de los partisanos: los escondites, los partidos, los  ciclostilos, las represiones, la ayuda narrada a través de los episodios y los personajes destacados.",
-          "itinerary-content-opt4": "Itinerario sobre los lugares de las masacres: los judíos y la deportación, el tribunal, La Loggetta, el UFI narrado a través de los episodios y los personajes más destacados.",
-          "itinerary-content-opt5": "Itinerario sobre los lugares de las mujeres de la Rsistencia.",
+          "itinerary-type": "¡Para todos! Especialmente para mentes curiosas, amantes de la historia contemporánea y quienes deseen descubrir los capítulos más profundos de la memoria histórica de Brescia.",
+          "itinerary-content-opt1": "Opción 1: Itinerario General de la Resistencia: Un recorrido completo para evocar los episodios más destacados donde nació la Resistencia. Caminaremos por los escenarios clave que conectan las acciones partisanas, los centros de poder de la RSI y los lugares de represión.",
+          "itinerary-content-opt2": "Opción 2: Los Lugares de Poder de la RSI: Una ruta centrada en la República Social Italiana en Brescia: los centros de mando, el espionaje, los lugares de detención y tortura, y el análisis de los personajes más destacados del régimen.",
+          "itinerary-content-opt3": "Opción 3: La Ruta Partisana y la Clandestinidad: Descubre el día a día de los partisanos a través de sus refugios, la organización de las brigadas, los ciclostilos (impresión de la prensa clandestina) y las redes de ayuda mutua, todo narrado a través de sus protagonistas.",
+          "itinerary-content-opt4": "Opción 4: Memoria de las Masacres e Injusticias: Un itinerario solemne dedicado a la persecución de la comunidad judía, las deportaciones, el papel del tribunal, la Loggetta y el UFI (Ufficio Informazioni), reviviendo los episodios más oscuros de la ocupación.",
+          "itinerary-content-opt5": "Opción 5: Las Mujeres de la Resistencia: Un emotivo recorrido monográfico dedicado exclusivamente al papel crucial, valiente y muchas veces silenciado de las mujeres en la lucha partisana de Brescia.",
           "itinerary-link": "mailto:lamiaguidadibrescia@proton.me?subject=Prenota_Brescia-Itinerario_Repubblica_Sociale_Italiana_e_Resistenza",
           "itinerary-link-text": "Reserva Brescia - Itinerarios sobre los lugares de la RSI y la Resistencia"
         },
@@ -2158,13 +2161,13 @@
           "img-alt": "Itinerarios históricos - Itinerarios del siglo XVIII - Maddalena Carnaghi - La mia guida di Brescia",
           "img-title": "Itinerarios históricos - Itinerarios del siglo XVIII - Maddalena Carnaghi - La mia guida di Brescia",
           "itinerary-duration": "1h y media",
-          "itinerary-type": "¡Para todos!",
-          "itinerary-content": "El vestíbulo central de la Biblioteca Queriniana (según el horario y la disponibilidad), la Nueva Catedral y la fachada del Palazzo Chiappa, la Piazzetta Legnano con la Casa Vantini y la Iglesia de la Caridad. Como alternativa a la biblioteca, si está cerrada, visita las escaleras del Convento de Santa Chiara o los claustros del Convento de los Santos Faustino y Giovita (para visitar estos lugares hay que solicitar a la universidad).",
-          "itinerary-warning": "Si te interesa el Rococó, el Ridotto del Teatro Grande es perfecto (aunque la entrada es posible solo los fines de semana y con reserva)",
+          "itinerary-type": "¡Para todos! Perfecto para quienes buscan un recorrido elegante, combinando arte, espiritualidad e historia local.",
+          "itinerary-content": "Un itinerario sofisticado por los espacios más refinados de la ciudad: La Nueva Catedral (Duomo Nuovo): Imprescindible en cualquier gran viaje histórico por Brescia. Arquitectura civil y encanto local: Admiraremos la fachada del Palazzo Chiappa y pasearemos por la encantadora Piazzetta Legnano, contemplando la Casa Vantini y la Iglesia de la Caridad. Joyas institucionales: Visitaremos el espectacular vestíbulo central de la Biblioteca Queriniana (itinerario principal, sujeto a horarios de apertura). Nota sobre el recorrido: En caso de que la biblioteca no esté accesible, adaptaremos la ruta visitando las magníficas escaleras del Convento de Santa Chiara o los claustros del Convento de los Santos Faustino y Giovita (bajo petición y disponibilidad de los espacios universitarios).",
+          "itinerary-warning": "Si eres amante del arte Rococó y realizas el tour en sábado o domingo, podemos gestionar la reserva para incluir el impresionante Ridotto del Teatro Grande, uno de los espacios más lujosos y fotogénicos de la ciudad. (Requiere reserva previa obligatoria).",
           "itinerary-link": "mailto:lamiaguidadibrescia@proton.me?subject=Prenota_Brescia-Itinerario_settecentesco",
           "itinerary-link-text": "Reserva Brescia - Itinerarios del siglo XVIII"
         },
-        "tabTitle": "'Itinerarios históricos - Maddalena Carnaghi - La mia guida di Brescia'"
+        "tabTitle": "Itinerarios históricos - Maddalena Carnaghi - La mia guida di Brescia"
       },
       "itineraritema": {
         "amore.yaml": {
@@ -2175,10 +2178,10 @@
           "img-src": "brescia_it_amore.jpg",
           "img-alt": "Itinerarios temáticos - Amor en cada rincón - Maddalena Carnaghi - La mia guida di Brescia",
           "img-title": "Itinerarios temáticos - Amor en cada rincón - Maddalena Carnaghi - La mia guida di Brescia",
-          "itinerary-duration": "1 hora y 45",
-          "itinerary-type": "todos aquellos que quieran descubrir el lado humano de algunos personajes que han contribuido a la historia de nuestra ciudad y algunas historias de amor que han tenido Brescia como escenario.",
+          "itinerary-type": "ideal para quienes desean descubrir el lado más humano de los personajes que forjaron nuestra historia y conocer las historias de amor que tuvieron a Brescia como escenario inolvidable.",
+          "itinerary-duration": "1 hora y 45 ideal para quienes desean descubrir el lado más humano de los personajes que forjaron nuestra historia y conocer las historias de amor que tuvieron a Brescia como escenario inolvidable.'",
           "itinerary-content": "lugares que han sido escenario de amores, a menudo contrastados, entre algunos de los protagonistas de la historia de la ciudad. Desde la Alta Edad Media, pasando por el período de los señoríos, los amantes en el convento a finales del siglo XVII, la gran temporada de los salones del siglo XVIII, luego la novela que tiene por protagonista al héroe de los X Días y, para concluir, dos protagonistas del siglo XX en Brescia.",
-          "itinerary-description": "la ciudad del amor está cerca, Verona... ¿Pero tiene un final feliz la famosa historia que preserva la ciudad veneta? Si Verona es romántica, ¡nuestra Brescia también puede hacerlo! Historias conmovedoras, no siempre con un final feliz (¡al contrario!), pero con giros y vueltas notables que nos permitirán, aunque sea de forma ligera, repasar algunos momentos clave de la historia de la ciudad y conocer más de cerca a algunos de sus protagonistas.'",
+          "itinerary-description": "Descubriremos los rincones de la ciudad que fueron testigos de romances legendarios, a menudo marcados por el conflicto y el destino. Nuestro recorrido nos llevará desde los dramas de la Alta Edad Media y las intrigas del periodo de los Señoríos, hasta las historias de amantes furtivos en los conventos de finales del siglo XVII. Exploraremos la sofisticada atmósfera de los salones del siglo XVIII, donde el amor se mezclaba con la política, y reviviremos la novela real protagonizada por uno de los héroes de las Diez Jornadas de Brescia. Para finalizar, pondremos rostro a la pasión de dos grandes protagonistas del siglo XX bresciano. Un itinerario para redescubrir la historia de la ciudad a través del corazón de quienes la vivieron.",
           "itinerary-link": "mailto:lamiaguidadibrescia@proton.me?subject=Prenota_Brescia-L'amore_in_ogni_angolo",
           "itinerary-link-text": "Reserva Brescia - Amor en cada rincón"
         },
@@ -2191,27 +2194,28 @@
           "img-alt": "Itinerarios temáticos - El castillo o El Halcón de Italia - Maddalena Carnaghi - La mia guida di Brescia",
           "img-title": "Itinerarios temáticos - El castillo o El Halcón de Italia - Maddalena Carnaghi - La mia guida di Brescia",
           "itinerary-duration": "2 horas",
-          "itinerary-type": "Todos aquellos que quieren entender cómo ha cambiado la defensa de un baluarte militar a lo largo de los siglos y la historia de nuestra ciudad. ¡Vamos a caminar un poco!",
-          "itinerary-content": "Para conocerlo todo del castillo a través de los puentes levadizos, la torre del homenaje, las cañoneras y los baluartes. Solo se planifican visitas al aire libre, sin entrar en los museos.",
-          "itinerary-description": "¡Cuántas cosas se pueden descubrir sobre defensa militar mientras uno se divierte! Explorando desde la puerta principal del castillo hasta el descenso por la Porta del Soccorso, se puede entender la función de cada detalle y cómo ha cambiado la defensa tras la llegada de la pólvora. La culminación de la experiencia será el descubrimiento de la parte más antigua: la torre de los Visconti, que oculta un corazón romano aún más arcaico. El viaje en el tiempo continúa a lo largo de las murallas que permiten revivir los momentos más importantes en los que la ciudad fue conquistada por los franceses imperiales en 1512 y durante los diez días de resistencia de Brescia contra los austríacos (¡Precisamente porque los invasores dominaron desde el castillo!).",
+          "itinerary-type": "Qué visitamos: Todo el castillo, lo conoceremos a través de los puentes levadizos, la torre del homenaje, las cañoneras y los baluartes. Solo se planifican visitas al aire libre (sin entrar en los museos).",
+          "itinerary-monument": "Una fortaleza viva. ¡Es asombroso cuánto se puede aprender sobre defensa militar mientras disfrutas de un paseo único! Desde la entrada principal hasta el descenso por la Porta del Soccorso, descubriremos la función de cada baluarte y cómo la llegada de la pólvora transformó por completo la arquitectura defensiva. El punto culminante de la experiencia nos llevará a la parte más antigua de la fortaleza: la Torre de los Visconti, que oculta en su interior un corazón romano aún más remoto. El viaje continúa recorriendo las murallas para revivir los episodios más intensos de nuestra historia: desde el dramático saqueo francés de 1512 hasta la heroica resistencia de las Diez Jornadas de Brescia contra los austríacos en 1849. Entenderemos, sobre el terreno, por qué dominar el castillo significaba controlar el destino de toda la ciudad.",
+          "itinerary-description": "¡Es asombroso cuánto se puede aprender sobre defensa militar mientras disfrutas de un paseo único! Desde la entrada principal hasta el descenso por la Porta del Soccorso, descubriremos la función de cada baluarte y cómo la llegada de la pólvora transformó por completo la arquitectura defensiva.El punto culminante de la experiencia nos llevará a la parte más antigua de la fortaleza: la Torre de los Visconti, que oculta en su interior un corazón romano aún más remoto. El viaje continúa recorriendo las murallas para revivir los episodios más intensos de nuestra historia: desde el dramático saqueo francés de 1512 hasta la heroica resistencia de las Diez Jornadas de Brescia contra los austríacos en 1849. Entenderemos, sobre el terreno, por qué dominar el castillo significaba controlar el destino de toda la ciudad.",
           "itinerary-link": "mailto:lamiaguidadibrescia@proton.me?subject=Prenota_Brescia-Il_castello",
-          "itinerary-link-text": "Reserva Brescia - El castillo"
+          "itinerary-link-text": "Reserva Brescia - El castillo",
+          "itinerary-warning": "La visita permite disfrutar de una de las mejores vistas panorámicas de Brescia mientras desvelamos los secretos de este coloso de piedra."
         },
         "description.txt": "",
         "donne.yaml": {
           "id": "donne",
           "title": "Brescia",
-          "title2": "Los caminos sobre las mujeres",
-          "subtitle": "Cuatro caminos para redescubrir los rostros de mujeres ocultas por la ciudad",
+          "title2": "Brescia en femenino",
+          "subtitle": "Cuatro rutas para redescubrir los rostros de mujeres que la historia ha ocultado en nuestra ciudad.",
           "img-src": "brescia_it_donne.jpg",
           "img-alt": "Itinerarios temáticos - Los caminos sobre las mujeres - Maddalena Carnaghi - La mia guida di Brescia",
           "img-title": "Itinerarios temáticos - Los caminos sobre las mujeres- Maddalena Carnaghi - La mia guida di Brescia",
           "itinerary-duration": "1h y media",
           "itinerary-type": "¡Todos!",
-          "itinerary-content-opt1": "Las protagonistas del Museo de Santa Giulia.",
-          "itinerary-content-opt2": "Los rostros de mujeres y protagonistas femeninas en la Pinacoteca de Arte Tosio-Martinengo",
-          "itinerary-content-opt3": "Las mujeres que se cuentan a ellas mismas en la historia de Brescia",
-          "itinerary-content-opt4": "las mujeres que formaron parte de la Resistencia",
+          "itinerary-content-opt1": "Opción 1: Las voces femeninas del Museo de Santa Giulia: Un recorrido por el monasterio para descubrir la influencia y el legado de las mujeres que habitaron y dieron forma a este espacio sagrado.",
+          "itinerary-content-opt2": "Opción 2: Rostros y protagonistas femeninas en la Pinacoteca Tosio Martinengo: Una visita para redescubrir la colección a través de las mujeres representadas en sus lienzos y las historias que esconden sus rostros.",
+          "itinerary-content-opt3": "Opción 3: Las mujeres que se narran en la historia de Brescia: Un viaje a través del tiempo donde las propias protagonistas toman la palabra para contarnos la evolución de la ciudad desde su perspectiva.",
+          "itinerary-content-opt4": "Opción 4: Las heroínas de la Resistencia bresciana: Un itinerario dedicado a las mujeres que, con valentía y determinación, formaron parte activa de la lucha por la libertad en un momento crucial de la historia de Brescia y de Italia.",
           "itinerary-description": null,
           "itinerary-link": "mailto:lamiaguidadibrescia@proton.me?subject=Prenota_Brescia-I_percorsi_sulle_donne",
           "itinerary-link-text": "Contacta conmigo para saber más"
@@ -2229,7 +2233,7 @@
         },
         "menu": "Itinerarios temáticos",
         "nav": "6",
-        "pageTitle": "'Itinerarios temáticos'",
+        "pageTitle": "Itinerarios temáticos",
         "pinacoteca.yaml": {
           "id": "pinacoteca",
           "title": "Brescia",
@@ -2240,14 +2244,14 @@
           "img-title": "Itinerarios temáticos - La Pinacoteca Tosio-Martinengo - Maddalena Carnaghi - La mia guida di Brescia",
           "itinerary-duration": "2 horas",
           "itinerary-type": "Para todos y aún más para los aficionionados a la pintura.",
-          "itinerary-description": "en la National Gallery de Londres se pueden admirar obras de nuestros maestros brescianos del 1500... mientras que nosotros las tenemos en un espacio superlativo que quizás no sea suficientemente conocido. La nueva restauración y acondicionamiento, que tuvo lugar en 2018, ha restaurado el aspecto de la casa señorial, tanto por el recorrido circular como por la iluminación, la disposición de los espacios y los techos... En este contexto noble y elegante, cuyas paredes aterciopeladas ofrecen colores en diálogo con los contenidos en las pinturas, se presenta una colección de valor excepcional. Comienza con el maestro de la pintura Brescia, Vincenzo Foppa, pasa a la visión de dos obras pequeñas y preciosas del joven Rafael, cruza la gran pintura lombarda del 1500 con las obras maestras de Romanino, Moretto, Lotto y Savoldo, llega ante el complejo ciclo de Padernello del Pitocchetto y continúa en una sucesión asombrosa hasta cerrar el círculo con obras maestras de Hayez y Canova.",
-          "itinerary-warning": "Se recomienda reservar al siguiente enlace y es obligatorio para los grupos al siguiente enlace",
+          "itinerary-description": "Es sorprendente pensar que mientras la National Gallery de Londres exhibe con orgullo obras de nuestros maestros brescianos del siglo XVI, nosotros tenemos la suerte de custodiarlas en un espacio sencillamente superlativo. La profunda restauración y el nuevo acondicionamiento de 2018 han devuelto a la Pinacoteca su esplendor de casa señorial, optimizando el recorrido circular, la iluminación y la recuperación de sus magníficos techos. En este entorno noble y elegante, las paredes revestidas de terciopelo ofrecen una paleta de colores que dialoga armoniosamente con las pinturas, presentando una colección de un valor excepcional. El viaje comienza con el gran maestro Vincenzo Foppa y continúa con la delicada visión de dos joyas de un joven Rafael. El recorrido atraviesa el siglo XVI lombardo con las obras maestras de Romanino, Moretto, Lotto y Savoldo, se detiene ante el fascinante ciclo de Padernello de \"Il Pitocchetto\" y culmina, en una sucesión asombrosa, con el genio de Hayez y Canova.",
+          "itinerary-warning": "Se recomienda realizar la reserva con antelación para particulares y es obligatoria para grupos. Puede gestionar sus entradas en el siguiente enlace:",
           "itinerary-warning-link": "https://www.ticketlandia.com/m/fondazione-brescia-musei",
           "itinerary-warning-link-text": "Ticket Fondazione Brescia Musei",
           "itinerary-link": "mailto:lamiaguidadibrescia@proton.me",
           "itinerary-link-text": "Reserva Brescia - La Pinacoteca Tosio-Martinengo"
         },
-        "tabTitle": "'Itinerarios temáticos - Maddalena Carnaghi - La mia guida di Brescia'"
+        "tabTitle": "Itinerarios temáticos - Maddalena Carnaghi - La mia guida di Brescia"
       },
       "regalavisita": {
         "buono.yaml": {
