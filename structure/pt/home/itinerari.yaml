@@ -1,0 +1,29 @@
+title: Los itinerarios
+id: itinerari
+img-alt: Piede della Vittoria Alata - Visita guidata di Brescia romana/itinerario
+  turistico del Parco Archeologico di Brixia/Tempio Capitolino - Maddalena Carnaghi
+  - La mia guida di Brescia gli - itinerari
+img-src: home_itinerari.jpg
+img-title: Piede della Vittoria Alata - Visita guidata di Brescia romana/itinerario
+  turistico del Parco Archeologico di Brixia/Tempio Capitolino - Maddalena Carnaghi
+  - La mia guida di Brescia gli - itinerari
+subtitles:
+- subtitle-id: '0'
+  subtitle-smallfont1: "Brescia, mi ciudad, y los lagos que la rodean,
+    se prestan a diferentes tipos de visitas guiadas, descubre conmigo:"
+vlinks:
+- vlink-id: '0'
+  vlink-link: itinerariclassici
+  vlink-text: "los itinerarios <strong>clásicos</strong>"
+- vlink-id: '1'
+  vlink-link: itinerarididattici
+  vlink-text: los itinerarios <strong>educativos</strong>
+- vlink-id: '2'
+  vlink-link: itineraritema
+  vlink-text: "los itinerarios <strong>temáticos</strong>"
+- vlink-id: '3'
+  vlink-link: itineraristorici
+  vlink-text: "los itinerarios <strong>históricos</strong>"
+- vlink-id: '4'
+  vlink-link: itinerarilaghi
+  vlink-text: los itinerarios <strong>de los lagos</strong>

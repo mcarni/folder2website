@@ -1,0 +1,26 @@
+collapse: collapse
+collapse-class: row my-5 justify-content-center collapse collapseregalo
+id: collapseregalo
+subtitles:
+- subtitle-id: '0'
+  subtitle-smallfont-azzurrino: "<strong>Regala cultura: Cupones para mis visitas guiadas</strong>"
+  subtitle-smallfont1: "¿Cómo funciona? Cupón básico (18 €): Válido para la participación de una persona en dos tours a elegir (o para dos personas en un mismo tour). [Precio base: 9 € por tour]. Cupón exclusivo: Si buscas un detalle único, también puedes regalar una visita guiada privada y exclusiva. ¡Escríbeme! Cuéntame tu idea y preparemos juntos el regalo perfecto."
+- subtitle-id: '1'
+  subtitle-smallfont-azzurrino: "<strong>¡Elige el itinerario ylisto!</strong>"
+  subtitle-smallfont1: "Descubre todas las opciones disponibles haciendo clic en el enlace de abajo. Encuentra el itinerario perfecto para ti o sorprende a alguien especial con un regalo inolvidable. Al final, en contactos: ¡Escríbeme!"
+vlinks:
+- vlink-id: '0'
+  vlink-link: itinerariclassici
+  vlink-text: los itinerarios <strong>clásicos</strong>
+- vlink-id: '1'
+  vlink-link: itinerarididattici
+  vlink-text: los itinerarios <strong>educativos</strong>
+- vlink-id: '2'
+  vlink-link: itineraritema
+  vlink-text: los itinerarios <strong>a tema</strong>
+- vlink-id: '3'
+  vlink-link: itineraristorici
+  vlink-text: los itinerarios <strong>histórico</strong>
+- vlink-id: '4'
+  vlink-link: itinerarilaghi
+  vlink-text: los itinerarios <strong>de los lagos</strong>

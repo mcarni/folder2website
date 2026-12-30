@@ -1,0 +1,19 @@
+title: Una colección de vídeos para descubrir Brescia
+id: brescia
+subtitles:
+- subtitle-id: '1'
+  subtitle-title: "El Barrio del Carmine:"
+  subtitle-video: 'https://www.youtube.com/embed/DKBG_fWxU_g'
+  subtitle-smallfont1: "Un rincón sorprendente que te transportará al pasado para mostrarte la auténtica vida bresciana."
+- subtitle-id: '2'
+  subtitle-title: "La Strada del Soccorso"
+  subtitle-video: 'https://www.youtube.com/embed/X7tsP5tpUFM'
+  subtitle-smallfont1: "Descubre el hermoso –y fatal– pasadizo secreto que forzó la rendición de nuestra ciudad por partida doble."
+- subtitle-id: '3'
+  subtitle-title: "Las murallas de la ciudad"
+  subtitle-video: 'https://www.youtube.com/embed/PqojzoJZAXw'
+  subtitle-smallfont1: "¿Cómo era la ciudad en la época romana? Entiende su fisionomía y su espectacular evolución arquitectónica."
+- subtitle-id: '4'
+  subtitle-title: "La Fuente di Mompiano"
+  subtitle-video: 'https://www.youtube.com/embed/ddt5DhuLfvc'
+  subtitle-smallfont1: "Un secreto bajo tierra. Explora esta joya poco conocida cuya historia es vital para entender la ciudad."

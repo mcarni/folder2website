@@ -1,0 +1,47 @@
+title: In evidenza
+id: evidenza
+title2: <em>Le proposte legate al mese:</em>
+img-alt: "Visita guidata del Castello di Brescia - Itinerario turistico del Falcone d'Italia - Tour di Brescia - Maddalena Carnaghi - La mia guida di Brescia - in evidenza"
+img-src: home_inevidenza.jpg
+img-title: "Visita guidata del Castello di Brescia - Itinerario turistico del Falcone d'Italia - Tour di Brescia - Maddalena Carnaghi - La mia guida di Brescia - in evidenza"
+subtitles:
+- subtitle-id: '0'
+  subtitle-title: "¡Al ataque! El Castillo de Brescia desde la Ruta del Socorro (Strada del Soccorso)"
+  subtitle-link: evidenza#castello7mar
+  subtitle-link-text: "per saperne di pi\xF9"
+  subtitle-smallfont1: Sabato 7 marzo ore 14:45
+- subtitle-id: '1'
+  subtitle-title: 'La experiencia: Redescubre la península más famosa del lago con una visita guiada que combina la magia de un paseo en barco y el encanto de sus callejuelas al caer la tarde.'
+  subtitle-link: evidenza#Sirmione13mar
+  subtitle-link-text: "per saperne di pi\xF9"
+  subtitle-smallfont1: Venerdì 13 marzo ore 18:00
+- subtitle-id: '2'
+  subtitle-title: '¡Así se vivieron las Diez Jornadas de Brescia!'
+  subtitle-link: evidenza#Xgiornate14mar
+  subtitle-link-text: "per saperne di pi\xF9"
+  subtitle-smallfont1: Sabato 14 marzo ore 15:00
+- subtitle-id: '3'
+  subtitle-title: Dos mil años de historia... ¡y qué bien llevados!
+  subtitle-link: evidenza#2mila15mar
+  subtitle-link-text: "per saperne di pi\xF9"
+  subtitle-smallfont1: Domenica 15 marzo ore 10:30
+- subtitle-id: '4'
+  subtitle-title: 'Brescia en guerra: Los años de la Resistencia (1943-1945)'
+  subtitle-link: evidenza#Resistenza18apr
+  subtitle-link-text: "per saperne di pi\xF9"
+  subtitle-smallfont1: Sabato 18 aprile ore 15:00
+- subtitle-id: '5'
+  subtitle-title: "Secretos y esencia del Barrio del Carmine, uno de los lugares con más personalidad de Brescia."
+  subtitle-link: evidenza#carmine19apr
+  subtitle-link-text: "per saperne di pi\xF9"
+  subtitle-smallfont1: Domenica 19 aprile ore 10:00
+- subtitle-id: '6'
+  subtitle-title: Sirmione al tramonto
+  subtitle-link: evidenza#sirmione24apr
+  subtitle-link-text: "per saperne di pi\xF9"
+  subtitle-smallfont1: Venerdì 24 aprile ore 18:00
+- subtitle-id: '7'
+  subtitle-title: "All'attacco! Il castello di Brescia dalla Strada del soccorso"
+  subtitle-link: evidenza#castello26apr
+  subtitle-link-text: "per saperne di pi\xF9"
+  subtitle-smallfont1: Domenica 26 aprile ore 10:00

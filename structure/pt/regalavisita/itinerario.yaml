@@ -1,0 +1,20 @@
+id: itinerario
+subtitles:
+- subtitle-title: ¡Elige el itinerario ylisto!
+  subtitle-smallfont1: "Haz clic en el enlace de abajo y elige el itinerario que mejor se adapta a ti o a la persona a quien lo quieres regalar"
+vlinks:
+- vlink-id: '0'
+  vlink-link: itinerariclassici
+  vlink-text: "los itinerarios <strong>clásicos</strong>"
+- vlink-id: '1'
+  vlink-link: itinerarididattici
+  vlink-text: los itinerarios <strong>educativos</strong>
+- vlink-id: '2'
+  vlink-link: itineraritema
+  vlink-text: "los itinerarios <strong>temáticos</strong>"
+- vlink-id: '3'
+  vlink-link: itineraristorici
+  vlink-text: "los itinerarios <strong>históricos</strong>"
+- vlink-id: '4'
+  vlink-link: itinerarilaghi
+  vlink-text: los itinerarios <strong>de los lagos</strong>

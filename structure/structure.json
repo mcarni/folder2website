@@ -1315,7 +1315,7 @@
             }
           ]
         },
-        "icon": "heart",
+        "icon": "heart-circle-check",
         "menu": "Una guía para ti",
         "nav": "2",
         "pageTitle": "¡Una guía para ti!",
@@ -3640,7 +3640,7 @@
             }
           ]
         },
-        "icon": "heart",
+        "icon": "heart-circle-check",
         "menu": "Una guida per te",
         "nav": "2",
         "pageTitle": "Una guida per te!",
@@ -4647,7 +4647,2333 @@
         "tabTitle": "Regala una visita - Maddalena Carnaghi - La mia guida di Brescia"
       }
     },
-    "pl": {}
+    "pl": {},
+    "pt": {
+      "calendario": {
+        "agosto.yaml": {
+          "title": "Agosto",
+          "id": "collapseAug",
+          "collapse": "",
+          "collapse-class": "row my-2 justify-content-center collapse",
+          "events": [
+            {
+              "event-id": "0",
+              "event-title": "Per bresciani che vogliono conoscere il Museo di Santa Giulia",
+              "event-header1": "Sabato 30/08",
+              "event-header2": "ore 10:00",
+              "event-header3": "",
+              "event-header4": "",
+              "event-text": "Avete mai pensato “tanto è qui vicino al Museo di Santa Giulia ci andrò più avanti”? Volete una visita guidata dei reperti più significativi e appropriarvi del vostro museo? Prenotate entro il 27 agosto",
+              "event-link": "mailto:lamiaguidadibrescia@proton.me?subject=Per_bresciani_che_vogliono_conoscere_il_Museo_di_Santa_Giulia-agosto",
+              "event-link-text": "Contattami per saperne di più"
+            },
+            {
+              "event-id": "1",
+              "event-title": "Dentro da questa triplice cerchia di mura, ove tradotto è già in pietre vive quel libro religioso ch'io mi pensai preposto ai riti della patria e dei vincitori latini chiamato Il Vittoriale",
+              "event-header1": "Domenica 31/08",
+              "event-header2": "ore 10:00",
+              "event-header3": "",
+              "event-header4": "",
+              "event-text": "Avete mai colto ogni riferimento, ogni metafora scolpita nei 9 ettari del Giardino del Vittoriale? Volete visitare il parco con una guida abilitata? Prenotate entro il 27 Agosto",
+              "event-link": "mailto:lamiaguidadibrescia@proton.me?subject=Per_bresciani_che_vogliono_conoscere_il_Vittoriale",
+              "event-link-text": "Contattami per saperne di più"
+            }
+          ]
+        },
+        "aprile.yaml": {
+          "title": "Aprile",
+          "id": "collapseApr",
+          "collapse": "",
+          "collapse-class": "row my-2 justify-content-center collapse",
+          "events": [
+            {
+              "event-id": "0",
+              "event-title": "Ora e sempre Resistenza",
+              "event-header1": "Sabato 18/04",
+              "event-header2": "ore 15:00",
+              "event-header3": "",
+              "event-text": "Per capire come si viveva a Brescia tra il settembre 1943 3 l'aprile 1945: scoprendo i nascondigli dei partigiani, le tecniche delle staffette, i luoghi delle torture e le persone che a Brescia si sono distinti e distinte per il loro eroismo",
+              "event-link": "mailto:lamiaguidadibrescia@proton.me?subject=la_resistenza",
+              "event-header4": "<p>In collaborazione con :</p> <a class=\"text-reset text-decoration-none\" href=\"https://www.centrosanclemente.it/livello-unico/corso-brixia-quando-in-citta-si-parlava-latino.html\" target=\"_blank\" rel=\"noopener noreferrer\"><img src=\"/images/logo-centrosanclemente-h50.png\" alt=\"Centro San Clemente Link\"></a>",
+              "event-link-text": "Contattami per saperne di più"
+            },
+            {
+              "event-id": "1",
+              "event-title": "Il Carmine come non lo avete mai visto!",
+              "event-header1": "Domenica 19/04",
+              "event-header2": "ore 10:00",
+              "event-header3": "",
+              "event-header4": "",
+              "event-text": "Per conoscere il quartiere unico che ha permesso lo sviluppo economico della città, tra mercanti e artigiani",
+              "event-link": "mailto:lamiaguidadibrescia@proton.me?subject=il_Carmine",
+              "event-link-text": "Contattami per saperne di più"
+            },
+            {
+              "event-id": "2",
+              "event-title": "Sirmione al tramonto",
+              "event-header1": "Venerdì 24/04",
+              "event-header2": "ore 18:00",
+              "event-header3": "",
+              "event-header4": "",
+              "event-text": "Sirmione da ricoprire con tour in barca sul far della sera di mezz’ora, passando sotto I ponti, scoprendo le bolle della sorgente termale e vedendo le maestuose rovine delle cosidette “Grotte di Catullo” e poi passeggiata tra le viuzze incantate il tutto condito dalle spiegazioni di una guida abilitata",
+              "event-link": "mailto:lamiaguidadibrescia@proton.me?subject=Sirmione_al_tramonto-maggio",
+              "event-link-text": "Contattami per saperne di più"
+            },
+            {
+              "event-id": "3",
+              "event-title": "Scopriamo il Castello di Brescia percorrendo la strada del soccorso",
+              "event-header1": "Domenica 26/04",
+              "event-header2": "ore 10:00",
+              "event-header3": "",
+              "event-header4": "",
+              "event-text": "Per chi si reca spesso in castello ma vorrebbe conoscere meglio la sua storia e la sua evoluzione e scoprire quella maledetta strada del Soccorso che per ben 2 volte ha portato i bresciani al massacro. Ricorrono in questi giorni le X Giornate di Brescia (23 marzo, 1 aprile 1849).",
+              "event-link": "mailto:lamiaguidadibrescia@proton.me?subject=Scopriamo_il_castello",
+              "event-link-text": "Contattami per saperne di più"
+            }
+          ]
+        },
+        "aprile2025.yaml": {
+          "title": "Aprile",
+          "id": "collapseApr",
+          "collapse": "",
+          "collapse-class": "row my-2 justify-content-center collapse",
+          "events": [
+            {
+              "event-id": "0",
+              "event-title": "Per bresciani che vogliono conoscere il Museo di Santa Giulia",
+              "event-header1": "Domenica 07/04",
+              "event-header2": "ore 16:00",
+              "event-header3": "",
+              "event-header4": "",
+              "event-text": "Avete mai pensato “tanto è qui vicino al Museo di Santa Giulia ci andrò più avanti”? Volete una visita guidata dei reperti più significativi e appropriarvi del vostro museo? Prenotate entro il 3 aprile",
+              "event-link": "mailto:lamiaguidadibrescia@proton.me?subject=Per_bresciani_che_vogliono_conoscere_il_Museo_di_Santa_Giulia",
+              "event-link-text": "Contattami per saperne di più"
+            },
+            {
+              "event-id": "1",
+              "event-title": "Sirmione al tramonto",
+              "event-header1": "Venerdì 19/04",
+              "event-header2": "ore 18:00",
+              "event-header3": "",
+              "event-header4": "",
+              "event-text": "Sirmione da ricoprire con tour in barca sul far della sera di mezz’ora, passando sotto I ponti, scoprendo le bolle della sorgente termale e vedendo le maestuose rovine delle cosidette “Grotte di Catullo” e poi passeggiata tra le viuzze incantate il tutto condito dalle spiegazioni di una guida abilitata",
+              "event-link": "mailto:lamiaguidadibrescia@proton.me?subject=Sirmione_al_tramonto-aprile",
+              "event-link-text": "Contattami per saperne di più"
+            },
+            {
+              "event-id": "2",
+              "event-title": "Il Risorgimento ti aspetta",
+              "event-header1": "Domenica 20/04",
+              "event-header2": "ore 10:00",
+              "event-header3": "",
+              "event-header4": "",
+              "event-text": "Se non avete ancora visitato il Museo del Risorgimento e volete visitarlo con una guida abilitata, fatevi avanti. Prenotate entro il 10 aprile",
+              "event-link": "mailto:lamiaguidadibrescia@proton.me?subject=Il_Risorgimento_ti_aspetta",
+              "event-link-text": "Contattami per saperne di più"
+            },
+            {
+              "event-id": "3",
+              "event-title": "I Luoghi della Resistenza a Brescia",
+              "event-header1": "Domenica 28/04",
+              "event-header2": "ore 18:00",
+              "event-header3": "",
+              "event-header4": "",
+              "event-text": "Se siete interessati a scoprire dove si riuniva il Comitato di Liberazione Nazionale, dov’era l’ufficio di controspionaggio, dove si nascondevano i partigiani, il ruolo dell’Oratorio della Pace, dove reclutavano le SS e molto altro, venite!",
+              "event-link": "mailto:lamiaguidadibrescia@proton.me?subject=I_Luoghi_della_Resistenza_a_Brescia",
+              "event-link-text": "Contattami per saperne di più"
+            }
+          ]
+        },
+        "description.txt": "'¡Descubre Brescia conmigo! Organizo rutas para grupos pequeños en las que nos divertimos mientras desvelamos los secretos mejor guardados de la ciudad. Me encanta transformar la historia oficial en una narrativa apasionante, salpicada de curiosidades, para que comprendas de forma amena cómo ha evolucionado nuestra ciudad y su provincia a lo largo de los siglos.'",
+        "dicembre.yaml": {
+          "title": "Dicembre",
+          "id": "collapseDec",
+          "collapse": "",
+          "collapse-class": "row my-2 justify-content-center collapse",
+          "events": [
+            {
+              "event-id": "0",
+              "event-title": "per scoprire il Museo \"La Leonessa d’Italia”",
+              "event-header1": "Visita con una guida turistica abilitata il Museo del Risorgimento",
+              "event-header2": "Domenica 08/12",
+              "event-header3": "ore 10:00",
+              "event-header4": "",
+              "event-text": "Se non avete ancora visitato il Museo del Risorgimento e volete visitarlo con una guida abilitata, fatevi avanti. Il Museo è ancora gratuito fino a dicembre per i residenti a Brescia. Prenotate entro il 1° dicembre.",
+              "event-link": "mailto:lamiaguidadibrescia@proton.me?subject=La_Leonessa_dItalia",
+              "event-link-text": "Contattami per saperne di più"
+            },
+            {
+              "event-id": "1",
+              "event-title": "Duemila anni di storia e non sentirli",
+              "event-header1": "Domenica 08/12",
+              "event-header2": "ore 15:00",
+              "event-header3": "",
+              "event-header4": "",
+              "event-text": "Visita guidata tra le Piazze di Brescia, passando per il Corridoio Unesco nel Monastero di Santa Giulia e sul podio del Tempio Capitolino, visitando il Duomo Vecchio per poi proseguire con il Duomo Nuovo, il Broletto, Piazza Loggia e, per concludere, Piazza Vittoria. Tanti aneddoti curiosi per scoprire la nostra città\":\" si parte dal periodo romano e si arriva al 1932! In collaborazione con l’associazione Blu Balena",
+              "event-link": "mailto:lamiaguidadibrescia@proton.me?subject=Duemila_anni_di_storia_e_non_sentirli",
+              "event-link-text": "Contattami per saperne di più"
+            },
+            {
+              "event-id": "2",
+              "event-title": "Scopriamo il Castello di Brescia percorrendo la strada del soccorso",
+              "event-header1": "Domenica 15/12",
+              "event-header2": "ore 15:00",
+              "event-header3": "",
+              "event-header4": "",
+              "event-text": "Per chi si reca spesso in castello ma vorrebbe conoscere meglio la sua storia e la sua evoluzione e scoprire quella maledetta strada del Soccorso che per ben 2 volte ha portato i bresciani al massacro. In collaborazione con l’associazione Blu Balena",
+              "event-link": "mailto:lamiaguidadibrescia@proton.me?subject=Scopriamo_il_castello",
+              "event-link-text": "Contattami per saperne di più"
+            }
+          ]
+        },
+        "febbraio.yaml": {
+          "title": "Febbraio",
+          "id": "collapseFeb",
+          "collapse": "",
+          "collapse-class": "row my-2 justify-content-center collapse",
+          "events": [
+            {
+              "event-id": "0",
+              "event-title": "Brescia, l'amore in ogni angolo",
+              "event-header1": "Visita guidata nel centro di Brescia raccontando, attraverso le storie d'amore, l'evoluzione storica della città",
+              "event-header2": "Domenica 09/02",
+              "event-header3": "ore 10:30",
+              "event-header4": "",
+              "event-text": "I rapporti sentimentali sono l'occasione per raccontare la storia di grandi personaggi che hanno agito sul territorio cittadino. Dal periodo longobardo, al Novecento, passando per le storie d'amore ambientate dal Boccaccio a Brescia o che hanno coinvolto i nostri eroi risorgimentali. E' possibile prenotarsi entro il 04 febbraio.",
+              "event-link": "mailto:lamiaguidadibrescia@proton.me?subject=L_amore_ad_ogni_angolo",
+              "event-link-text": "Contattami per saperne di più"
+            },
+            {
+              "event-id": "1",
+              "event-title": "Ti porto a Brescia!",
+              "event-header1": "Visita guidata tesa a far conoscere il centro di Brescia a chi viene da fuori",
+              "event-header2": "Domenica 16/02",
+              "event-header3": "ore 10:00",
+              "event-header4": "",
+              "event-text": "Visita guidata tra le Piazze di Brescia, passando per il Corridoio Unesco nel Monastero di Santa Giulia e sul podio del Tempio Capitolino, visitando il Duomo Vecchio per poi proseguire con il Duomo Nuovo, il Broletto, Piazza Loggia e, per concludere, Piazza Vittoria. Tanti aneddoti curiosi per scoprire la nostra città\":\" si parte dal periodo romano e si arriva al 1932!",
+              "event-link": "mailto:lamiaguidadibrescia@proton.me?subject=ti_porto_a_Brescia",
+              "event-link-text": "Contattami per saperne di più"
+            },
+            {
+              "event-id": "2",
+              "event-title": "Ultima visita guidata alla mostra di Khalid Albaih \"la stagione della migrazione a nord\"",
+              "event-header1": "Ultimo appuntamento con una mostra che ci permette di riflettere sul nostro presente, attraverso i disegni sintetici ma potentissimi di Khalid Albaih",
+              "event-header2": "Sabato 22/02",
+              "event-header3": "ore 15:40",
+              "event-header4": "",
+              "event-text": "<p>Una mostra, promossa in consonanza con il Festival della pace, che invita a conoscere la situazione del Sudan, a riflettere sull'importanza dell'art-attivismo, di un'arte che guarda all'oggi e che ha saputo usare internet per diffondere quanto accade nei paesi sottoposti a censura. Il tutto attraverso l'arte di Khalid Albaih, disegnatore politico dalla matita acuminata, sagace e abilissima nel porci domande e aprire speranze.<br><br> Il tutto attraverso l'arte di Khalid Albaih, disegnatore politico dalla matita acuminata, sagace e abilissima nel porci domande e aprire speranze. E' possibile fare una donazione diretta all'ospedale di Khartoum a questo link:</p> <a class=\"text-reset text-decoration-none\" href=\"https://donazioni.emergency.it/sudan/~mia-donazione?ns_ira_cr_arg=IyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMF6%2BoxeB30wH9dBMwy%2BSLQeLMZmD0XMJ4eaNdwrtjDs2ySCINf28xypHNAVzMfSIJlyxshYpLmwtFcv0437rNu&_cv=1\" target=\"_blank\" rel=\"noopener noreferrer\"><img src=\"/images/logo-emergency-h100.png\" alt=\"Donazione Emergency\"></a>",
+              "event-link": "mailto:lamiaguidadibrescia@proton.me?subject=Khalid_Albaih",
+              "event-link-text": "Contattami per saperne di più"
+            },
+            {
+              "event-id": "3",
+              "event-title": "Passeggiata esplorativa del Castello di Brescia che ripercorre il percorso compiuto dagli imperiali durante il Sacco di Brescia",
+              "event-header1": "Il racconto dell'assalto del Castello dalla strada del soccorso, proprio come avvenne il 19 febbraio del 1512 (e come poi si è ripetuto nel 1849), quando i nemici della città portarono soccorso a chi assediava la città chiuso nelle mura del Falcone d'Italia",
+              "event-header2": "Domenica 23/02",
+              "event-header3": "ore 15:00",
+              "event-header4": "",
+              "event-text": "Per chi si reca spesso in castello ma vorrebbe conoscere meglio la sua storia e la sua evoluzione e capire il ruolo di quella maledetta strada del Soccorso che per ben 2 volte ha portato la distruzione della città e il massacro dei suoi cittadini. Solo in caso di bel tempo. E' possibile prenotarsi sino al giorno 16 febbraio",
+              "event-link": "mailto:lamiaguidadibrescia@proton.me?subject=Scopriamo_il_castello",
+              "event-link-text": "Contattami per saperne di più"
+            }
+          ]
+        },
+        "gennaio.yaml": {
+          "title": "Gennaio",
+          "id": "collapseJan",
+          "collapse": "",
+          "collapse-class": "row my-2 justify-content-center collapse",
+          "events": [
+            {
+              "event-id": "0",
+              "event-title": "Visita guidata alla mostra di Khalid Albaih \"la stagione della migrazione a nord\"",
+              "event-header1": "I proventi verranno destinati interamente all'ospedale della capitale sudanese gestito da Emergency",
+              "event-header2": "Sabato 11/01",
+              "event-header3": "ore 14:20 incontro davanti al Museo di Santa Giulia",
+              "event-header4": "",
+              "event-text": "<p>Una mostra, promossa in consonanza con il Festival della pace, che invita a conoscere la situazione del Sudan, a riflettere sull'importanza dell'art-attivismo, di un'arte che guarda all'oggi e che ha saputo usare internet per diffondere quanto accade nei paesi sottoposti a censura. Il tutto attraverso l'arte di Khalid Albaih, disegnatore politico dalla matita acuminata, sagace e abilissima nel porci domande e aprire speranze.<br><br> Il tutto attraverso l'arte di Khalid Albaih, disegnatore politico dalla matita acuminata, sagace e abilissima nel porci domande e aprire speranze. E' possibile fare una donazione diretta all'ospedale di Khartoum a questo link:</p> <a class=\"text-reset text-decoration-none\" href=\"https://donazioni.emergency.it/sudan/~mia-donazione?ns_ira_cr_arg=IyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMF6%2BoxeB30wH9dBMwy%2BSLQeLMZmD0XMJ4eaNdwrtjDs2ySCINf28xypHNAVzMfSIJlyxshYpLmwtFcv0437rNu&_cv=1\" target=\"_blank\" rel=\"noopener noreferrer\"><img src=\"/images/logo-emergency-h100.png\" alt=\"Donazione Emergency\"></a>",
+              "event-link": "mailto:lamiaguidadibrescia@proton.me?subject=Khalid_Albaih",
+              "event-link-text": "Contattami per saperne di più"
+            },
+            {
+              "event-id": "1",
+              "event-title": "Visita guidata alla mostra di Khalid Albaih \"la stagione della migrazione a nord\"",
+              "event-header1": "I proventi verranno destinati interamente all'ospedale della capitale sudanese gestito da Emergency",
+              "event-header2": "Domenica 12/01",
+              "event-header3": "ore 15:40",
+              "event-header4": "",
+              "event-text": "<p>Una mostra, promossa in consonanza con il Festival della pace, che invita a conoscere la situazione del Sudan, a riflettere sull'importanza dell'art-attivismo, di un'arte che guarda all'oggi e che ha saputo usare internet per diffondere quanto accade nei paesi sottoposti a censura. Il tutto attraverso l'arte di Khalid Albaih, disegnatore politico dalla matita acuminata, sagace e abilissima nel porci domande e aprire speranze.<br><br> Il tutto attraverso l'arte di Khalid Albaih, disegnatore politico dalla matita acuminata, sagace e abilissima nel porci domande e aprire speranze. E' possibile fare una donazione diretta all'ospedale di Khartoum a questo link:</p> <a class=\"text-reset text-decoration-none\" href=\"https://donazioni.emergency.it/sudan/~mia-donazione?ns_ira_cr_arg=IyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMF6%2BoxeB30wH9dBMwy%2BSLQeLMZmD0XMJ4eaNdwrtjDs2ySCINf28xypHNAVzMfSIJlyxshYpLmwtFcv0437rNu&_cv=1\" target=\"_blank\" rel=\"noopener noreferrer\"><img src=\"/images/logo-emergency-h100.png\" alt=\"Donazione Emergency\"></a>",
+              "event-link": "mailto:lamiaguidadibrescia@proton.me?subject=Khalid_Albaih",
+              "event-link-text": "Contattami per saperne di più"
+            },
+            {
+              "event-id": "2",
+              "event-title": "Visita guidata alla mostra di Khalid Albaih \"la stagione della migrazione a nord\"",
+              "event-header1": "I proventi verranno destinati interamente all'ospedale della capitale sudanese gestito da Emergency",
+              "event-header2": "Domenica 19/01",
+              "event-header3": "ore 15:30",
+              "event-header4": "",
+              "event-text": "<p>Una mostra, promossa in consonanza con il Festival della pace, che invita a conoscere la situazione del Sudan, a riflettere sull'importanza dell'art-attivismo, di un'arte che guarda all'oggi e che ha saputo usare internet per diffondere quanto accade nei paesi sottoposti a censura. Il tutto attraverso l'arte di Khalid Albaih, disegnatore politico dalla matita acuminata, sagace e abilissima nel porci domande e aprire speranze.<br><br> Il tutto attraverso l'arte di Khalid Albaih, disegnatore politico dalla matita acuminata, sagace e abilissima nel porci domande e aprire speranze. E' possibile fare una donazione diretta all'ospedale di Khartoum a questo link:</p> <a class=\"text-reset text-decoration-none\" href=\"https://donazioni.emergency.it/sudan/~mia-donazione?ns_ira_cr_arg=IyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMF6%2BoxeB30wH9dBMwy%2BSLQeLMZmD0XMJ4eaNdwrtjDs2ySCINf28xypHNAVzMfSIJlyxshYpLmwtFcv0437rNu&_cv=1\" target=\"_blank\" rel=\"noopener noreferrer\"><img src=\"/images/logo-emergency-h100.png\" alt=\"Donazione Emergency\"></a>",
+              "event-link": "mailto:lamiaguidadibrescia@proton.me?subject=Khalid_Albaih",
+              "event-link-text": "Contattami per saperne di più"
+            },
+            {
+              "event-id": "3",
+              "event-title": "Scopriamo la mostra \"Vito Capone, un'antologia poetica\" alla Fondazione Berardelli",
+              "event-header1": "Percorso di visita gratuito che permette di conoscere l'arte di Vito Capone, partendo dai suoi disegni degli anni '70 e'80 per poi approdare ai libri scolpiti nella carta.",
+              "event-header2": "Sabato 25/01",
+              "event-header3": "ore 18:15",
+              "event-header4": "",
+              "event-text": "Visita guidata alla Fondazione Berardelli che propone una selezione di opere donate dall'artista che spaziano dalla ricerca segnica degli anni Settanta, sino ai Libri-Libri esposti al MoMA di New York nel 1992 e che hanno consacrato Vito Capone tra i massimi artisti dediti al Libro d'artista. Appuntamento alla Fondazione Berardelli, via Milano 107, 25126 Brescia.",
+              "event-link": "mailto:lamiaguidadibrescia@proton.me?subject=Vito_Capone",
+              "event-link-text": "Contattami per saperne di più"
+            }
+          ]
+        },
+        "giugno.yaml": {
+          "title": "Giugno",
+          "id": "collapseJun",
+          "collapse": "",
+          "collapse-class": "row my-2 justify-content-center collapse",
+          "events": [
+            {
+              "event-id": "0",
+              "event-title": "Le donne che hanno fatto la Resistenza a Brescia",
+              "event-header1": "tra il 15 e il 22 giugno",
+              "event-header2": "orario serale",
+              "event-header3": "",
+              "event-header4": "",
+              "event-text": "Per conoscere le donne che hanno partecipato alla Resistenza, i luoghi in cui hanno vissuto e operato nel centro di Brescia. In collaborazione con ANPI Piazza Rovetta",
+              "event-link": "mailto:lamiaguidadibrescia@proton.me?subject=Le_donne_che_hanno_fatto_la_Resistenza_a_Brescia-giugno",
+              "event-link-text": "Contattami per saperne di più"
+            }
+          ]
+        },
+        "icon": "calendar",
+        "luglio.yaml": {
+          "title": "Luglio",
+          "id": "collapseJul",
+          "collapse": "",
+          "collapse-class": "row my-2 justify-content-center collapse",
+          "events": [
+            {
+              "event-id": "0",
+              "event-title": "Per bresciani che vogliono conoscere il Museo di Santa Giulia",
+              "event-header1": "Sabato 30/08",
+              "event-header2": "ore 10:00",
+              "event-header3": "",
+              "event-header4": "",
+              "event-text": "Avete mai pensato “tanto è qui vicino al Museo di Santa Giulia ci andrò più avanti”? Volete una visita guidata dei reperti più significativi e appropriarvi del vostro museo? Prenotate entro il 3 aprile",
+              "event-link": "mailto:lamiaguidadibrescia@proton.me?subject=Per_bresciani_che_vogliono_conoscere_il_Museo_di_Santa_Giulia-agosto",
+              "event-link-text": "Contattami per saperne di più"
+            },
+            {
+              "event-id": "1",
+              "event-title": "Dentro da questa triplice cerchia di mura, ove tradotto è già in pietre vive quel libro religioso ch'io mi pensai preposto ai riti della patria e dei vincitori latini chiamato Il Vittoriale",
+              "event-header1": "Domenica 31/08",
+              "event-header2": "ore 10:00",
+              "event-header3": "",
+              "event-header4": "",
+              "event-text": "Avete mai colto ogni riferimento, ogni metafora scolpita nei 9 ettari del Giardino del Vittoriale? Volete visitare il parco con una guida abilitata? Prenotate entro il 27 Agosto",
+              "event-link": "mailto:lamiaguidadibrescia@proton.me?subject=Per_bresciani_che_vogliono_conoscere_il_Vittoriale",
+              "event-link-text": "Contattami per saperne di più"
+            }
+          ]
+        },
+        "maggio.yaml": {
+          "title": "Maggio",
+          "id": "collapseMay",
+          "collapse": "",
+          "collapse-class": "row my-2 justify-content-center collapse",
+          "events": [
+            {
+              "event-id": "0",
+              "event-title": "Sirmione al tramonto",
+              "event-header1": "Venerdì 03/05",
+              "event-header2": "ore 18:00",
+              "event-header3": "",
+              "event-header4": "",
+              "event-text": "Airmione da ricoprire con tour in barca sul far della sera di mezz’ora, passando sotto I ponti, scoprendo le bolle della sorgente termale e vedendo le maestuose rovine delle cosidette “Grotte di Catullo” e poi passeggiata tra le viuzze incantate il tutto condito dalle spiegazioni di una guida abilitata",
+              "event-link": "mailto:lamiaguidadibrescia@proton.me?subject=Sirmione_al_tramonto-maggio",
+              "event-link-text": "Contattami per saperne di più"
+            },
+            {
+              "event-id": "1",
+              "event-title": "Le piazze di Brescia come non le avete mai viste!",
+              "event-header1": "Sabato 11/05",
+              "event-header2": "ore 18:00",
+              "event-header3": "",
+              "event-header4": "",
+              "event-text": "Volete conoscere meglio la storia di Brescia percorrendo le piazze con i racconti, gli aneddoti e la storia ufficiale della città?",
+              "event-link": "mailto:lamiaguidadibrescia@proton.me?subject=Le_piazze_di_Brescia_come_non_le_avete_mai_viste!",
+              "event-link-text": "Contattami per saperne di più"
+            }
+          ]
+        },
+        "marzo.yaml": {
+          "title": "Marzo",
+          "id": "collapseMar",
+          "collapse": "",
+          "collapse-class": "row my-2 justify-content-center collapse",
+          "events": [
+            {
+              "event-id": "0",
+              "event-title": "Scopriamo il Castello di Brescia percorrendo la strada del soccorso",
+              "event-header1": "",
+              "event-header2": "Sabato 07/03",
+              "event-header3": "ore 14:45",
+              "event-header4": "",
+              "event-text": "Per chi si reca spesso in castello ma vorrebbe conoscere meglio la sua storia e la sua evoluzione e scoprire quella maledetta strada del Soccorso che per ben 2 volte ha portato i bresciani al massacro. Ricorrono in questi giorni le X Giornate di Brescia (23 marzo, 1 aprile 1849).",
+              "event-link": "mailto:lamiaguidadibrescia@proton.me?subject=Scopriamo_il_castello",
+              "event-link-text": "Contattami per saperne di più"
+            },
+            {
+              "event-id": "1",
+              "event-title": "Sirmione al tramonto",
+              "event-header1": "Venerdì 13/03",
+              "event-header2": "ore 18:00",
+              "event-header3": "",
+              "event-header4": "",
+              "event-text": "Sirmione da ricoprire con tour in barca sul far della sera di mezz’ora, passando sotto I ponti, scoprendo le bolle della sorgente termale e vedendo le maestuose rovine delle cosidette “Grotte di Catullo” e poi passeggiata tra le viuzze incantate il tutto condito dalle spiegazioni di una guida abilitata",
+              "event-link": "mailto:lamiaguidadibrescia@proton.me?subject=Sirmione_al_tramonto-maggio",
+              "event-link-text": "Contattami per saperne di più"
+            },
+            {
+              "event-id": "2",
+              "event-title": "Le X Giornate di Brescia",
+              "event-header1": "Sabato 14/03",
+              "event-header2": "ore 15:00",
+              "event-header3": "",
+              "event-text": "Volete capire momento dopo momento come si sono svolte le X Giornate? Qual era il ruolo dei mazziniani? Perché non si comunica la sconfitta dei Piemontesi a Novara? Camminando per la città, scopriamo i luoghi protagonisti della lotta agli austriaci",
+              "event-link": "mailto:lamiaguidadibrescia@proton.me?subject=le_X_giornate_di Brescia",
+              "event-header4": "<p>In collaborazione con :</p> <a class=\"text-reset text-decoration-none\" href=\"https://www.centrosanclemente.it/livello-unico/corso-brixia-quando-in-citta-si-parlava-latino.html\" target=\"_blank\" rel=\"noopener noreferrer\"><img src=\"/images/logo-centrosanclemente-h50.png\" alt=\"Centro San Clemente Link\"></a>",
+              "event-link-text": "Contattami per saperne di più"
+            },
+            {
+              "event-id": "3",
+              "event-title": "Le piazze di Brescia come non le avete mai viste!",
+              "event-header1": "Domenica 15/03",
+              "event-header2": "ore 10:30",
+              "event-header3": "",
+              "event-header4": "",
+              "event-text": "Volete conoscere meglio la storia di Brescia percorrendo le piazze con i racconti, gli aneddoti e la storia ufficiale della città?",
+              "event-link": "mailto:lamiaguidadibrescia@proton.me?subject=Le_piazze_di_Brescia_come_non_le_avete_mai_viste!",
+              "event-link-text": "Contattami per saperne di più"
+            }
+          ]
+        },
+        "marzo2025.yaml": {
+          "title": "Marzo",
+          "id": "collapseMar",
+          "collapse": "",
+          "collapse-class": "row my-2 justify-content-center collapse",
+          "events": [
+            {
+              "event-id": "0",
+              "event-title": "Scopriamo il Castello di Brescia percorrendo la strada del soccorso",
+              "event-header1": "",
+              "event-header2": "Sabato 29/03",
+              "event-header3": "ore 14:45",
+              "event-header4": "",
+              "event-text": "Per chi si reca spesso in castello ma vorrebbe conoscere meglio la sua storia e la sua evoluzione e scoprire quella maledetta strada del Soccorso che per ben 2 volte ha portato i bresciani al massacro. Ricorrono in questi giorni le X Giornate di Brescia (23 marzo, 1 aprile 1849). In collaborazione con l’associazione Blu Balena",
+              "event-link": "mailto:lamiaguidadibrescia@proton.me?subject=Scopriamo_il_castello",
+              "event-link-text": "Contattami per saperne di più"
+            }
+          ]
+        },
+        "menu": "El calendario",
+        "nav": "3",
+        "novembre.yaml": {
+          "title": "Novembre",
+          "id": "collapseNov",
+          "collapse": "",
+          "collapse-class": "row my-2 justify-content-center collapse",
+          "events": [
+            {
+              "event-id": "0",
+              "event-title": "Brescia Nascosta",
+              "event-header1": "Sabato 16/11",
+              "event-header2": "ore 14:30",
+              "event-header3": "Un tour del centro storico attraverso ricordi e sguardi di persone senza fissa dimora. Il tour è inusuale e permette di conoscere la città attraverso una prospettiva diversa il mio apporto è quello di complementare la visita guidata con riferimenti storico artistici puntuali.",
+              "event-header4": "<p>In collaborazione con :</p> <a class=\"text-reset text-decoration-none\" href=\"https://www.centrosanclemente.it/livello-unico/corso-brixia-quando-in-citta-si-parlava-latino.html\" target=\"_blank\" rel=\"noopener noreferrer\"><img src=\"/images/logo-centrosanclemente-h50.png\" alt=\"Centro San Clemente Link\"></a>",
+              "event-text": "",
+              "event-link": "mailto:lamiaguidadibrescia@proton.me?subject=Per_bresciani_che_vogliono_conoscere_la_Brescia_Nascosta",
+              "event-link-text": "Contattami per saperne di più"
+            },
+            {
+              "event-id": "1",
+              "event-title": "Per bresciani che vogliono conoscere il Museo di Santa Giulia",
+              "event-header1": "Domenica 24/11",
+              "event-header2": "ore 09:45",
+              "event-header3": " Avete mai pensato “tanto è qui vicino al Museo di Santa Giulia ci andrò più avanti”? Volete una visita guidata dei reperti più significativi e appropriarvi del vostro museo? ",
+              "event-header4": "Prenotate entro il 3 aprile",
+              "event-text": "",
+              "event-link": "mailto:lamiaguidadibrescia@proton.me?subject=Per_bresciani_che_vogliono_conoscere_il_Museo_di_Santa_Giulia",
+              "event-link-text": "Contattami per saperne di più"
+            }
+          ]
+        },
+        "ottobre.yaml": {
+          "title": "Octubre",
+          "id": "collapseOct",
+          "collapse": "",
+          "collapse-class": "row my-2 justify-content-center collapse",
+          "events": [
+            {
+              "event-id": "0",
+              "event-title": "Cuando en la ciudad se hablaba latín",
+              "event-header1": "Sabado 04/10",
+              "event-header2": "desde 15:00 hasta las 17:00",
+              "event-header3": "Para profundizar el conocimiento de la antigua Brixia explorando cada rastro del pasado romano de la ciudad.",
+              "event-header4": "<p>en colaboración con:</p> <a class=\"text-reset text-decoration-none\" href=\"https://www.centrosanclemente.it/livello-unico/corso-brixia-quando-in-citta-si-parlava-latino.html\" target=\"_blank\" rel=\"noopener noreferrer\"><img src=\"/images/logo-centrosanclemente-h50.png\" alt=\"Centro San Clemente Link\"></a>",
+              "event-text": "",
+              "event-link": "mailto:lamiaguidadibrescia@proton.me?subject=latino",
+              "event-link-text": "Contáctame para obtener más información"
+            },
+            {
+              "event-id": "1",
+              "event-title": "El barrio del Carmine como nunca antes lo habías visto",
+              "event-header1": "Domingo 05/10",
+              "event-header2": "ore 10:00",
+              "event-header3": "Un nuevo recorrido para contar el origen medieval del Carmine y para descubrir sus peculiaridades",
+              "event-header4": "Reserva antes del 01 de Octubre",
+              "event-text": "",
+              "event-link": "mailto:lamiaguidadibrescia@proton.me?subject=carmine",
+              "event-link-text": "Contáctame para obtener más información"
+            },
+            {
+              "event-id": "2",
+              "event-title": "Brescia Escondida",
+              "event-header1": "Domingo 19/10",
+              "event-header2": "14:30",
+              "event-header3": "Un recorrido por el barrio Carmen a través de recuerdos y miradas de personas sin hogar. El recorrido es inusual y te permite conocer la ciudad a través de una perspectiva diferente. Mi contribución es complementar la historia con referencias históricas y artísticas sobre la evolución del barrio.",
+              "event-header4": "<p>Reserva aquì: </p><a class=\"text-reset text-decoration-none\" href=\"https://www.eventbrite.it/e/biglietti-brescia-nascosta-1359894363649\" target=\"_blank\" rel=\"noopener noreferrer\"><img src=\"/images/logo-eventbrite-h50.png\" alt=\"Eventbrite Link\"></a>",
+              "event-text": "<p>en colaboración con : </p> <a class=\"text-reset text-decoration-none\" href=\"https://www.fiopsd.org/perlar\" target=\"_blank\" rel=\"noopener noreferrer\"><img src=\"/images/logo-perlar-h50.png\" alt=\"Perlar Link\"></a>",
+              "event-link": "mailto:lamiaguidadibrescia@proton.me?subject=Per_bresciani_che_vogliono_conoscere_la_Brescia_Nascosta_ottobre",
+              "event-link-text": "Contáctame para obtener más información"
+            },
+            {
+              "event-id": "3",
+              "event-title": "¡Atacar! El castillo de Brescia desde la Strada del soccorro",
+              "event-header1": "Sabado 25/10",
+              "event-header2": "desde 15:00 hasta las 17:00",
+              "event-header3": "Para saber todo lo que necesitas saber sobre el castillo y los 2 asedios que ha sufrido Brescia.",
+              "event-header4": "<p>en colaboración con :</p> <a class=\"text-reset text-decoration-none\" href=\"https://www.centrosanclemente.it/livello-unico/corso-brixia-quando-in-citta-si-parlava-latino.html\" target=\"_blank\" rel=\"noopener noreferrer\"><img src=\"/images/logo-centrosanclemente-h50.png\" alt=\"Centro San Clemente Link\"></a>",
+              "event-link": "mailto:lamiaguidadibrescia@proton.me?subject=castello_ottobre",
+              "event-link-text": "Contáctame para obtener más información"
+            }
+          ]
+        },
+        "pageTitle": "Calendario",
+        "settembre.yaml": {
+          "title": "Settembre",
+          "id": "collapseSep",
+          "collapse": "",
+          "collapse-class": "row my-2 justify-content-center collapse",
+          "events": [
+            {
+              "event-id": "2",
+              "event-title": "La Breccia di Porta Pia",
+              "event-header1": "Sabato 13/09",
+              "event-header2": "ore 10:00",
+              "event-header3": "Se non avete ancora visitato il Museo del Risorgimento e volete visitarlo con una guida abilitata, è il momento giusto, è l'anniversario della Breccia di Porta Pia 20 settembre 1870.",
+              "event-header4": "Prenotate entro il 09 settembre",
+              "event-link": "mailto:lamiaguidadibrescia@proton.me?subject=Per_bresciani_che_vogliono_conoscere_la_Breccia_di_Porta_Pia",
+              "event-link-text": "Contattami per saperne di più"
+            },
+            {
+              "event-id": "3",
+              "event-title": "Brescia Nascosta",
+              "event-header1": "Domenica 14/09",
+              "event-header2": "ore 14:30",
+              "event-header3": "Un tour del Quartiere del Carmine attraverso ricordi e sguardi di persone senza fissa dimora. Il tour è inusuale e permette di conoscere la città attraverso una prospettiva diversa. il mio apporto è quello di complementare il racconto con riferimenti storico artistici sull'evoluzione del quartiere.",
+              "event-header4": "<p>Prenotabile su: </p><a class=\"text-reset text-decoration-none\" href=\"https://www.eventbrite.it/e/biglietti-brescia-nascosta-1359894363649\" target=\"_blank\" rel=\"noopener noreferrer\"><img src=\"/images/logo-eventbrite-h50.png\" alt=\"Eventbrite Link\"></a> <p>Tour ad offerta libera in collaborazione con : </p> <a class=\"text-reset text-decoration-none\" href=\"https://www.fiopsd.org/perlar\" target=\"_blank\" rel=\"noopener noreferrer\"><img src=\"/images/logo-perlar-h50.png\" alt=\"Perlar Link\"></a>",
+              "event-link": "mailto:lamiaguidadibrescia@proton.me?subject=Per_bresciani_che_vogliono_conoscere_la_Brescia_Nascosta",
+              "event-link-text": "Contattami per saperne di più"
+            }
+          ]
+        },
+        "tabTitle": "El calendario de eventos - Maddalena Carnaghi - la mia guida di Brescia"
+      },
+      "contatti": {
+        "contatti.yaml": {
+          "id": "¡Contactame!",
+          "img-src": "qr.jpg",
+          "img-title": "Maddalena Carnaghi - La mia guida di Brescia - mis contactos",
+          "img-alt": "Maddalena Carnaghi - La mia guida di Brescia - mis contactos",
+          "subtitles": [
+            {
+              "subtitle-id": "1",
+              "subtitle-title": "¡Contactame!",
+              "subtitle-smallfont2": "<i class=\"px-3 fas fa-mobile-screen\"></i>+39 3477667008<br><br>"
+            },
+            {
+              "subtitle-id": "2",
+              "subtitle-title": "o ¡Escribime!",
+              "subtitle-smallfont2": "<i class=\"px-3 fas fa-at\"></i>lamiaguidadibrescia@proton.me<br><br>"
+            },
+            {
+              "subtitle-id": "3",
+              "subtitle-title": "y no te olvides de seguirme!",
+              "subtitle-smallfont2": "<a class=\"text-reset text-decoration-none\" href=\"https://www.facebook.com/la.mia.guida.di.brescia/\" target=\"_blank\" rel=\"noopener noreferrer\"><i class=\"px-3 fa-brands fa-facebook\"></i></a>",
+              "subtitle-smallfont3": "<a class=\"text-reset text-decoration-none\" href=\"https://www.instagram.com/lamiaguidadibrescia/\" target=\"_blank\" rel=\"noopener noreferrer\"><i class=\"px-3 fa-brands fa-instagram\"></i></a>"
+            }
+          ]
+        },
+        "description.txt": "",
+        "icon": "envelope-open-text",
+        "menu": "Contactos",
+        "nav": "12",
+        "pageTitle": "Mis contactos",
+        "tabTitle": "Contactos - Maddalena Carnaghi - La mia guida di Brescia"
+      },
+      "dascoprire": {
+        "brescia.yaml": {
+          "title": "Una colección de vídeos para descubrir Brescia",
+          "id": "brescia",
+          "subtitles": [
+            {
+              "subtitle-id": "1",
+              "subtitle-title": "El Barrio del Carmine:",
+              "subtitle-video": "https://www.youtube.com/embed/DKBG_fWxU_g",
+              "subtitle-smallfont1": "Un rincón sorprendente que te transportará al pasado para mostrarte la auténtica vida bresciana."
+            },
+            {
+              "subtitle-id": "2",
+              "subtitle-title": "La Strada del Soccorso",
+              "subtitle-video": "https://www.youtube.com/embed/X7tsP5tpUFM",
+              "subtitle-smallfont1": "Descubre el hermoso –y fatal– pasadizo secreto que forzó la rendición de nuestra ciudad por partida doble."
+            },
+            {
+              "subtitle-id": "3",
+              "subtitle-title": "Las murallas de la ciudad",
+              "subtitle-video": "https://www.youtube.com/embed/PqojzoJZAXw",
+              "subtitle-smallfont1": "¿Cómo era la ciudad en la época romana? Entiende su fisionomía y su espectacular evolución arquitectónica."
+            },
+            {
+              "subtitle-id": "4",
+              "subtitle-title": "La Fuente di Mompiano",
+              "subtitle-video": "https://www.youtube.com/embed/ddt5DhuLfvc",
+              "subtitle-smallfont1": "Un secreto bajo tierra. Explora esta joya poco conocida cuya historia es vital para entender la ciudad."
+            }
+          ]
+        },
+        "icon": "video",
+        "menu": "Descubrir Brescia",
+        "nav": "10",
+        "pageTitle": "Descubrir Brescia",
+        "tabTitle": "Información adicional sobre Descubrir Brescia"
+      },
+      "evidenza": {
+        "2mila.yaml": {
+          "id": "2mila",
+          "title": "Duemila anni di storia e non sentirli",
+          "title2": "Visita guidata tra le Piazze di Brescia, passando per il Corridoio Unesco nel Monastero di Santa Giulia e sul podio del Tempio Capitolino, visitando il Duomo Vecchio per poi proseguire con il Duomo Nuovo, il Broletto, Piazza Loggia e, per concludere, Piazza Vittoria.",
+          "subtitles": [
+            {
+              "subtitle-title": "Tanti aneddoti curiosi per scoprire la nostra città: si parte dal periodo romano e si arriva al 1932!",
+              "subtitle-smallfont1": "In collaborazione con l’associazione Blu Balena",
+              "subtitle-when": "Il percorso inizia domenica 08/12 ore 15:00.",
+              "subtitle-mail-link": "mailto:lamiaguidadibrescia@proton.me?subject=Due_mila_anni",
+              "subtitle-mail-link-text": "Contattami per saperne di più"
+            }
+          ]
+        },
+        "2mila15mar.yaml": {
+          "id": "2mila15mar",
+          "title": "Dos mil años de historia... ¡y qué bien llevados!",
+          "title2": "El itinerario: Un viaje en el tiempo que arranca en la época romana y nos lleva hasta el año 1932, recorriendo los lugares más emblemáticos de Brescia: El legado romano y medieval: Pasearemos por el Corredor de la UNESCO en el Monasterio de Santa Giulia y subiremos al podio del impresionante Templo Capitolino. El corazón religioso: Contrastaremos la majestuosidad del Duomo Vecchio (Catedral Vieja) y el Duomo Nuovo (Catedral Nueva), junto al histórico palacio del Broletto. La elegancia de sus plazas: Disfrutaremos de la belleza renacentista de Piazza Loggia y concluiremos el recorrido en la monumental Piazza Vittoria.",
+          "subtitles": [
+            {
+              "subtitle-title": "La experiencia: Un recorrido salpicado de anécdotas curiosas y secretos locales para descubrir el verdadero carácter de la ciudad.",
+              "subtitle-when": "Il percorso inizia domenica 15 marzo ore 10:30",
+              "subtitle-mail-link": "mailto:lamiaguidadibrescia@proton.me?subject=Due_mila_anni",
+              "subtitle-mail-link-text": "Contattami per saperne di più"
+            }
+          ]
+        },
+        "8rose17genn.yaml": {
+          "id": "8rose17genn",
+          "title": "visita guidata alla Mostra \"Ottorose\"",
+          "title2": "Per scoprire la nuova mostra curata dall'associazione Carme in via Battaglie 61 a Brescia",
+          "subtitles": [
+            {
+              "subtitle-title": "Visita gratuita ma su prenotazione per conoscere la mostra personale di Mauro Campagnaro",
+              "subtitle-when": "Sabato 17/01 ore 18:15.",
+              "subtitle-mail-link": "mailto:lamiaguidadibrescia@proton.me?subject=8rose",
+              "subtitle-mail-link-text": "Contattami per saperne di più"
+            }
+          ]
+        },
+        "Consolazioni18genn.yaml": {
+          "id": "Consolazioni18genn",
+          "title": "scopri la Chiesa delle Consolazioni",
+          "title2": "Nell'ambito delle iniziative per celebrare il culto dei Santi Patroni, scopri la Chiesa delle Consolazioni!",
+          "subtitles": [
+            {
+              "subtitle-title": "Visita gratuita ma su prenotazione organizzata dalla Confraternita dei SS. Faustino e Giovita",
+              "subtitle-when": "Domenica 18/01 ore 15:30.",
+              "subtitle-mail-link": "mailto:lamiaguidadibrescia@proton.me?subject=Consolazioni",
+              "subtitle-mail-link-text": "Contattami per saperne di più"
+            }
+          ]
+        },
+        "Khalid11.yaml": {
+          "id": "Khalid11",
+          "title": "Visita guidata alla mostra di Khalid Albaih",
+          "title2": "La stagione della migrazione a nord",
+          "subtitles": [
+            {
+              "subtitle-title": "I proventi verranno destinati interamente all'ospedale della capitale sudanese gestito da Emergency",
+              "subtitle-smallfont1": "<p>In collaborazione con:</p> <a class=\"text-reset text-decoration-none\" href=\"https://donazioni.emergency.it/sudan/~mia-donazione?ns_ira_cr_arg=IyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMF6%2BoxeB30wH9dBMwy%2BSLQeLMZmD0XMJ4eaNdwrtjDs2ySCINf28xypHNAVzMfSIJlyxshYpLmwtFcv0437rNu&_cv=1\" target=\"_blank\" rel=\"noopener noreferrer\"><img src=\"/images/logo-emergency-h50.png\" alt=\"Emergency Link\"></a>",
+              "subtitle-when": "Il percorso inizia sabato 11/01 ore 14:30.",
+              "subtitle-mail-link": "mailto:lamiaguidadibrescia@proton.me?subject=Khalid_Albaih",
+              "subtitle-mail-link-text": "Contattami per saperne di più"
+            }
+          ]
+        },
+        "Khalid12.yaml": {
+          "id": "Khalid12",
+          "title": "Visita guidata alla mostra di Khalid Albaih",
+          "title2": "La stagione della migrazione a nord",
+          "subtitles": [
+            {
+              "subtitle-title": "I proventi verranno destinati interamente all'ospedale della capitale sudanese gestito da Emergency",
+              "subtitle-smallfont1": "<p>In collaborazione con:</p> <a class=\"text-reset text-decoration-none\" href=\"https://donazioni.emergency.it/sudan/~mia-donazione?ns_ira_cr_arg=IyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMF6%2BoxeB30wH9dBMwy%2BSLQeLMZmD0XMJ4eaNdwrtjDs2ySCINf28xypHNAVzMfSIJlyxshYpLmwtFcv0437rNu&_cv=1\" target=\"_blank\" rel=\"noopener noreferrer\"><img src=\"/images/logo-emergency-h50.png\" alt=\"Emergency Link\"></a>",
+              "subtitle-when": "Il percorso inizia domenica 12/01 ore 15:40.",
+              "subtitle-mail-link": "mailto:lamiaguidadibrescia@proton.me?subject=Khalid_Albaih",
+              "subtitle-mail-link-text": "Contattami per saperne di più"
+            }
+          ]
+        },
+        "Khalid19.yaml": {
+          "id": "Khalid19",
+          "title": "Visita guidata alla mostra di Khalid Albaih",
+          "title2": "La stagione della migrazione a nord",
+          "subtitles": [
+            {
+              "subtitle-title": "I proventi verranno destinati interamente all'ospedale della capitale sudanese gestito da Emergency",
+              "subtitle-smallfont1": "<p>In collaborazione con:</p> <a class=\"text-reset text-decoration-none\" href=\"https://donazioni.emergency.it/sudan/~mia-donazione?ns_ira_cr_arg=IyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMF6%2BoxeB30wH9dBMwy%2BSLQeLMZmD0XMJ4eaNdwrtjDs2ySCINf28xypHNAVzMfSIJlyxshYpLmwtFcv0437rNu&_cv=1\" target=\"_blank\" rel=\"noopener noreferrer\"><img src=\"/images/logo-emergency-h50.png\" alt=\"Emergency Link\"></a>",
+              "subtitle-when": "Il percorso inizia domenica 19/01 ore 15:30.",
+              "subtitle-mail-link": "mailto:lamiaguidadibrescia@proton.me?subject=Khalid_Albaih",
+              "subtitle-mail-link-text": "Contattami per saperne di più"
+            }
+          ]
+        },
+        "Khalid22febbraio.yaml": {
+          "id": "Khalid22febbraio",
+          "title": "Ultima visita guidata alla mostra di Khalid Albaih \"la stagione della migrazione a nord\"",
+          "title2": "Ultimo appuntamento con una mostra che ci permette di riflettere sul nostro presente, attraverso i disegni sintetici ma potentissimi di Khalid Albaih",
+          "subtitles": [
+            {
+              "subtitle-when": "Sabato 22/02 ore 15:40.",
+              "subtitle-mail-link": "mailto:lamiaguidadibrescia@proton.me?subject=Khalid_Albaih",
+              "subtitle-mail-link-text": "Contattami per saperne di più"
+            }
+          ]
+        },
+        "Palestina24febb.yaml": {
+          "id": "Palestina24febb",
+          "title": "visita guidata alla Mostra \"Material for Exhibition\"",
+          "title2": "La prima mostra di artisti palestinesi e del bacino Mediterraneo dall'inizio della guerra",
+          "subtitles": [
+            {
+              "subtitle-title": "Visita guidata alla nuova mostra organizzata dalla Fondazione Brescia Musei in consonanza con il Festival della Pace per conoscere l'arte di tre grandi artisti palestinesi (ed un libanese) che riflettono sul periodo che stiamo vivendo.",
+              "subtitle-when": "Sabato 22/02 ore 15:40",
+              "subtitle-mail-link": "mailto:lamiaguidadibrescia@proton.me?subject=Palestina",
+              "subtitle-mail-link-text": "Contattami per saperne di più"
+            }
+          ]
+        },
+        "Palestina25genn.yaml": {
+          "id": "Palestina25genn",
+          "title": "visita guidata alla Mostra \"Material for Exhibition\"",
+          "title2": "La prima mostra di artisti palestinesi e del bacino Mediterraneo dall'inizio della guerra",
+          "subtitles": [
+            {
+              "subtitle-title": "Visita guidata alla nuova mostra organizzata dalla Fondazione Brescia Musei in consonanza con il Festival della Pace per conoscere l'arte di tre grandi artisti palestinesi (ed un libanese) che riflettono sul periodo che stiamo vivendo.",
+              "subtitle-when": "Domenica 25/01 ore 15:40",
+              "subtitle-mail-link": "mailto:lamiaguidadibrescia@proton.me?subject=Palestina",
+              "subtitle-mail-link-text": "Contattami per saperne di più"
+            }
+          ]
+        },
+        "Palestina8febbam.yaml": {
+          "id": "Palestina8febbam",
+          "title": "visita guidata alla Mostra \"Material for Exhibition\"",
+          "title2": "La prima mostra di artisti palestinesi e del bacino Mediterraneo dall'inizio della guerra",
+          "subtitles": [
+            {
+              "subtitle-title": "Visita guidata alla nuova mostra organizzata dalla Fondazione Brescia Musei in consonanza con il Festival della Pace per conoscere l'arte di tre grandi artisti palestinesi (ed un libanese) che riflettono sul periodo che stiamo vivendo.",
+              "subtitle-when": "Domenica 08/02 ore 10:40",
+              "subtitle-mail-link": "mailto:lamiaguidadibrescia@proton.me?subject=Palestina",
+              "subtitle-mail-link-text": "Contattami per saperne di più"
+            }
+          ]
+        },
+        "Palestina8febbpm.yaml": {
+          "id": "Palestina8febbpm",
+          "title": "visita guidata alla Mostra \"Material for Exhibition\"",
+          "title2": "La prima mostra di artisti palestinesi e del bacino Mediterraneo dall'inizio della guerra",
+          "subtitles": [
+            {
+              "subtitle-title": "Visita guidata alla nuova mostra organizzata dalla Fondazione Brescia Musei in consonanza con il Festival della Pace per conoscere l'arte di tre grandi artisti palestinesi (ed un libanese) che riflettono sul periodo che stiamo vivendo.",
+              "subtitle-when": "Domenica 08/02 ore 15:40",
+              "subtitle-mail-link": "mailto:lamiaguidadibrescia@proton.me?subject=Palestina",
+              "subtitle-mail-link-text": "Contattami per saperne di più"
+            }
+          ]
+        },
+        "Resistenza18apr.yaml": {
+          "id": "Resistenza18apr",
+          "title": "Brescia en guerra: Los años de la Resistencia (1943-1945)",
+          "title2": "La vida bajo la ocupación: Un viaje en el tiempo para comprender cómo se movían los partisanos y las partisanas por la ciudad, esquivando los centros de poder de la República Social Italiana (RSI). Rutas clandestinas: Caminaremos entre los escondites secretos de la resistencia y los peligrosos trayectos que recorrían las staffette (las mensajeras de la Resistencia). Lugares de memoria: Visitaremos los escenarios reales de las torturas, los juicios sumarios y los cuarteles de alistamiento de las SS.",
+          "subtitles": [
+            {
+              "subtitle-title": "Grandes historias de libertad: Recordaremos las heroicas vivencias de aquellos hombres y mujeres que lucharon para liberar a Italia del nazifascismo.",
+              "subtitle-smallfont1": "<p>In collaborazione con :</p> <a class=\"text-reset text-decoration-none\" href=\"https://www.centrosanclemente.it/livello-unico/visita-guidata-storia-brescia-le-x-giornate.html\" target=\"_blank\" rel=\"noopener noreferrer\"><img src=\"/images/logo-centrosanclemente-h50.png\" alt=\"Centro San Clemente Link\"></a>",
+              "subtitle-when": "Sabato 18 aprile ore 15:00.",
+              "subtitle-mail-link": "mailto:lamiaguidadibrescia@proton.me?subject=Carmine",
+              "subtitle-mail-link-text": "Contattami per saperne di più"
+            }
+          ]
+        },
+        "Sirmione13mar.yaml": {
+          "id": "Sirmione13mar",
+          "title": "La experiencia: Redescubre la península más famosa del lago con una visita guiada que combina la magia de un paseo en barco y el encanto de sus callejuelas al caer la tarde.",
+          "title2": "Perspectiva única: El majestuoso Castillo Scaligero y las murallas de protección vistos desde el agua.",
+          "subtitles": [
+            {
+              "subtitle-title": "Secretos de la naturaleza: El sorprendente fenómeno de las burbujas de la fuente termal hirviente. Historia y glamour: La elegancia de la villa que fue el hogar de la diva Maria Callas. Arqueología desde el lago: Las impresionantes Grotte di Catullo desde un punto de vista inédito y espectacular bajo la luz del ocaso.",
+              "subtitle-when": "Venerdì 13 marzo ore 18:00",
+              "subtitle-mail-link": "mailto:lamiaguidadibrescia@proton.me?subject=Sirmione_al_tramonto",
+              "subtitle-mail-link-text": "Contattami per saperne di più"
+            }
+          ]
+        },
+        "Sirmione24apr.yaml": {
+          "id": "sirmione24apr",
+          "title": "Sirmione al tramonto",
+          "title2": "la penisola da riscoprire con una visita guidata in barca e tra le viuzze sul far della sera",
+          "subtitles": [
+            {
+              "subtitle-title": "Il castello scaligero visto dall'acqua, le mura di protezione, le bolle dell'acqua termale, la casa di Maria Callas e le Grotte di Catullo da un punto di vista inedito",
+              "subtitle-when": "Venerdì 24 aprile ore 18:00",
+              "subtitle-mail-link": "mailto:lamiaguidadibrescia@proton.me?subject=Sirmione_al_tramonto",
+              "subtitle-mail-link-text": "Contattami per saperne di più"
+            }
+          ]
+        },
+        "Xgiornate14mar.yaml": {
+          "id": "Xgiornate14mar",
+          "title": "¡Así se vivieron las Diez Jornadas de Brescia!",
+          "title2": "Inmersión en el Risorgimento: Un viaje en el tiempo para comprender cómo se vivía en una época marcada por las conspiraciones, las alianzas secretas y los intentos de revolución.",
+          "subtitles": [
+            {
+              "subtitle-title": "Historia en primera persona: Reviviremos las Diez Jornadas a través de los relatos reales de quienes las protagonizaron y sufrieron en primera línea. Momentos y héroes claves: Analizaremos los episodios más cruciales de la revuelta y conoceremos a los personajes más significativos de la resistencia bresciana.",
+              "subtitle-smallfont1": "<p>In collaborazione con :</p> <a class=\"text-reset text-decoration-none\" href=\"https://www.centrosanclemente.it/livello-unico/visita-guidata-storia-brescia-le-x-giornate.html\" target=\"_blank\" rel=\"noopener noreferrer\"><img src=\"/images/logo-centrosanclemente-h50.png\" alt=\"Centro San Clemente Link\"></a>",
+              "subtitle-when": "Sabato 14 marzo ore 15:00",
+              "subtitle-mail-link": "mailto:lamiaguidadibrescia@proton.me?subject=X_Giornate",
+              "subtitle-mail-link-text": "Contattami per saperne di più"
+            }
+          ]
+        },
+        "breccia.yaml": {
+          "id": "breccia",
+          "title": "La Breccia di Porta Pia",
+          "title2": "Visita guidata al Museo del Risorgimento di Brescia",
+          "subtitles": [
+            {
+              "subtitle-title": "Se non avete ancora visitato il Museo del Risorgimento e volete farlo con una guida, questo è il momento giusto, perché siamo vicini all'anniversario della Breccia di Porta Pia (20 settembre 1870)",
+              "subtitle-when": "Sabato 13 settembre ore 10:00.",
+              "subtitle-mail-link": "mailto:lamiaguidadibrescia@proton.me?subject=Breccia",
+              "subtitle-mail-link-text": "Contattami per saperne di più"
+            }
+          ]
+        },
+        "brescianascosta.yaml": {
+          "id": "brescianascosta",
+          "title": "Brescia Nascosta",
+          "title2": "Nuovi sguardi sul quartiere del Carmine",
+          "subtitles": [
+            {
+              "subtitle-title": "Un tour del Carmine attraverso ricordi e sguardi di persone senza fissa dimora accompagnati dai miei approfondimenti storico artistici. Tour ad offerta libera",
+              "subtitle-smallfont1": "<p>Pagina facebook:</p> <a class=\"text-reset text-decoration-none\" href=\"https://www.facebook.com/share/p/15wE8cMuRF/\" target=\"_blank\" rel=\"noopener noreferrer\"><i class=\"ps-4 pe-2 fa-brands fa-facebook\"></i></a>",
+              "subtitle-smallfont2": "<p>Prenotabile su: </p><a class=\"text-reset text-decoration-none\" href=\"https://www.eventbrite.it/e/biglietti-brescia-nascosta-1359894363649\" target=\"_blank\" rel=\"noopener noreferrer\"><img src=\"/images/logo-eventbrite-h50.png\" alt=\"Eventbrite Link\"></a>",
+              "subtitle-smallfont3": "<p>In collaborazione con : </p> <a class=\"text-reset text-decoration-none\" href=\"https://www.fiopsd.org/perlar\" target=\"_blank\" rel=\"noopener noreferrer\"><img src=\"/images/logo-perlar-h50.png\" alt=\"Perlar Link\"></a>",
+              "subtitle-when": "Domenica 14 settembre ore 14:30.",
+              "subtitle-mail-link": "mailto:lamiaguidadibrescia@proton.me?subject=Brescia_Nascosta",
+              "subtitle-mail-link-text": "Contattami per saperne di più"
+            }
+          ]
+        },
+        "brescianascosta1910.yaml": {
+          "id": "brescianascosta1910",
+          "title": "Brescia Nascosta",
+          "title2": "Nuovi sguardi sul quartiere di Via Milano",
+          "subtitles": [
+            {
+              "subtitle-title": "Un tour del quartiere Fiumicello attraverso ricordi e sguardi di persone senza fissa dimora contestualizzati dai miei riferimenti storici. Tour ad offerta libera.",
+              "subtitle-smallfont1": "<p>Pagina facebook:</p> <a class=\"text-reset text-decoration-none\" href=\"https://www.facebook.com/share/p/15wE8cMuRF/\" target=\"_blank\" rel=\"noopener noreferrer\"><i class=\"ps-4 pe-2 fa-brands fa-facebook\"></i></a>",
+              "subtitle-smallfont2": "<p>Prenotabile su: </p><a class=\"text-reset text-decoration-none\" href=\"https://www.eventbrite.it/e/biglietti-brescia-nascosta-1359894363649\" target=\"_blank\" rel=\"noopener noreferrer\"><img src=\"/images/logo-eventbrite-h50.png\" alt=\"Eventbrite Link\"></a>",
+              "subtitle-smallfont3": "<p>In collaborazione con : </p> <a class=\"text-reset text-decoration-none\" href=\"https://www.fiopsd.org/perlar\" target=\"_blank\" rel=\"noopener noreferrer\"><img src=\"/images/logo-perlar-h50.png\" alt=\"Perlar Link\"></a>",
+              "subtitle-when": "Domenica 19 ottobre ore 14:30.",
+              "subtitle-mail-link": "mailto:lamiaguidadibrescia@proton.me?subject=Brescia_Nascosta_19_10",
+              "subtitle-mail-link-text": "Contattami per saperne di più"
+            }
+          ]
+        },
+        "carmine.yaml": {
+          "id": "carmine",
+          "title": "Il Quartiere del Carmine come non lo avete mai visto",
+          "title2": "Per conoscere l'evoluzione del Quartiere: da quando, nel Medioevo, era la zona produttiva della città .....fino dall'oggi",
+          "subtitles": [
+            {
+              "subtitle-title": "Un nuovo tour per raccontare l'origine del Carmine e valorizzare le sue peculiarità che, una volta scoperte, non possono che farvi perdutamente innamorare della sua unicità.",
+              "subtitle-smallfont1": "<p>In collaborazione con : </p> <a class=\"text-reset text-decoration-none\" href=\"https://www.fiopsd.org/perlar\" target=\"_blank\" rel=\"noopener noreferrer\"><img src=\"/images/logo-perlar-h50.png\" alt=\"Perlar Link\"></a>",
+              "subtitle-when": "Domenica 5 ottobre ore 10:00.",
+              "subtitle-mail-link": "mailto:lamiaguidadibrescia@proton.me?subject=Carmine",
+              "subtitle-mail-link-text": "Contattami per saperne di più"
+            }
+          ]
+        },
+        "carmine19apr.yaml": {
+          "id": "carmine19apr",
+          "title": "Secretos y esencia del Barrio del Carmine, uno de los lugares con más personalidad de Brescia.",
+          "title2": "Del taller a la vanguardia: Un viaje por la evolución de la zona; desde sus orígenes en la Edad Media como el corazón industrial y productivo de Brescia, hasta su vibrante realidad actual. Identidad única: Un recorrido diseñado para desvelar los secretos, leyendas y la historia de los canales ocultos que dieron forma al barrio.",
+          "subtitles": [
+            {
+              "subtitle-title": "Amor a primera vista: Descubriremos esas peculiaridades y rincones escondidos que, una vez que los conoces, hacen que te enamores perdidamente de su autenticidad.",
+              "subtitle-when": "Domenica 19 aprile ore 10:00.",
+              "subtitle-mail-link": "mailto:lamiaguidadibrescia@proton.me?subject=Carmine",
+              "subtitle-mail-link-text": "Contattami per saperne di più"
+            }
+          ]
+        },
+        "castello.yaml": {
+          "id": "castello",
+          "title": "All'attacco! Il castello di Brescia dalla Strada del soccorso",
+          "title2": "Per comprendere, attraverso l'evoluzione del castello e le sue strutture di difesa, anche la storia della nostra città",
+          "subtitles": [
+            {
+              "subtitle-title": "Per scoprire tutto quello che c'è da sapere sul castello e sui due assedi che Brescia ha subito.",
+              "subtitle-smallfont1": "<p>In collaborazione con :</p> <a class=\"text-reset text-decoration-none\" href=\"ttps://www.centrosanclemente.it/livello-unico/corso-il-castello-di-brescia-dalla-strada-del-soccorso.html\" target=\"_blank\" rel=\"noopener noreferrer\"><img src=\"/images/logo-centrosanclemente-h50.png\" alt=\"Centro San Clemente Link\"></a>",
+              "subtitle-when": "Sabato 25 ottobre dalle 15:00 alle 17:00.",
+              "subtitle-mail-link": "mailto:lamiaguidadibrescia@proton.me?subject=Castello_di_Brescia",
+              "subtitle-mail-link-text": "Contattami per saperne di più"
+            }
+          ]
+        },
+        "castello23.yaml": {
+          "id": "castello23",
+          "title": "Passeggiata in castello che ripercorre il percorso compiuto dagli imperiali durante il Sacco di Brescia",
+          "subtitles": [
+            {
+              "subtitle-title": "Il racconto dell'assalto del Castello dalla strada del soccorso, proprio come avvenne il 19 febbraio del 1512 (e come poi si è ripetuto nel 1849), quando i nemici della città portarono soccorso a chi assediava la città chiuso nelle mura del Falcone d'Italia",
+              "subtitle-when": "Domenica 23/02 ore 15:00.",
+              "subtitle-mail-link": "mailto:lamiaguidadibrescia@proton.me?subject=Castello_di_Brescia",
+              "subtitle-mail-link-text": "Contattami per saperne di più"
+            }
+          ]
+        },
+        "castello26apr.yaml": {
+          "id": "castello26apr",
+          "title": "All'attacco! Il castello di Brescia dalla Strada del soccorso",
+          "title2": "Per comprendere, attraverso l'evoluzione del castello e le sue strutture di difesa, anche la storia della nostra città",
+          "subtitles": [
+            {
+              "subtitle-title": "Per scoprire tutto quello che c'è da sapere sul castello e sui due assedi che Brescia ha subito.",
+              "subtitle-when": "Domenica 26 aprile ore 10:00",
+              "subtitle-mail-link": "mailto:lamiaguidadibrescia@proton.me?subject=Castello_di_Brescia",
+              "subtitle-mail-link-text": "Contattami per saperne di più"
+            }
+          ]
+        },
+        "castello7mar.yaml": {
+          "id": "castello7mar",
+          "title": "¡Al ataque! El Castillo de Brescia desde la Ruta del Socorro (Strada del Soccorso)",
+          "title2": "Historia viva: Un viaje a través de la evolución de la fortaleza y sus imponentes estructuras de defensa para comprender los secretos y el pasado de la ciudad.",
+          "subtitles": [
+            {
+              "subtitle-title": "Secretos militares: Todo lo que necesitas saber sobre los dos grandes asedios históricos que marcaron el destino de Brescia. Un acceso legendario: Recorreremos la mítica Strada del Soccorso, la vía de escape y auxilio oculta en las murallas del castillo.",
+              "subtitle-when": "Sabato 7 marzo ore 14:45",
+              "subtitle-mail-link": "mailto:lamiaguidadibrescia@proton.me?subject=Castello_di_Brescia",
+              "subtitle-mail-link-text": "Contattami per saperne di più"
+            }
+          ]
+        },
+        "description.txt": "",
+        "icon": "highlighter",
+        "lamore14feb.yaml": {
+          "id": "lamore14feb",
+          "title": "Brescia e l'amore in ogni angolo",
+          "title2": "Visita guidata nel centro di Brescia raccontando, attraverso le storie d'amore, l'evoluzione storica della città",
+          "subtitles": [
+            {
+              "subtitle-title": "un san Valentino diverso!, un San Valentino made in Brescia!",
+              "subtitle-when": "Sabato 14/02 ore 10:30",
+              "subtitle-mail-link": "mailto:lamiaguidadibrescia@proton.me?subject=l_amore",
+              "subtitle-mail-link-text": "Contattami per saperne di più"
+            }
+          ]
+        },
+        "lamore9.yaml": {
+          "id": "lamore9",
+          "title": "Brescia e l'amore in ogni angolo",
+          "title2": "Visita guidata nel centro di Brescia raccontando, attraverso le storie d'amore, l'evoluzione storica della città",
+          "subtitles": [
+            {
+              "subtitle-title": "un san Valentino diverso!, un San Valentino made in Brescia!",
+              "subtitle-when": "Domenica 09/02 ore 10:30",
+              "subtitle-mail-link": "mailto:lamiaguidadibrescia@proton.me?subject=l_amore",
+              "subtitle-mail-link-text": "Contattami per saperne di più"
+            }
+          ]
+        },
+        "latino.yaml": {
+          "id": "latino",
+          "title": "Quando in città si parlava latino",
+          "title2": "Tutto quello che c'è da sapere sull'antica città romana",
+          "subtitles": [
+            {
+              "subtitle-title": "Per approfondire la conoscenza dell'antica Brixia: i resti degli apparati pubblici e la struttura dell'antico castrum",
+              "subtitle-smallfont1": "<p>In collaborazione con :</p> <a class=\"text-reset text-decoration-none\" href=\"https://www.centrosanclemente.it/livello-unico/corso-brixia-quando-in-citta-si-parlava-latino.html\" target=\"_blank\" rel=\"noopener noreferrer\"><img src=\"/images/logo-centrosanclemente-h50.png\" alt=\"Centro San Clemente Link\"></a>",
+              "subtitle-when": "Sabato 4 ottobre dalle 15:00 alle 17:00.",
+              "subtitle-mail-link": "mailto:lamiaguidadibrescia@proton.me?subject=latino",
+              "subtitle-mail-link-text": "Contattami per saperne di più"
+            }
+          ]
+        },
+        "leonessa.yaml": {
+          "id": "leonessa",
+          "title": "Per scoprire il Museo: “La Leonessa d’Italia”",
+          "title2": "Visita con una guida turistica abilitata il Museo del Risorgimento",
+          "subtitles": [
+            {
+              "subtitle-title": "Se non avete ancora visitato il Museo del Risorgimento e volete visitarlo con una guida abilitata, fatevi avanti. Il Museo è ancora gratuito fino a dicembre per i residenti a Brescia. Prenotate entro il 1° dicembre.",
+              "subtitle-when": "Il percorso inizia domenica 08/12 ore 10:00.",
+              "subtitle-mail-link": "mailto:lamiaguidadibrescia@proton.me?subject=La_Leonessa_D'Italia",
+              "subtitle-mail-link-text": "Contattami per saperne di più"
+            }
+          ]
+        },
+        "menu": "Visitas destacadas",
+        "nav": "9",
+        "pageTitle": "Visitas destacadas",
+        "santagiulia.yaml": {
+          "id": "santagiulia",
+          "title": "Per bresciani che vogliono conoscere il Museo di Santa Giulia",
+          "title2": "Visita con una guida abilitata il Museo di Santa Giulia",
+          "subtitles": [
+            {
+              "subtitle-title": "Avete mai pensato “tanto è qui vicino il Museo di Santa Giulia ci andrò più avanti”? Volete una visita guidata dei reperti più significativi e appropriarvi del vostro museo?",
+              "subtitle-smallfont-azzurrino": "Prenotate entro il 27 agosto",
+              "subtitle-when": "Sabato 30 agosto ore 10:00.",
+              "subtitle-mail-link": "mailto:lamiaguidadibrescia@proton.me?subject=Santa_Giulia",
+              "subtitle-mail-link-text": "Contattami per saperne di più"
+            }
+          ]
+        },
+        "tabTitle": "'Itinerari in evidenza - Maddalena Carnaghi - La mia guida di Brescia'",
+        "tiporto16.yaml": {
+          "id": "tiporto17",
+          "title": "Ti porto a Brescia!",
+          "title2": "Visita guidata tra le Piazze di Brescia, passando per il Corridoio Unesco nel Monastero di Santa Giulia e sul podio del Tempio Capitolino, visitando il Duomo Vecchio per poi proseguire con il Duomo Nuovo, il Broletto, Piazza Loggia e, per concludere, Piazza Vittoria.",
+          "subtitles": [
+            {
+              "subtitle-title": "Visita per i non bresciani!",
+              "subtitle-when": "Sabato 17/01 ore 10:00.",
+              "subtitle-mail-link": "mailto:lamiaguidadibrescia@proton.me?subject=Due_mila_anni",
+              "subtitle-mail-link-text": "Contattami per saperne di più"
+            }
+          ]
+        },
+        "tiporto17genn.yaml": {
+          "id": "tiporto17genn",
+          "title": "Ti porto a Brescia!",
+          "title2": "Visita guidata tra le Piazze di Brescia, passando per il Corridoio Unesco nel Monastero di Santa Giulia e sul podio del Tempio Capitolino, visitando il Duomo Vecchio per poi proseguire con il Duomo Nuovo, il Broletto, Piazza Loggia e, per concludere, Piazza Vittoria.",
+          "subtitles": [
+            {
+              "subtitle-title": "Visita per i non bresciani!",
+              "subtitle-when": "Sabato 17/01 ore 10:00.",
+              "subtitle-mail-link": "mailto:lamiaguidadibrescia@proton.me?subject=Due_mila_anni",
+              "subtitle-mail-link-text": "Contattami per saperne di più"
+            }
+          ]
+        },
+        "tiporto7febb.yaml": {
+          "id": "tiporto7febb",
+          "title": "Ti porto a Brescia!",
+          "title2": "Visita guidata tra le Piazze di Brescia, passando per il Corridoio Unesco nel Monastero di Santa Giulia e sul podio del Tempio Capitolino, visitando il Duomo Vecchio per poi proseguire con il Duomo Nuovo, il Broletto, Piazza Loggia e, per concludere, Piazza Vittoria.",
+          "subtitles": [
+            {
+              "subtitle-title": "Visita per i non bresciani!",
+              "subtitle-when": "Sabato 07/02 ore 10:00.",
+              "subtitle-mail-link": "mailto:lamiaguidadibrescia@proton.me?subject=Due_mila_anni",
+              "subtitle-mail-link-text": "Contattami per saperne di più"
+            }
+          ]
+        },
+        "vittoriale.yaml": {
+          "id": "vittoriale",
+          "title": "Una domenica al Vittoriale",
+          "title2": "Nei 9 ettari del Parco del Vittoriale ogni pietra parla e racconta le gesta eroiche di Gabriele d'Annunzio: ascoltiamole insieme!",
+          "subtitles": [
+            {
+              "subtitle-title": "Dentro da questa triplice cerchia di mura, ove tradotto è già in pietre vive quel libro religioso ch'io mi pensai preposto ai riti della patria e dei vincitori latini chiamato Il Vittoriale",
+              "subtitle-when": "Domenica 31 agosto ore 10:00.",
+              "subtitle-mail-link": "mailto:lamiaguidadibrescia@proton.me?subject=Vittoriale",
+              "subtitle-mail-link-text": "Contattami per saperne di più"
+            }
+          ]
+        }
+      },
+      "guidaperte": {
+        "amiche.yaml": {
+          "id": "amiche",
+          "subtitles": [
+            {
+              "subtitle-id": "0",
+              "subtitle-title": "Las amigas, los amigos"
+            },
+            {
+              "subtitle-id": "1",
+              "subtitle-smallfont1": "<strong>Riccardo Ajossa</strong> – Artista",
+              "subtitle-smallfont2": "<a class=\"text-reset text-decoration-none\" href=\"https://www.riccardoajossa.com\" target=\"_blank\" rel=\"noopener noreferrer\">www.riccardoajossa.com</a>"
+            },
+            {
+              "subtitle-id": "2",
+              "subtitle-smallfont1": "<strong>Michele Beltrami</strong> – Artista",
+              "subtitle-smallfont2": "<a class=\"text-reset text-decoration-none\" href=\"http://ilross9.wixsite.com/michelebeltrami\" target=\"_blank\" rel=\"noopener noreferrer\">ilross9.wixsite.com/michelebeltrami</a>",
+              "subtitle-smallfont3": "<a class=\"text-reset text-decoration-none\" href=\"https://youtu.be/NBPFGxtQrmM?si=1RgdM9Wl80sZnxd_\" target=\"_blank\" rel=\"noopener noreferrer\"><i class=\"ps-4 pe-2 fa-brands fa-youtube\"></i></a>"
+            },
+            {
+              "subtitle-id": "3",
+              "subtitle-smallfont1": "<strong><strong>Vera Bugatti</strong> – Artista",
+              "subtitle-smallfont2": "<a class=\"text-reset text-decoration-none\" href=\"http://www.verabugatti.it\" target=\"_blank\" rel=\"noopener noreferrer\">www.verabugatti.it</a>"
+            },
+            {
+              "subtitle-id": "4",
+              "subtitle-smallfont1": "<strong>Monica Carrera</strong> – Artista",
+              "subtitle-smallfont2": "<a class=\"text-reset text-decoration-none\" href=\"https://www.monicacarrera.it\" target=\"_blank\" rel=\"noopener noreferrer\">www.monicacarrera.it</a>"
+            },
+            {
+              "subtitle-id": "5",
+              "subtitle-smallfont1": "<strong>Francesca Cecchi</strong> – Artista",
+              "subtitle-smallfont2": "<a class=\"text-reset text-decoration-none\" href=\"http://www.francescachecchi.com\" target=\"_blank\" rel=\"noopener noreferrer\">www.francescachecchi.com</a>",
+              "subtitle-smallfont3": "<a class=\"text-reset text-decoration-none\" href=\"https://www.instagram.com/francesca_checchi_artist?igsh=MW\" target=\"_blank\" rel=\"noopener noreferrer\"><i class=\"ps-4 pe-2 fa-brands fa-instagram\"></i></a>"
+            },
+            {
+              "subtitle-id": "6",
+              "subtitle-smallfont1": "<strong>Francesca Conchieri</strong> – Artista",
+              "subtitle-smallfont2": "<a class=\"text-reset text-decoration-none\" href=\"http://www.ruinascontemporaneas.it/Francesca%20Conchieri/index_francesca.html\" target=\"_blank\" rel=\"noopener noreferrer\">http://www.ruinascontemporaneas.it/Francesca%20Conchieri/index_francesca.html</a>"
+            },
+            {
+              "subtitle-id": "7",
+              "subtitle-smallfont1": "<strong>Giada Crispiels</strong> – Artista e illustratrice",
+              "subtitle-smallfont2": "<a class=\"text-reset text-decoration-none\" href=\"https://www.giadacrispiels.com\" target=\"_blank\" rel=\"noopener noreferrer\">www.giadacrispiels.com</a>"
+            },
+            {
+              "subtitle-id": "8",
+              "subtitle-smallfont1": "<strong>Armida Gandini</strong> – Artista",
+              "subtitle-smallfont2": "<a class=\"text-reset text-decoration-none\" href=\"https://www.armidagandini.it/arte\" target=\"_blank\" rel=\"noopener noreferrer\">www.armidagandini.it/arte</a>"
+            },
+            {
+              "subtitle-id": "9",
+              "subtitle-smallfont1": "<strong>Raffaella La Vena</strong> – Artista",
+              "subtitle-smallfont2": "<a class=\"text-reset text-decoration-none\" href=\"http://www.raffaellalavena.com\" target=\"_blank\" rel=\"noopener noreferrer\">www.raffaellalavena.com</a>"
+            },
+            {
+              "subtitle-id": "10",
+              "subtitle-smallfont1": "<strong>Paola Sabatti Bassini</strong> - Artista",
+              "subtitle-smallfont2": "<a class=\"text-reset text-decoration-none\" href=\"http://www.sediacantastorie.eu\" target=\"_blank\" rel=\"noopener noreferrer\">www.sediacantastorie.eu</a>",
+              "subtitle-smallfont3": "<a class=\"text-reset text-decoration-none\" href=\"http://www.oino.it\" target=\"_blank\" rel=\"noopener noreferrer\">www.oino.it</a>"
+            },
+            {
+              "subtitle-id": "11",
+              "subtitle-smallfont1": "<strong>Davide Sforzini</strong> – Artista",
+              "subtitle-smallfont2": "<a class=\"text-reset text-decoration-none\" href=\"https://www.instagram.com/davide.sforzini.1\" target=\"_blank\" rel=\"noopener noreferrer\"><i class=\"ps-4 pe-2 fa-brands fa-instagram\"></i></a>"
+            },
+            {
+              "subtitle-id": "12",
+              "subtitle-smallfont1": "<strong>Carolina Vallejo</strong> – Artista",
+              "subtitle-smallfont2": "<a class=\"text-reset text-decoration-none\" href=\"https://www.artelatam.org/carolina-vallejo-3\" target=\"_blank\" rel=\"noopener noreferrer\">www.artelatam.org/carolina-vallejo-3</a>",
+              "subtitle-smallfont3": "<a class=\"text-reset text-decoration-none\" href=\"https://instagram.com/carovallejod?igsh=MXV3Nms\" target=\"_blank\" rel=\"noopener noreferrer\"><i class=\"ps-4 pe-2 fa-brands fa-instagram\"></i></a>"
+            },
+            {
+              "subtitle-id": "13",
+              "subtitle-smallfont1": "<strong>Sara Monteverdi</strong> – Creatrice di cappelli",
+              "subtitle-smallfont2": "<a class=\"text-reset text-decoration-none\" href=\"https://www.instagram.com/dariacappelli?igs=bnJuZjd1\" target=\"_blank\" rel=\"noopener noreferrer\"><i class=\"ps-4 pe-2 fa-brands fa-instagram\"></i></a>",
+              "subtitle-smallfont3": "<a class=\"text-reset text-decoration-none\" href=\"https://www.facebook.com/cappellidaria\" target=\"_blank\" rel=\"noopener noreferrer\"><i class=\"ps-4 pe-2 fa-brands fa-facebook\"></i></a>"
+            },
+            {
+              "subtitle-id": "14",
+              "subtitle-smallfont1": "<strong>Marina Rossi</strong> – Danzatrice, coreografa e formatrice",
+              "subtitle-smallfont2": "<a class=\"text-reset text-decoration-none\" href=\"https://www.lelastiko.it\" target=\"_blank\" rel=\"noopener noreferrer\">www.lelastiko.it</a>"
+            },
+            {
+              "subtitle-id": "15",
+              "subtitle-smallfont1": "<strong>Paola La Serra</strong> – Esperta in orientamento scolastico",
+              "subtitle-smallfont2": "<a class=\"text-reset text-decoration-none\" href=\"https://www.paolalaserra.com\" target=\"_blank\" rel=\"noopener noreferrer\">www.paolalaserra.com</a>"
+            },
+            {
+              "subtitle-id": "16",
+              "subtitle-smallfont1": "<strong>Maura Lo Presti</strong> – Gestore di locanda sull’alto Lago di Garda",
+              "subtitle-smallfont2": "<a class=\"text-reset text-decoration-none\" href=\"https://www.locandagenzianella.it\" target=\"_blank\" rel=\"noopener noreferrer\">www.locandagenzianella.it</a>"
+            },
+            {
+              "subtitle-id": "17",
+              "subtitle-smallfont1": "<strong>Davide Pagnano</strong> – Gestore di B&B vicino Roma e camminatore",
+              "subtitle-smallfont2": "<a class=\"text-reset text-decoration-none\" href=\"https://www.facebook.com/momentoroma2020\" target=\"_blank\" rel=\"noopener noreferrer\"><i class=\"ps-4 pe-2 fa-brands fa-facebook\"></i></a>"
+            },
+            {
+              "subtitle-id": "18",
+              "subtitle-smallfont1": "<strong>Antimio Deinei</strong> – Gestore pizzeria e ristorante a Brescia",
+              "subtitle-smallfont2": "<a class=\"text-reset text-decoration-none\" href=\"www.lestropizzarestaurant.it\" target=\"_blank\" rel=\"noopener noreferrer\">www.lestropizzarestaurant.it</a>"
+            },
+            {
+              "subtitle-id": "19",
+              "subtitle-smallfont1": "<strong>Tommaso Lunardi</strong> – Guida turistica a Lisbona - \"A Lisbona con Tommaso\"",
+              "subtitle-smallfont2": "<a class=\"text-reset text-decoration-none\" href=\"https://facebook.com/tommaso.lunardi10\" target=\"_blank\" rel=\"noopener noreferrer\"><i class=\"ps-4 pe-2 fa-brands fa-facebook\"></i></a>"
+            },
+            {
+              "subtitle-id": "20",
+              "subtitle-smallfont1": "<strong>Fausta Ranghetti</strong> – Operatrice zen shiatsu",
+              "subtitle-smallfont2": "<a class=\"text-reset text-decoration-none\" href=\"https://www.shiatsueyoga.it\" target=\"_blank\" rel=\"noopener noreferrer\">www.shiatsueyoga.it</a>"
+            }
+          ]
+        },
+        "associazioni.yaml": {
+          "id": "Asociaciones",
+          "subtitles": [
+            {
+              "subtitle-id": "0",
+              "subtitle-title": "Las realidades con las que colaboro"
+            },
+            {
+              "subtitle-id": "1",
+              "subtitle-smallfont1": "<a class=\"text-reset text-decoration-none\" href=\"https://www.instagram.com/_blubalena_?igsh=MXJkdWFnNnVhNHBsZw==\" target=\"_blank\" rel=\"noopener noreferrer\"><strong>Associazione Blu Balena</strong> - Associzione culturale - benessere a 360° - olistico - arte - corsi - laboratori</a>",
+              "subtitle-smallfont2": "<a class=\"text-reset text-decoration-none\" href=\"https://www.instagram.com/_blubalena_?igsh=MXJkdWFnNnVhNHBsZw==\" target=\"_blank\" rel=\"noopener noreferrer\"><i class=\"ps-4 pe-2 fa-brands fa-instagram\"></i></a>",
+              "subtitle-smallfont3": "<a class=\"text-reset text-decoration-none\" href=\"https://www.facebook.com/people/Blu-Balena/61550203606879\" target=\"_blank\" rel=\"noopener noreferrer\"><i class=\"ps-4 pe-2 fa-brands fa-facebook\"></i></a>",
+              "subtitle-smallfont4": "<a class=\"text-reset text-decoration-none\" href=\"https://www.instagram.com/_blubalena_?igsh=MXJkdWFnNnVhNHBsZw==\" target=\"_blank\" rel=\"noopener noreferrer\"><img src=\"/images/logo-blubalena-h200.jpg\" alt=\"Logo Blu Balena\"></a>"
+            },
+            {
+              "subtitle-id": "2",
+              "subtitle-smallfont1": "<a class=\"text-reset text-decoration-none\" href=\"https://www.carmebrescia.it\" target=\"_blank\" rel=\"noopener noreferrer\"><strong>Associazione C.AR.M.E.</strong> - Centro Arti Multiculturali Etnosociali</a>",
+              "subtitle-smallfont2": "<a class=\"text-reset text-decoration-none\" href=\"https://www.carmebrescia.it\" target=\"_blank\" rel=\"noopener noreferrer\">www.carmebrescia.it</a>",
+              "subtitle-smallfont3": "<a class=\"text-reset text-decoration-none\" href=\"https://www.carmebrescia.it\" target=\"_blank\" rel=\"noopener noreferrer\"><img src=\"/images/logo-carme-h100.jpg\" alt=\"Logo CARME\"></a>"
+            },
+            {
+              "subtitle-id": "3",
+              "subtitle-smallfont1": "<a class=\"text-reset text-decoration-none\" href=\"https://www.fiopsd.org/perlar\" target=\"_blank\" rel=\"noopener noreferrer\"><strong>Associazione Perlar</strong> - Organizzazione che promuove  esperienze di relazione con le persone senza dimora</a>",
+              "subtitle-smallfont2": "<a class=\"text-reset text-decoration-none\" href=\"https://www.fiopsd.org/perlar\" target=\"_blank\" rel=\"noopener noreferrer\">www.fiopsd.org/perlar</a>",
+              "subtitle-smallfont3": "<a class=\"text-reset text-decoration-none\" href=\"https://www.instagram.com/associazioneperlar/\" target=\"_blank\" rel=\"noopener noreferrer\"><i class=\"ps-4 pe-2 fa-brands fa-instagram\"></i></a>",
+              "subtitle-smallfont4": "<a class=\"text-reset text-decoration-none\" href=\"https://www.facebook.com/associazioneperlar/\" target=\"_blank\" rel=\"noopener noreferrer\"><i class=\"ps-4 pe-2 fa-brands fa-facebook\"></i></a>",
+              "subtitle-smallfont5": "<a class=\"text-reset text-decoration-none\" href=\"https://www.fiopsd.org/perlar\" target=\"_blank\" rel=\"noopener noreferrer\"><img src=\"/images/logo-perlar-h100.png\" alt=\"Logo Perlar\"></a>"
+            },
+            {
+              "subtitle-id": "4",
+              "subtitle-smallfont1": "<a class=\"text-reset text-decoration-none\" href=\"https://lamanega.it/\" target=\"_blank\" rel=\"noopener noreferrer\"><strong>Azienda Vitivinicola La Manèga</strong> - Promozione del territorio attraverso l'enogastronomia</a>",
+              "subtitle-smallfont2": "<a class=\"text-reset text-decoration-none\" href=\"https://lamanega.it/\" target=\"_blank\" rel=\"noopener noreferrer\"><img src=\"/images/logo-manega-light-h150.jpg\" alt=\"Logo La Manèga\"></a>"
+            },
+            {
+              "subtitle-id": "5",
+              "subtitle-smallfont1": "<a class=\"text-reset text-decoration-none\" href=\"https://www.centrosanclemente.it/\" target=\"_blank\" rel=\"noopener noreferrer\"><strong>Centro culturale San Clemente</strong> - organizza corsi di lingue, informatica, comunicazione, fitness, benessere, musica, creatività, cucina, pasticceria, lavoro e soft skills</a>",
+              "subtitle-smallfont2": "<a class=\"text-reset text-decoration-none\" href=\"https://www.centrosanclemente.it/\" target=\"_blank\" rel=\"noopener noreferrer\"><img src=\"/images/logo-centrosanclemente-h50.png\" alt=\"Logo San Clemente\"></a>"
+            },
+            {
+              "subtitle-id": "6",
+              "subtitle-smallfont1": "<a class=\"text-reset text-decoration-none\" href=\"https://www.elivebrescia.tv/\" target=\"_blank\" rel=\"noopener noreferrer\"><strong>EliveBrescia</strong> - Emittente televisiva locale - canale 181</a>",
+              "subtitle-smallfont2": "<a class=\"text-reset text-decoration-none\" href=\"https://www.elivebrescia.tv/\" target=\"_blank\" rel=\"noopener noreferrer\"><img src=\"/images/logo-elivetv-h100.png\" alt=\"Logo EliveTV\"></a>"
+            },
+            {
+              "subtitle-id": "2",
+              "subtitle-smallfont1": "<a class=\"text-reset text-decoration-none\" href=\"https://fondazioneberardelli.org/home.php\" target=\"_blank\" rel=\"noopener noreferrer\"><strong>Fondazione Berardelli</strong> - Fondazione dedicata alla Poesia Visiva</a>",
+              "subtitle-smallfont2": "<a class=\"text-reset text-decoration-none\" href=\"https://fondazioneberardelli.org/home.php\" target=\"_blank\" rel=\"noopener noreferrer\">https://fondazioneberardelli.org/home</a>",
+              "subtitle-smallfont3": "<a class=\"text-reset text-decoration-none\" href=\"https://fondazioneberardelli.org/home.php\" target=\"_blank\" rel=\"noopener noreferrer\"><img src=\"/images/logo-berardelli-h100c3.jpg\" alt=\"Logo Fondazione Berardelli\"></a>"
+            },
+            {
+              "subtitle-id": "3",
+              "subtitle-smallfont1": "<a class=\"text-reset text-decoration-none\" href=\"https://www.fondazionezani.com/\" target=\"_blank\" rel=\"noopener noreferrer\"><strong>Fondazione Paolo e Carolina Zani</strong>\" - Per l'arte e la cultura\"</a>",
+              "subtitle-smallfont2": "<a class=\"text-reset text-decoration-none\" href=\"https://www.fondazionezani.com/\" target=\"_blank\" rel=\"noopener noreferrer\">https://www.fondazionezani.com/</a>",
+              "subtitle-smallfont3": "<a class=\"text-reset text-decoration-none\" href=\"https://www.fondazionezani.com/\" target=\"_blank\" rel=\"noopener noreferrer\"><img src=\"/images/logo-zani-h100.png\" alt=\"Logo Fondazione Zani\"></a>"
+            }
+          ]
+        },
+        "attraverso.yaml": {
+          "title": "yo a través de la mirada de los demás",
+          "id": "attraverso",
+          "subtitles": [
+            {
+              "subtitle-id": "0",
+              "subtitle-smallfont1": "En el mundo romano, el individuo se definía en relación con el otro. Fue la comunidad la que reconoció a la persona y la describió basándose en las relaciones, la fama y sus cualidades. Esta forma de describirse a sí mismo todavía funciona para mí. Soy las personas que elijo como amigos, a quienes estimo y que orgullosamente quiero estén presente aquí, en mi página, junto a mí. Así como los proyectos que he creado o a los que he contribuido y las asociaciones de las cuales voluntariamente formo parte."
+            }
+          ]
+        },
+        "collaborazioni.yaml": {
+          "id": "Colaboraciones",
+          "subtitles": [
+            {
+              "subtitle-id": "0",
+              "subtitle-title": "Mis colaboraciones"
+            },
+            {
+              "subtitle-id": "1",
+              "subtitle-smallfont1": "<strong>Garda Tours</strong> – Tours y paseos en barco",
+              "subtitle-smallfont2": "<a class=\"text-reset text-decoration-none\" href=\"https://https://gardatours.com/\" target=\"_blank\" rel=\"noopener noreferrer\"><img src=\"/images/logo-gardatours-h20.jpg\" alt=\"Logo Garda Tours\"></a>"
+            },
+            {
+              "subtitle-id": "2",
+              "subtitle-smallfont1": "<strong>Maria Luisa Enciso</strong> – Guida turistica di Verona in spagnolo, portoghese, italiano e inglese",
+              "subtitle-smallfont2": "<a class=\"text-reset text-decoration-none\" href=\"https://www.guiadeverona.com/\" target=\"_blank\" rel=\"noopener noreferrer\">https://www.guiadeverona.com/</a>"
+            },
+            {
+              "subtitle-id": "3",
+              "subtitle-smallfont1": "<strong>Francesca Bottini</strong> – Guida turistica di Cremona e accompagnatrice turistica in italiano, inglese e francese",
+              "subtitle-smallfont2": "<a class=\"text-reset text-decoration-none\" href=\"https://www.cremonaguide.net/\" target=\"_blank\" rel=\"noopener noreferrer\">https://www.cremonaguide.net/</a>"
+            },
+            {
+              "subtitle-id": "4",
+              "subtitle-smallfont1": "<strong>Beatrice Ramella Pezza</strong> – Guida turistica di Biella in italiano, francese, spagnolo, inglese e tedesco e servizi turistici integrati",
+              "subtitle-smallfont2": "<a class=\"text-reset text-decoration-none\" href=\"https://www.beatours.it/\" target=\"_blank\" rel=\"noopener noreferrer\">https://www.beatours.it/</a>"
+            },
+            {
+              "subtitle-id": "5",
+              "subtitle-smallfont1": "<strong>Simona Ventura</strong> – Archeologa e guida turistica di Torino in italiano e inglese",
+              "subtitle-smallfont2": "<a class=\"text-reset text-decoration-none\" href=\"mailto:siventu@gmail.com\" target=\"_blank\" rel=\"noopener noreferrer\"></i>siventu@gmail.com<br><br></a>"
+            },
+            {
+              "subtitle-id": "6",
+              "subtitle-smallfont1": "<strong>Francesca Vettori</strong> – Guida turistica di Trento in italiano, spagnolo e francese",
+              "subtitle-smallfont2": "<a class=\"text-reset text-decoration-none\" href=\"mailto:francesca-vettori@libero.it\" target=\"_blank\" rel=\"noopener noreferrer\">francesca-vettori@libero.it<br><br></a>"
+            }
+          ]
+        },
+        "guidaperte.yaml": {
+          "id": "guidaperte",
+          "img-alt": "Maddalena Carnaghi - Guida turistica abilitata di Brescia e del lago di Garda e Iseo - La mia guida di Brescia - una guida per te",
+          "img-src": "unaguidaperte.jpg",
+          "img-title": "Maddalena Carnaghi - Guida turistica abilitata di Brescia e del lago di Garda e Iseo - La mia guida di Brescia - una guida per te",
+          "subtitles": [
+            {
+              "subtitle-id": "0",
+              "subtitle-smallfont1": "Mi nombre es Maddalena, he vivido en Sudamérica y España durante varios años y, desde que regresé, he redescubierto aún más la belleza de mi ciudad, Brescia, y sus maravillosos lagos: el lago de Garda y el Lago Iseo. Soy guía turística con licencia desde 2011 y, desde entonces, me encanta compartir la belleza, las curiosidades, la historia de Brescia con todos los que vienen a visitarla. Soy licenciada en historia del arte y soy docentede italiano e historia en la escuela, por lo que mis guías son una mezcla perfecta de interacción, de anécdotas curiosas capaces de hacer brillar las explicaciones. A menudo las personas a las que acompaño me dicen que transmito una gran pasión. De hecho, es un trabajo que amo mucho. Sobre todo, me gusta crear itinerarios ad hoc para cada persona y adaptar la ruta según las necesidades o la voluntad del visitante. Podemos hacer muchos itinerarios diferentes: desde los más turístico, para los más curiosos, hasta los más especialiados para expertos en arte e historia o para familias. Ese es mi trabajo: ¡encontrar la fórmula adecuada para ti!",
+              "subtitle-mail-link": "mailto:lamiaguidadibrescia@proton.me?subject=Una_guida_per_te",
+              "subtitle-mail-link-text": "Contáctame para saber más"
+            }
+          ]
+        },
+        "icon": "heart-circle-check",
+        "menu": "Una guía para ti",
+        "nav": "2",
+        "pageTitle": "¡Una guía para ti!",
+        "progetti.yaml": {
+          "id": "Proyectos",
+          "subtitles": [
+            {
+              "subtitle-id": "0",
+              "subtitle-title": "Proyectos que he creado o en los que he participado"
+            },
+            {
+              "subtitle-id": "1",
+              "subtitle-smallfont1": "<strong>Habitat</strong> - cura della Mostra di <strong>Martina Fontana</strong>, Brescia 2025",
+              "subtitle-smallfont2": "<a class=\"text-reset text-decoration-none\" href=\"https://www.exibart.com/arte-contemporanea/la-forza-del-simbolo-nelle-opere-di-martina-fontana-in-mostra-a-brescia/\""
+            },
+            {
+              "subtitle-id": "2",
+              "subtitle-smallfont1": "<strong>Connaturata</strong> - cura della Mostra di <strong>Riccardo Ajossa</strong> e catalogo, Brescia 2023",
+              "subtitle-smallfont2": "<a class=\"text-reset text-decoration-none\" href=\"https://www.youtube.com/watch?v=UD0uhXruaGw\" target=\"_blank\" rel=\"noopener noreferrer\"><i class=\"ps-4 pe-2 fa-brands fa-youtube\"></i>Riccardo Ajossa Opening of Connaturata Solo Show Brescia April 2023</a>",
+              "subtitle-smallfont3": "<a class=\"text-reset text-decoration-none\" href=\"https://www.lacompagniamassetti.it/shop/arte/connaturata\" target=\"_blank\" rel=\"noopener noreferrer\">Link alla pagina dedicata della <strong>Compagnia della Stampa</strong></a>"
+            },
+            {
+              "subtitle-id": "3",
+              "subtitle-smallfont1": "<strong>Segni, scritture e immagini. Opere e libri d’artista. Mostra antologica</strong> – cura della Mostra di <strong>Fernanda Fedi e Gino Gini</strong> e catalogo, Brescia 2023",
+              "subtitle-smallfont2": "<a class=\"text-reset text-decoration-none\" href=\"https://www.fernandafedi.it/2023/11/21/segni-scritture-e-immagini-opere-e-libri-dartista-mostra-antologica-fondazione-berardelli-25-novembre-2023\" target=\"_blank\" rel=\"noopener noreferrer\">Link alla pagina dedicata dal sito di <strong>Fernanda Fedi</strong></a>",
+              "subtitle-smallfont3": "<a class=\"text-reset text-decoration-none\" href=\"https://www.artribune.com/mostre-evento-arte/gino-gini-fernanda-fedi\" target=\"_blank\" rel=\"noopener noreferrer\">Link alla pagina dedicata dal sito <strong>Artribune</strong></a>"
+            },
+            {
+              "subtitle-id": "4",
+              "subtitle-smallfont1": "<strong>Letture Sottese</strong> - cura della Mostra di <strong>Vito Capone</strong>, Roma 2019",
+              "subtitle-smallfont2": "<a class=\"text-reset text-decoration-none\" href=\"https://www.youtube.com/watch?v=UD0uhXruaGw\" target=\"_blank\" rel=\"noopener noreferrer\"><i class=\"ps-4 pe-2 fa-brands fa-youtube\"></i>STUDIO ARTE FUORI CENTRO - VITO CAPONE - \"letture sottese\"</a>"
+            },
+            {
+              "subtitle-id": "5",
+              "subtitle-smallfont1": "<strong>Rigorosamente libri</strong> - collaborazione alla Mostra di libri d’artista e al catalogo, Foggia 2019",
+              "subtitle-smallfont2": "<a class=\"text-reset text-decoration-none\" href=\"https://www.youtube.com/watch?v=55xWxmvGru8\" target=\"_blank\" rel=\"noopener noreferrer\"><i class=\"ps-4 pe-2 fa-brands fa-youtube\"></i>Rigorosamente Libri 2019 | IV edizione</a>"
+            },
+            {
+              "subtitle-id": "6",
+              "subtitle-smallfont1": "<strong>TraCarte6, avanguardie artistiche del ‘900</strong> -  cura della Mostra e catalogo, Foggia 2015",
+              "subtitle-smallfont2": "<a class=\"text-reset text-decoration-none\" href=\"https://www.youtube.com/watch?v=cIPQBz3Tf2I\" target=\"_blank\" rel=\"noopener noreferrer\"><i class=\"ps-4 pe-2 fa-brands fa-youtube\"></i>TraCarte 6, avanguardie artistiche del Novecento</a>"
+            },
+            {
+              "subtitle-id": "7",
+              "subtitle-smallfont1": "<strong>Rigorosamente libri</strong> - cocura della Mostra di libri d’artista e catalogo, Foggia 2014",
+              "subtitle-smallfont2": "<a class=\"text-reset text-decoration-none\" href=\"https://www.youtube.com/watch?v=wSBVH8SaDrA\" target=\"_blank\" rel=\"noopener noreferrer\"><i class=\"ps-4 pe-2 fa-brands fa-youtube\"></i>Rigorosamente libri 2014</a>"
+            },
+            {
+              "subtitle-id": "8",
+              "subtitle-smallfont1": "<strong>Proyecto Penone</strong> - collaborazione alla Mostra di <strong>Giuseppe Penone</strong> e creazione dell’attività didattica, Quito 2009",
+              "subtitle-smallfont2": "<a class=\"text-reset text-decoration-none\" href=\"https://www.youtube.com/watch?v=k1fpRXaZuIU\" target=\"_blank\" rel=\"noopener noreferrer\"><i class=\"ps-4 pe-2 fa-brands fa-youtube\"></i>Arte Italiana a Quito/ Quito Latino</a>",
+              "subtitle-smallfont3": "<a class=\"text-reset text-decoration-none\" href=\"https://www.elcomercio.com/actualidad/penone-llega-vez-primera-ecuador.html\" target=\"_blank\" rel=\"noopener noreferrer\">Articolo su <strong>El Comercio</strong></a>"
+            },
+            {
+              "subtitle-id": "9",
+              "subtitle-smallfont1": "<strong>Poesia Visiva VS Fluxus</strong> - collaborazione alla Mostra, Brescia 2013",
+              "subtitle-smallfont2": "<a class=\"text-reset text-decoration-none\" href=\"https://bsnews.it/2013/02/24/poesia-visiva-e-fluxus-gli-anni-60-e-70-alla-fondazione-berardelli\" target=\"_blank\" rel=\"noopener noreferrer\">Articolo su <strong>Bs News</strong></a>"
+            },
+            {
+              "subtitle-id": "10",
+              "subtitle-smallfont1": "<strong>Sprintpoem</strong> – collaborazione alla Mostra di <strong>Lucia Marcucci</strong>, Brescia 2013",
+              "subtitle-smallfont2": "<a class=\"text-reset text-decoration-none\" href=\"https://ocrablog.blogspot.com/2012/05/lucia-marcucci-sprintpoem-fondazione.html\" target=\"_blank\" rel=\"noopener noreferrer\">Articolo su <strong>Ocrablog</strong></a>"
+            }
+          ]
+        },
+        "tabTitle": "una visita guiada turística por la ciudad de Brescia, el lago de Garda y el lago Iseo para ti"
+      },
+      "home": {
+        "calendario.yaml": {
+          "id": "calendario",
+          "img-alt": "Orologio di Piazza della Loggia - Visita guidata di Piazza Loggia - Maddalena Carnaghi - La mia guida di Brescia - calendario",
+          "img-src": "home_calendario.jpg",
+          "img-title": "Orologio di Piazza della Loggia - Visita guidata di Piazza Loggia - Maddalena Carnaghi - La mia guida di Brescia - calendario",
+          "subtitles": [
+            {
+              "subtitle-id": "0",
+              "subtitle-link": "calendario",
+              "subtitle-link-text": "¡Únete a nosotros!",
+              "subtitle-smallfont1": "Organizo tours con pequeños grupos para descubrir, divertiéndonos,  detalles inéditos de la ciudad y de su lindísima provincia"
+            }
+          ],
+          "title": "El calendario",
+          "vlinks": []
+        },
+        "contatti.yaml": {
+          "title": "Contactos",
+          "id": "contatti",
+          "img-alt": "Santa Maria in Solario. Reimpiego in facciata di una lastra romana - Visita guidata del Museo di Santa Giulia - Maddalena Carnaghi - La mia guida di Brescia - contatti",
+          "img-src": "home_contatti.jpg",
+          "img-title": "Santa Maria in Solario. Reimpiego in facciata di una lastra romana - Visita guidata del Museo di Santa Giulia - Maddalena Carnaghi - La mia guida di Brescia - contatti",
+          "subtitles": [
+            {
+              "subtitle-id": "0",
+              "subtitle-title": "¡Contacta conmigo!",
+              "subtitle-smallfont1": "<i class=\"px-3 fas fa-mobile-screen\"></i>+39 3477667008"
+            },
+            {
+              "subtitle-id": "1",
+              "subtitle-title": "¡Escríbeme!",
+              "subtitle-smallfont1": "<a class=\"text-reset text-decoration-none\" href=\"mailto:lamiaguidadibrescia@proton.me\"><i class=\"px-3 fas fa-at\"></i>lamiaguidadibrescia@proton.me</a>"
+            },
+            {
+              "subtitle-id": "2",
+              "subtitle-title": "No olvides seguirme",
+              "subtitle-smallfont1": "<a class=\"text-reset text-decoration-none\" href=\"https://www.facebook.com/la.mia.guida.di.brescia\" target=\"_blank\" rel=\"noopener noreferrer\"><i class=\"px-3 fa-brands fa-facebook\"></i></a><a class=\"text-reset text-decoration-none\" href=\"https://www.instagram.com/lamiaguidadibrescia/\" target=\"_blank\" rel=\"noopener noreferrer\"><i class=\"px-3 fa-brands fa-instagram\"></i></a>"
+            },
+            {
+              "subtitle-id": "3",
+              "subtitle-title": "Y, si quieres, déjame una reseña en Google",
+              "subtitle-smallfont1": "<a class=\"text-reset text-decoration-none\" href=\"https://g.co/kgs/8CbmjNv\" target=\"_blank\" rel=\"noopener noreferrer\"><i class=\"px-3 fa-brands fa-google\"></i>\"Un percorso tra le vie di Brescia, un tuffo nella storia e nelle storie d'amore e di passioni travolgenti! Maddalena è una guida preparata e competente e il suo plus è il taglio squisitamente ironico che sa dare alla narrazione! Un' ora e mezza, o poco più, piacevole e avvincente! Bravissima...\"</a>"
+            },
+            {
+              "subtitle-id": "4",
+              "subtitle-smallfont1": "<a class=\"text-reset text-decoration-none\" href=\"https://g.co/kgs/dmzGXZu\" target=\"_blank\" rel=\"noopener noreferrer\"><i class=\"px-3 fa-brands fa-google\"></i>\"Abbiamo fatto una visita con alcune amiche alla mostra \"Finché non saremo libere\" e Maddalena ci ha guidate tra i particolari, la storia e le motivazioni di una serie di artiste iraniane. Essendo una mostra collettiva, le informazioni da recepire erano tante ed è difficile prepararsi per riuscire a cogliere la complessità del percorso. Maddalena è stata attenta ai nostri bisogni, coinvolgente nelle spiegazioni e completa nel raccontarci background e specificità di ogni artista e opera… cos’altro si può chiedere? grazie Maddalena di tutti i pensieri e spunti per la riflessione! Consigliatissima!\"</a>"
+            },
+            {
+              "subtitle-id": "5",
+              "subtitle-smallfont1": "<a class=\"text-reset text-decoration-none\" href=\"https://g.co/kgs/DXyVphv\" target=\"_blank\" rel=\"noopener noreferrer\"><i class=\"px-3 fa-brands fa-google\"></i>\"Con Maddalena abbiamo percorso le vie di Brescia sulle tracce delle figure femminili protagoniste della Resistenza nella nostra città…..un argomento veramente interessante e poco divulgato! Maddalena invece conosce e sa trasmettere nei dettagli le storie appassionanti di queste donne, coinvolgendoci ed emozionandoci. Ripeterei senza dubbio l’esperienza.\"</a>"
+            },
+            {
+              "subtitle-id": "6",
+              "subtitle-smallfont1": "<a class=\"text-reset text-decoration-none\" href=\"https://g.co/kgs/C9Y7qMC\" target=\"_blank\" rel=\"noopener noreferrer\"><i class=\"px-3 fa-brands fa-google\"></i>\"Ho contattato Maddalena in occasione di una visita a Brescia, eravamo in un gruppo di famiglie con bambini di quinta elementare e volevamo qualcuno che ci costruisse un itinerario a tema \"romani\" adatto anche ai bambini. Maddalena è stata disponibilissima, simpatica e molto preparata. Ci ha dato anche ottimi consigli su dove pranzare, parcheggiare, prendere i biglietti ecc. e ha fatto apprezzare a tutti, grandi e piccoli, la sua bella città!\"</a>"
+            },
+            {
+              "subtitle-id": "7",
+              "subtitle-smallfont1": "<a class=\"text-reset text-decoration-none\" href=\"https://g.co/kgs/A2t89Af\" target=\"_blank\" rel=\"noopener noreferrer\"><i class=\"px-3 fa-brands fa-google\"></i>\"Maddalena ha guidato la mia classe di un Istituto Tecnico a Sirmione. Nonostante arrivassimo da una mattina impegnativa a Verona, è stata capace di coinvolgere i ragazzi fin da subito nella spiegazione, imparando velocemente i loro nomi e stimolandoli con frequenti domande. Abbiamo apprezzato tutti la sua preparazione e la sua simpatia! Consiglio caldamente di rivolgersi a lei!!\"</a>"
+            },
+            {
+              "subtitle-id": "8",
+              "subtitle-smallfont1": "<a class=\"text-reset text-decoration-none\" href=\"https://g.co/kgs/gnX35PX\" target=\"_blank\" rel=\"noopener noreferrer\"><i class=\"px-3 fa-brands fa-google\"></i>\"Maddalena ci ha accompagnate nella visita del Santa Giulia e del parco archeologico romano. Attraverso un percorso descrittivo molto interessante e ricco di particolari e curiosità, ci ha fatto scoprire cose nuove e non note, nonostante tutte noi conoscessimo già i luoghi. Professionale, simpatica e a disposizione a seconda delle curiosità personali, consiglio vivamente Maddalena per un percorso guidatato, vista la sua conoscenza approfondita e la sua disponibilità .\"</a>"
+            },
+            {
+              "subtitle-id": "9",
+              "subtitle-smallfont1": "<a class=\"text-reset text-decoration-none\" href=\"https://g.co/kgs/s7xdnx2\" target=\"_blank\" rel=\"noopener noreferrer\"><i class=\"px-3 fa-brands fa-google\"></i>\"Ho avuto il piacere di ascoltare Maddalena in due occasioni diverse: con amici per la visita a Brescia antica e con la famiglia per una guida alla Pinacoteca. Maddalena è molto appassionata della sua città e mai banale. È stato un piacere averla come cicerone!\"</a>"
+            }
+          ]
+        },
+        "dascoprire.yaml": {
+          "title": "Brescia da scoprire",
+          "id": "bresciadascoprire",
+          "title2": "<em>Una colección de vídeos para descubrir Brescia</em>",
+          "subtitles": [
+            {
+              "subtitle-id": "1",
+              "subtitle-smallfont1": "Descrizione",
+              "subtitle-link": "dascoprire#brescia",
+              "subtitle-link-text": "per saperne di più"
+            }
+          ]
+        },
+        "evidenza.yaml": {
+          "title": "In evidenza",
+          "id": "evidenza",
+          "title2": "<em>Le proposte legate al mese:</em>",
+          "img-alt": "Visita guidata del Castello di Brescia - Itinerario turistico del Falcone d'Italia - Tour di Brescia - Maddalena Carnaghi - La mia guida di Brescia - in evidenza",
+          "img-src": "home_inevidenza.jpg",
+          "img-title": "Visita guidata del Castello di Brescia - Itinerario turistico del Falcone d'Italia - Tour di Brescia - Maddalena Carnaghi - La mia guida di Brescia - in evidenza",
+          "subtitles": [
+            {
+              "subtitle-id": "0",
+              "subtitle-title": "¡Al ataque! El Castillo de Brescia desde la Ruta del Socorro (Strada del Soccorso)",
+              "subtitle-link": "evidenza#castello7mar",
+              "subtitle-link-text": "per saperne di più",
+              "subtitle-smallfont1": "Sabato 7 marzo ore 14:45"
+            },
+            {
+              "subtitle-id": "1",
+              "subtitle-title": "La experiencia: Redescubre la península más famosa del lago con una visita guiada que combina la magia de un paseo en barco y el encanto de sus callejuelas al caer la tarde.",
+              "subtitle-link": "evidenza#Sirmione13mar",
+              "subtitle-link-text": "per saperne di più",
+              "subtitle-smallfont1": "Venerdì 13 marzo ore 18:00"
+            },
+            {
+              "subtitle-id": "2",
+              "subtitle-title": "¡Así se vivieron las Diez Jornadas de Brescia!",
+              "subtitle-link": "evidenza#Xgiornate14mar",
+              "subtitle-link-text": "per saperne di più",
+              "subtitle-smallfont1": "Sabato 14 marzo ore 15:00"
+            },
+            {
+              "subtitle-id": "3",
+              "subtitle-title": "Dos mil años de historia... ¡y qué bien llevados!",
+              "subtitle-link": "evidenza#2mila15mar",
+              "subtitle-link-text": "per saperne di più",
+              "subtitle-smallfont1": "Domenica 15 marzo ore 10:30"
+            },
+            {
+              "subtitle-id": "4",
+              "subtitle-title": "Brescia en guerra: Los años de la Resistencia (1943-1945)",
+              "subtitle-link": "evidenza#Resistenza18apr",
+              "subtitle-link-text": "per saperne di più",
+              "subtitle-smallfont1": "Sabato 18 aprile ore 15:00"
+            },
+            {
+              "subtitle-id": "5",
+              "subtitle-title": "Secretos y esencia del Barrio del Carmine, uno de los lugares con más personalidad de Brescia.",
+              "subtitle-link": "evidenza#carmine19apr",
+              "subtitle-link-text": "per saperne di più",
+              "subtitle-smallfont1": "Domenica 19 aprile ore 10:00"
+            },
+            {
+              "subtitle-id": "6",
+              "subtitle-title": "Sirmione al tramonto",
+              "subtitle-link": "evidenza#sirmione24apr",
+              "subtitle-link-text": "per saperne di più",
+              "subtitle-smallfont1": "Venerdì 24 aprile ore 18:00"
+            },
+            {
+              "subtitle-id": "7",
+              "subtitle-title": "All'attacco! Il castello di Brescia dalla Strada del soccorso",
+              "subtitle-link": "evidenza#castello26apr",
+              "subtitle-link-text": "per saperne di più",
+              "subtitle-smallfont1": "Domenica 26 aprile ore 10:00"
+            }
+          ]
+        },
+        "guidaperte.yaml": {
+          "title": "¡Una guía para ti!",
+          "id": "guidaperte",
+          "img-alt": "Maddalena Carnaghi - Guida turistica abilitata di Brescia e del lago di Garda e Iseo - La mia guida di Brescia - una guida per te",
+          "img-src": "home_guidaperte.jpg",
+          "img-title": "Maddalena Carnaghi - Guida turistica abilitata di Brescia e del lago di Garda e Iseo - La mia guida di Brescia - una guida per te",
+          "subtitles": [
+            {
+              "subtitle-id": "0",
+              "subtitle-link": "guidaperte",
+              "subtitle-link-text": "Tu guía de Brescia",
+              "subtitle-smallfont1": "¡Me llamo Maddalena, soy guía turística oficial, me encanta acompañar a las personas a descubrir mi ciudad, Brescia! Me gusta contar la historia de la ciudad a quienes llegan aquí por primera vez, pero también a quienes ya la conocen pero quieren descubrir nuevos itinerarios, monumentos y museos de la ciudad y los lagos."
+            }
+          ]
+        },
+        "icon": "house",
+        "img-carousel.yaml": {
+          "id": "imageCarousel",
+          "items": [
+            {
+              "item-id": "0",
+              "item-img-alt": "Visita guidata del Lago d'Iseo - Tour del Lago d'Iseo - itinerari guidati di Iseo",
+              "item-img-src": "home_img_iseobarca_scaled.jpg",
+              "item-img-title": "Visita guidata del Lago d'Iseo - Tour del Lago d'Iseo - itinerari guidati di Iseo",
+              "item-link": "itinerarilaghi#iseo",
+              "item-link-text": "Scopri di più - Itinerari sul lago d'Iseo",
+              "item-title": "Lago d'Iseo"
+            },
+            {
+              "item-id": "1",
+              "item-img-alt": "Visita guidata di Brescia romana - Itinerario turistico del Parco Archeologico di Brixia - Tempio Capitolino",
+              "item-img-src": "home_img_parcoarcheologico_scaled.jpg",
+              "item-img-title": "Visita guidata di Brescia romana - Itinerario turistico del Parco Archeologico di Brixia - Tempio Capitolino",
+              "item-link": "itinerariclassici#parcoarcheologico",
+              "item-link-text": "Scopri di più - Visita al Parco Archeologico",
+              "item-title": "Brescia, Parco Archeologico"
+            },
+            {
+              "item-id": "2",
+              "item-img-alt": "Visita guidata di Piazza Loggia - Itinerari guidati di Brescia - Tour delle piazze di Brescia",
+              "item-img-src": "home_img_piazzebrescia_scaled.jpg",
+              "item-img-title": "Visita guidata di Piazza Loggia - Itinerari guidati di Brescia - Tour delle piazze di Brescia",
+              "item-link": "itinerariclassici#piazze",
+              "item-link-text": "Scopri di più - Visita alle piazze della città",
+              "item-title": "Brescia, Piazza Loggia"
+            },
+            {
+              "item-id": "3",
+              "item-img-alt": "Visita guidata Museo di Santa Giulia - Santa Maria in Solario - Croce di Desiderio",
+              "item-img-src": "home_img_santagiulia_scaled.jpg",
+              "item-img-title": "Visita guidata Museo di Santa Giulia - Santa Maria in Solario - Croce di Desiderio",
+              "item-link": "itinerariclassici#santagiulia",
+              "item-link-text": "Scopri di più - Visita a Santa Giulia",
+              "item-title": "Santa Maria in solario"
+            },
+            {
+              "item-id": "4",
+              "item-img-alt": "Vera Bugatti Parco dell'acqua",
+              "item-img-src": "home_img_verabugatti2_scaled.jpg",
+              "item-img-title": "Vera Bugatti Parco dell'acqua",
+              "item-link": "itinerariclassici#piazze",
+              "item-link-text": "Scopri di più - Visita alle piazze della città",
+              "item-title": "Dipinto di Vera Bugatti - Parco dell'acqua"
+            },
+            {
+              "item-id": "5",
+              "item-img-alt": "Visita guidata di Brescia romana - Itinerario turistico del Parco Archeologico di Brixia - Tempio Capitolino",
+              "item-img-src": "home_img_parcoarcheologico_scaled.jpg",
+              "item-img-title": "Visita guidata di Brescia romana - Itinerario turistico del Parco Archeologico di Brixia - Tempio Capitolino",
+              "item-link": "itinerariclassici#parcoarcheologico",
+              "item-link-text": "Scopri di più - Visita al Parco Archeologico",
+              "item-title": "Brescia, Parco Archeologico"
+            },
+            {
+              "item-id": "6",
+              "item-img-alt": "Visita guidata di Piazza Loggia - Itinerari guidati di Brescia - Tour delle piazze di Brescia",
+              "item-img-src": "home_img_piazzebrescia_scaled.jpg",
+              "item-img-title": "Visita guidata di Piazza Loggia - Itinerari guidati di Brescia - Tour delle piazze di Brescia",
+              "item-link": "itinerariclassici#piazze",
+              "item-link-text": "Scopri di più - Visita alle piazze della città",
+              "item-title": "Brescia, Piazza Loggia"
+            },
+            {
+              "item-id": "7",
+              "item-img-alt": "Visita guidata di Sirmione - Tour di Sirmione - Scopri Sirmione",
+              "item-img-src": "home_img_sirmione_scaled.jpg",
+              "item-img-title": "Visita guidata di Sirmione - Tour di Sirmione - Scopri Sirmione",
+              "item-link": "itinerarilaghi#sirmione",
+              "item-link-text": "Scopri di più - Visita a Sirmione",
+              "item-title": "Sirmione"
+            },
+            {
+              "item-id": "8",
+              "item-img-alt": "Visita guidata di Desenzano - Tour di Desenzano - Scopri Desenzano",
+              "item-img-src": "home_img_desenzano_scaled.jpg",
+              "item-img-title": "Visita guidata di Desenzano - Tour di Desenzano - Scopri Desenzano",
+              "item-link": "itinerarilaghi#desenzano",
+              "item-link-text": "Scopri di più - Visita a Desenzano",
+              "item-title": "Desenzano"
+            }
+          ]
+        },
+        "itinerari.yaml": {
+          "title": "Los itinerarios",
+          "id": "itinerari",
+          "img-alt": "Piede della Vittoria Alata - Visita guidata di Brescia romana/itinerario turistico del Parco Archeologico di Brixia/Tempio Capitolino - Maddalena Carnaghi - La mia guida di Brescia gli - itinerari",
+          "img-src": "home_itinerari.jpg",
+          "img-title": "Piede della Vittoria Alata - Visita guidata di Brescia romana/itinerario turistico del Parco Archeologico di Brixia/Tempio Capitolino - Maddalena Carnaghi - La mia guida di Brescia gli - itinerari",
+          "subtitles": [
+            {
+              "subtitle-id": "0",
+              "subtitle-smallfont1": "Brescia, mi ciudad, y los lagos que la rodean, se prestan a diferentes tipos de visitas guiadas, descubre conmigo:"
+            }
+          ],
+          "vlinks": [
+            {
+              "vlink-id": "0",
+              "vlink-link": "itinerariclassici",
+              "vlink-text": "los itinerarios <strong>clásicos</strong>"
+            },
+            {
+              "vlink-id": "1",
+              "vlink-link": "itinerarididattici",
+              "vlink-text": "los itinerarios <strong>educativos</strong>"
+            },
+            {
+              "vlink-id": "2",
+              "vlink-link": "itineraritema",
+              "vlink-text": "los itinerarios <strong>temáticos</strong>"
+            },
+            {
+              "vlink-id": "3",
+              "vlink-link": "itineraristorici",
+              "vlink-text": "los itinerarios <strong>históricos</strong>"
+            },
+            {
+              "vlink-id": "4",
+              "vlink-link": "itinerarilaghi",
+              "vlink-text": "los itinerarios <strong>de los lagos</strong>"
+            }
+          ]
+        },
+        "menu": "Home",
+        "nav": "1",
+        "pageTitle": "La mia guida di Brescia",
+        "preparazione.yaml": {
+          "title2": "<em>En preparación:</em>",
+          "subtitles": [
+            {
+              "subtitle-id": "0",
+              "subtitle-smallfont1": "¿Alguna vez has imaginado que incluso desde Brescia algunos guerreros se alistaron para defender el Santo Sepulcro de Jerusalén? ¿Quieres averiguar dónde estaban antes? ¿Y qué hacían en Brescia?",
+              "subtitle-title": "Los Templarios"
+            },
+            {
+              "subtitle-id": "1",
+              "subtitle-smallfont1": "¿Cansada de que la historia sea siempre contada por los otros? ¿Te gustan las fuentes directas y quieres escuchar la voz de las mujeres que han vivido en Brescia? ¡Te esperan historias increíbles!",
+              "subtitle-title": "¡Mujeres contadas por mujeres!"
+            },
+            {
+              "subtitle-id": "2",
+              "subtitle-smallfont1": "¿Y si te dijera que una plaza en Brescia fue completamente inundada para jugar una batalla naval? ¿Y si te contara del Palio y de justas medievales? ¿Y del paso de reyes y reinas?",
+              "subtitle-title": "Los lugares y momentos de las fiestas"
+            }
+          ]
+        },
+        "regalaunavisita-collapse.yaml": {
+          "collapse": "collapse",
+          "collapse-class": "row my-5 justify-content-center collapse collapseregalo",
+          "id": "collapseregalo",
+          "subtitles": [
+            {
+              "subtitle-id": "0",
+              "subtitle-smallfont-azzurrino": "<strong>Regala cultura: Cupones para mis visitas guiadas</strong>",
+              "subtitle-smallfont1": "¿Cómo funciona? Cupón básico (18 €): Válido para la participación de una persona en dos tours a elegir (o para dos personas en un mismo tour). [Precio base: 9 € por tour]. Cupón exclusivo: Si buscas un detalle único, también puedes regalar una visita guiada privada y exclusiva. ¡Escríbeme! Cuéntame tu idea y preparemos juntos el regalo perfecto."
+            },
+            {
+              "subtitle-id": "1",
+              "subtitle-smallfont-azzurrino": "<strong>¡Elige el itinerario ylisto!</strong>",
+              "subtitle-smallfont1": "Descubre todas las opciones disponibles haciendo clic en el enlace de abajo. Encuentra el itinerario perfecto para ti o sorprende a alguien especial con un regalo inolvidable. Al final, en contactos: ¡Escríbeme!"
+            }
+          ],
+          "vlinks": [
+            {
+              "vlink-id": "0",
+              "vlink-link": "itinerariclassici",
+              "vlink-text": "los itinerarios <strong>clásicos</strong>"
+            },
+            {
+              "vlink-id": "1",
+              "vlink-link": "itinerarididattici",
+              "vlink-text": "los itinerarios <strong>educativos</strong>"
+            },
+            {
+              "vlink-id": "2",
+              "vlink-link": "itineraritema",
+              "vlink-text": "los itinerarios <strong>a tema</strong>"
+            },
+            {
+              "vlink-id": "3",
+              "vlink-link": "itineraristorici",
+              "vlink-text": "los itinerarios <strong>histórico</strong>"
+            },
+            {
+              "vlink-id": "4",
+              "vlink-link": "itinerarilaghi",
+              "vlink-text": "los itinerarios <strong>de los lagos</strong>"
+            }
+          ]
+        },
+        "regalaunavisita-collapse2.yaml": {
+          "collapse": "collapse",
+          "collapse-class": "row my-5 justify-content-center collapse collapseregalo",
+          "id": "collapseregalo2",
+          "subtitles": [
+            {
+              "subtitle-id": "0",
+              "subtitle-smallfont1": "Si no tienes una idea clara, ¡no te preocupes! ¡Escríbeme un correo electrónico diciéndome cuáles son tus deseos y te ayudaré a encontrar el regalo perfecto para ti"
+            },
+            {
+              "subtitle-id": "1",
+              "subtitle-link": "mailto:lamiaguidadibrescia@proton.me?subject=Contattami_per_regalare_una_visita",
+              "subtitle-link-text": "Contacta conmigo para regalar una visita guiada",
+              "subtitle-smallfont1": " ¡Los cupones no caducan aunque sea mejor no dejar pasar décadas!"
+            }
+          ]
+        },
+        "regalaunavisita.yaml": {
+          "title": "Regala una visita guiada",
+          "buttons": [
+            {
+              "button-smallfont": "Si tú tampoco soportas los regalos preempaquetados, ¡Dona una experiencia! \n Podemos crear juntos el regalo perfecto para un cumpleaños, aniversario, graduación, día de la madre, padre, de abuelos o para cualquier evento especial",
+              "button-target": "collapseregalo",
+              "button-text": "Descubre más"
+            }
+          ],
+          "id": "regalaunavisita",
+          "img-alt": "Visita guidata della rocca di Sirmione - Itinerario turistico del castello scaligero - Tour di Sirmione - Maddalena Carnaghi - La mia guida di Brescia - regala una visita",
+          "img-src": "home_regalaunavisita.jpg",
+          "img-title": "Visita guidata della rocca di Sirmione - Itinerario turistico del castello scaligero - Tour di Sirmione - Maddalena Carnaghi - La mia guida di Brescia - regala una visita"
+        },
+        "tabTitle": "Maddalena Carnaghi - La mia guida di Brescia - \"Una guía para ti\""
+      },
+      "itinerariclassici": {
+        "description.txt": "",
+        "icon": "landmark-dome",
+        "itinerariclassici.yaml": {
+          "id": "Itinerarios clásicos",
+          "title": "Brescia,",
+          "title2": "La mejor manera de conocerla",
+          "itineraries": [],
+          "subtitles": [
+            {
+              "subtitle-id": "0",
+              "subtitle-title": "Clásicos, pero sorprendentes",
+              "subtitle-smallfont1": "Brescia, mi ciudad, es un escenario inagotable de historias por descubrir. Te invito a explorarla conmigo a través de itinerarios de medio día o jornada completa, diseñados para revelar su verdadera esencia. Desde la fuerza del Castillo y el encanto del centro histórico, hasta la magia del Parque Arqueológico y el Museo de Santa Giulia, mis visitas guiadas transforman el recorrido tradicional en una experiencia inolvidable."
+            }
+          ],
+          "vlinks": []
+        },
+        "menu": "Los itinerarios clásicos",
+        "nav": "4",
+        "pageTitle": "Los itinerarios clásicos",
+        "parcoarcheologico.yaml": {
+          "id": "Parque Arqueológico",
+          "title": "Brescia",
+          "title2": "Visita al Parque Arqueológico de Brescia y Victoria Alada",
+          "subtitle": "El segundo estilo pompeyano mejor conservado del norte de Italia",
+          "img-src": "brescia_it_parcoarcheologico.jpg",
+          "img-alt": "Itinerari classici - Visita al Parque Arqueológico de Brescia y Victoria Alada - Maddalena Carnaghi - La mia guida di Brescia",
+          "img-title": "Itinerari classici - Visita al Parque Arqueológico de Brescia y Victoria Alada - Maddalena Carnaghi - La mia guida di Brescia",
+          "itinerary-duration": "1 hora",
+          "itinerary-type": "¡todos!",
+          "itinerary-content": "Plaza Foro, Plaza Labus, Parque Arqueológico",
+          "itinerary-description": "El Parque Arqueológico incluye la visita a la celda del templo republicano (con sus pinturas originales), el podio y los suelos del Templo Capitolino (época Flavia), la renovada sala de la Victoria Alada, el antiguo Museo Patrio y el Teatro Romano.",
+          "itinerary-monument": "¡Un auténtico viaje en el tiempo! Nuestra experiencia comienza con una inmersión visual: un vídeo de cuatro minutos que nos transporta al pasado para comprender la evolución de este lugar, el corazón sagrado de Brescia desde mucho antes de la llegada de los romanos. Iniciamos el recorrido visitando la celda de un templo de la época republicana, un hallazgo excepcional en el norte de Italia que atestigua la temprana romanización de la zona. A continuación, nos dirigiremos al espacio recientemente rediseñado por el prestigioso arquitecto Juan Navarro Baldeweg, un escenario creado específicamente para realzar nuestra joya más preciada: la Victoria Alada. Esta escultura de bronce del siglo I d.C. es el símbolo de la ciudad y una obra de una belleza que emociona. Su presencia nos permite descubrir la época Flavia y el culto a la Victoria, planteando la fascinante hipótesis de que fue erigida para celebrar la batalla que convirtió a Vespasiano en emperador. Completaremos el recorrido con el imponente Templo Capitolino de época imperial y su reconstrucción histórica de los siglos XIX y XX, para finalizar en el Teatro Romano, cuya grandiosidad ha salido a la luz recientemente gracias a las importantes campañas de excavación de 2023.",
+          "itinerary-warning": "Para garantizar la conservación de este patrimonio, el acceso se realiza en grupos reducidos cada veinte minutos. Por ello, es imprescindible reservar con antelación, incluyendo la entrada gratuita del guía para el cómputo total de personas. Puede gestionar sus pases aquí: ",
+          "itinerary-warning-link": "https://www.ticketlandia.com/m/fondazione-brescia-musei",
+          "itinerary-warning-link-text": "Ticket Fondazione Brescia Musei",
+          "itinerary-link": "mailto:lamiaguidadibrescia@proton.me?subject=Prenota_Brescia-Visita_al_Parco_Archeologico_di_Brixia_e_Vittoria_Alata",
+          "itinerary-link-text": "Reserva Brescia - Visita al Parque Arqueológico de Brescia y Victoria Alada"
+        },
+        "piazze.yaml": {
+          "soloid": "plazas",
+          "title": "Brescia",
+          "title2": "Visita a las plazas de las ciudad",
+          "subtitle": "Dos mil años de historia... ¡y qué bien llevados!",
+          "img-src": "brescia_it_piazze.jpg",
+          "img-alt": "Itinerarios clásicos - Visita a las plazas de la ciudad - Maddalena Carnaghi - La mia guida di Brescia",
+          "img-title": "Itinerarios clásicos - Visita a las plazas de la ciudad - Maddalena Carnaghi - La mia guida di Brescia",
+          "itinerary-duration": "2 horas",
+          "itinerary-type": "para todos",
+          "itinerary-content": "Plaza Foro, Plaza Paolo VI, Plaza Loggia y Plaza Vittoria",
+          "itinerary-description": "Como decía el gran historiador del arte Philippe Daverio, caminar por Brescia es sumergirse en una lección de historia viva, donde las épocas se superponen ante nuestros ojos. En un agradable paseo, descubriremos la Brescia romana a través de su estructura ortogonal y el imponente Foro, corazón de la antigua Brixia. Nuestro viaje continúa hacia la Baja Edad Media, recorriendo la Torre de Hércules hasta llegar al Broletto, el centro del poder civil medieval. Presidiendo la plaza, encontramos el Duomo Vecchio (o Rotonda), una joya románica única en Italia por su planta circular de 36 metros de diámetro. En su interior, nos recibe la magistral tumba de Berardo Maggi y un espacio arquitectónico que corta la respiración. La elegancia del Renacimiento veneciano nos espera en la Piazza della Loggia. Aquí, los autómatas del reloj, conocidos cariñosamente como Tone y Batista, marcan las horas en un entorno que evoca la belleza de Venecia. Pero la plaza también es memoria: allí rendiremos homenaje a los caídos de la masacre de 1974 y recordaremos la resistencia de las Diez Jornadas de Brescia. Finalmente, cruzaremos hacia la Piazza della Vittoria. Construida entre 1929 y 1932 sobre el antiguo barrio medieval, es un ejemplo fascinante de la arquitectura racionalista de principios del siglo XX, albergando el que fue el primer rascacielos de hormigón armado de Italia.",
+          "itinerary-monument": "Parque Arqueológico de la Antigua Brixia: Incluye el podio del Templo Capitolino y el Teatro Romano. (Acceso gratuito a estos espacios exteriores según horario del museo). El Foro Romano: Restos de la columna original y la Basílica. Complejo Catedralicio: El Duomo Nuovo y el Duomo Vecchio. (Entrada al interior sujeta a horarios de culto; grupos de más de 15 personas requieren pago de tasa). Piazza della Loggia: Palazzo della Loggia, el Monte di Pietà, las antiguas prisiones y el Reloj Astronómico. Piazza della Vittoria: Vista general del conjunto racionalista y el rascacielos de Marcello Piacentini.",
+          "itinerary-link": "mailto:lamiaguidadibrescia@proton.me?subject=Prenota_Brescia-Visita_alle_piazze della_città",
+          "itinerary-link-text": "Reserva Brescia - Visita a las plazas de la ciudad"
+        },
+        "santagiulia.yaml": {
+          "id": "santagiulia",
+          "title": "Brescia",
+          "title2": "Visita al Museo de Santa Giulia",
+          "subtitle": "Un viaje en el tiempo en el Museo de Santa Giulia",
+          "img-src": "brescia_it_santagiulia.jpg",
+          "img-alt": "Itinerarios clásicos - Visita al Museo de Santa Giulia - Maddalena Carnaghi - La mia guida di Brescia",
+          "img-title": "Itinerarios clásicos - Visita al Museo de Santa Giulia - Maddalena Carnaghi - La mia guida di Brescia",
+          "itinerary-duration": "1 hora y media, 2 horas",
+          "itinerary-type": "¡todos!",
+          "itinerary-content": "los hallazgos más significativos contenidos en el Museo de la Ciudad. Imprescindibles: los bronces, las Domus dell'Ortaglia, la iglesia de San Salvatore y su cripta, el Coro de las Monjas y Santa María en Solario",
+          "itinerary-description": "Déjate sorprender por un auténtico cofre del tesoro donde los siglos se entrelazan. En Santa Giulia, la historia no se lee, se recorre: desde la intimidad de las domus romanas perfectamente preservadas hasta la mística arquitectura de una iglesia lombarda. Podrás caminar entre los frescos renacentistas de un coro monástico y descubrir los secretos de un antiguo monasterio benedictino que custodia tesoros de incalculable valor.",
+          "itinerary-monument": "Mucho más que un museo. A diferencia de las galerías convencionales, el Museo de Santa Giulia no es solo un contenedor de arte, sino un viaje vivo a través del tiempo. Fundado en el siglo VIII por la esposa de Desiderio, el último rey longobardo, este antiguo monasterio ha crecido orgánicamente a lo largo de los siglos. Hoy, sus más de 14.000 metros cuadrados custodian 12.000 obras que abarcan desde la Prehistoria hasta el Renacimiento. En su interior, el visitante puede descubrir: Santa María in Solario: Una capilla del siglo XII que custodia el tesoro monástico. El Coro de las Monjas: Una joya de finales del XV con frescos vibrantes del siglo XVI. Domus romanas: Extraordinarias viviendas halladas bajo el antiguo huerto, con muros y decoraciones sorprendentemente conservados. Declarado Patrimonio de la Humanidad por la UNESCO, Santa Giulia es un testimonio arquitectónico único en Europa.",
+          "itinerary-warning": "La reserva al Museo es recomendable, pero necesaria para grupos en el siguiente enlace:",
+          "itinerary-warning-link": "https://www.ticketlandia.com/m/fondazione-brescia-musei",
+          "itinerary-warning-link-text": "Ticket Fondazione Brescia Musei",
+          "itinerary-link": "mailto:lamiaguidadibrescia@proton.me?subject=Prenota_Brescia-Visita_al_Museo_di_Santa_Giulia",
+          "itinerary-link-text": "Reservar Brescia - Visita al Museo de Santa Giulia"
+        },
+        "tabTitle": "Itinerari classici - Maddalena Carnaghi - La mia guida di Brescia"
+      },
+      "itinerarididattici": {
+        "description.txt": "",
+        "icon": "graduation-cap",
+        "itinerarididattici.yaml": {
+          "id": "itinerarididattici",
+          "title": "Recorrido educativo para escuelas",
+          "title2": "inspirados en programas ministeriales escolares.",
+          "subtitles": [
+            {
+              "subtitle-smallfont1": "Como docente, cuento con las herramientas pedagógicas idóneas para acompañar a alumnos de todos los niveles educativos. Mi enfoque no se limita a transmitir datos, sino a adaptar el discurso histórico de forma didáctica y estimulante, convirtiendo la visita en una extensión del aula donde el patrimonio de Brescia cobra vida para los estudiantes.",
+              "subtitle-mail-link": "mailto:lamiaguidadibrescia@proton.me?subject=Prenota_itinerari_didattici",
+              "subtitle-mail-link-text": "Reserva - Itinerarios educativos"
+            }
+          ]
+        },
+        "menu": "Itinerarios educativos",
+        "nav": "5",
+        "pageTitle": "Itinerarios educativos",
+        "tabTitle": "Itinerarios educativos - Maddalena Carnaghi - La mia guida di Brescia"
+      },
+      "itinerarilaghi": {
+        "barca-garda.yaml": {
+          "id": "lancha",
+          "title": "Lago de Garda",
+          "title2": "Tour en lancha",
+          "subtitle": "Descubrir juntos \"una admirable obra de la naturaleza\" (Goethe)",
+          "collaboration": "Garda Tours",
+          "collaboration-link": "https://gardatours.com",
+          "collaboration-img": "logo-gardatours-h20.jpg",
+          "collaboration-img-alt": "Garda Tours",
+          "img-src": "garda_it_barca.jpg",
+          "img-alt": "Itinerarios por el lago - Tour Lago de Garda- Maddalena Carnaghi - La mia guida di Brescia",
+          "img-title": "Itinerarios por el lago - Tour Lago de Garda - Maddalena Carnaghi - La mia guida di Brescia",
+          "itinerary-duration": "Personalizada (a definir según tus preferencias).",
+          "itinerary-type": "Todo tipo de público (familias, parejas, grupos de amigos).",
+          "itinerary-content": "Diseñamos el paseo en barco a la medida de tus sueños. Tú eliges la duración y el destino: Paseo Express (30 min): Un recorrido encantador alrededor de la emblemática península de Sirmione. Tour Intermedio (1 hora y media): Una navegación exclusiva hasta la espectacular Isola del Garda. Gran Tour (3 horas o más): Una experiencia completa bordeando las costas del lago. Podrás explorar la costa occidental (lombarda), admirando el Vittoriale y el Golfo de Salò; o cruzar a la costa oriental (véneta) para maravillarte con la naturaleza escarpada, sus villas de ensueño y la idílica Punta San Vigilio. ¿Diseñamos tu ruta? ¡Contáctame hoy mismo para personalizar tu experiencia en el Lago de Garda!",
+          "itinerary-link": "mailto:lamiaguidadibrescia@proton.me?subject=Prenota_Lago_di_Garda-Tour_in_barca",
+          "itinerary-link-text": "Reservar Lago de Garda - Paseo en barco"
+        },
+        "barca-iseo.yaml": {
+          "id": "iseo",
+          "title": "Lago de Iseo",
+          "title2": "Ruta del lago",
+          "subtitle": "Paseos o navegación entre vistas románticas y una naturaleza impresionante",
+          "img-src": "iseo_it_barca.jpg",
+          "img-alt": "Rutas de los lagos - Tour lago d'Iseo - Maddalena Carnaghi - La mia guida di Brescia",
+          "img-title": "Rutas de los lagos - Tour lago d'Iseo - Maddalena Carnaghi - La mia guida di Brescia",
+          "itinerary-duration": "medio día o día completo",
+          "itinerary-type": "Todos los públicos.",
+          "itinerary-content": "Un recorrido único que combina la esencia medieval de Iseo y el encanto marinero de Monte Isola (la isla lacustre habitada más grande de Europa). ¿Quieres personalizar tu experiencia? El Lago de Iseo ofrece un sinfín de posibilidades. Podemos ampliar tu excursión de día completo incluyendo: Una exclusiva cata de vinos en la famosa región de Franciacorta. El descubrimiento de un monasterio del año 1000. Un paseo por la Reserva Natural de las Torbiere del Sebino.",
+          "itinerary-description": "Descubre Iseo, una auténtica joya medieval. Nos perderemos por sus pintorescas callejuelas para descubrir la emblemática Plaza Garibaldi, la encantadora Iglesia del Mercado y la histórica Pieve di Sant'Andrea. Justo enfrente, desvelaremos un tesoro oculto: la Iglesia de San Silvestro y su fascinante fresco de la 'Danza de la Muerte', descubierta recientemente. Completaremos el paseo conociendo el antiguo Arsenal veneciano y el castillo. La aventura continúa a bordo de un barco para navegar por las tres islas del lago, con parada en Monte Isola. En el pintoresco pueblo de Peschiera Maraglio, pasearemos junto al agua para descubrir las tradiciones locales: desde la artesanía antigua y la construcción de embarcaciones típicas, hasta su gastronomía tradicional, todo ello con unas vistas espectaculares a la isla de San Paolo y los antiguos castillos ribereños.",
+          "itinerary-link": "mailto:lamiaguidadibrescia@proton.me?subject=Prenota_Lago_d'_Iseo",
+          "itinerary-link-text": "Reserva Lago d'Iseo - Ruta del lago"
+        },
+        "description.txt": "",
+        "desenzano.yaml": {
+          "id": "desenzano",
+          "title": "Lago de Garda",
+          "title2": "Desenzano",
+          "subtitle": "Desenzano de fundus romano a gran mercado",
+          "img-src": "garda_it_desenzano.jpg",
+          "img-alt": "Ruta de los lagos - Desenzano - Maddalena Carnaghi - La mia guida di Brescia",
+          "img-title": "Ruta de los lagos - Desenzano - Maddalena Carnaghi - La mia guida di Brescia",
+          "itinerary-duration": "1 hora 1/2 y media, 2 horas",
+          "itinerary-type": "¡Para todos! Un recorrido cómodo y variado que combina cultura, paseo marítimo e historia.",
+          "itinerary-content": "Un itinerario completo por los tesoros de Desenzano, combinando accesos a interiores y rincones panorámicos: Villa Romana (Interior): Visitaremos el espectacular Parque Arqueológico de la Domus Romana para admirar sus famosos mosaicos. Iglesia de Santa Maria Maddalena (Interior): Un templo de gran belleza que custodia obras de arte sorprendentes (como \"La Última Cena\" de Tiepolo). Paseo histórico y monumental (Exterior): La vibrante Piazza Malvezzi, corazón de la vida de la ciudad. El pintoresco Porto Vecchio (Puerto Viejo), con su inconfundible estampa postal. El Castillo de Desenzano, que corona la colina ofreciendo unas vistas panorámicas inigualables del lago.",
+          "itinerary-description": "¡Un viaje en el tiempo que esconde sorpresas incluso para quienes creen conocer la ciudad más poblada del Lago de Garda! Durante este recorrido descubriremos: Esplendor romano: Comenzaremos en la Villa Romana, que alberga espectaculares mosaicos policromados y nos ofrece una radiografía perfecta de cómo era la vida cotidiana y la evolución arquitectónica de estas residencias imperiales. Una obra maestra oculta: Paseando por un pintoresco callejón, llegaremos a la Iglesia de Santa Maria Maddalena. Este hermoso templo custodia una joya absoluta de la historia del arte: La Última Cena del gran maestro Gian Battista Tiepolo. Historias de la plaza: Cruzando la puerta lateral del templo nos situaremos en la Piazza Malvezzi, el corazón histórico de la ciudad, donde reviviremos las vicisitudes del pasado y los pasos de Sant'Angela Merici. Postales del lago: No nos perderemo la fascinante historia de las idas y venidas comerciales del Porto Vecchio (Puerto Viejo). El broche de oro: Para quienes deseen exprimir al máximo la visita, coronaremos el tour con la subida al Castillo - Ricetto, el mirador fortificado que domina el lago.",
+          "itinerary-warning": "Para realizar la visita en grupo, es obligatorio reservar con antelación las entradas a la Villa Romana (Domus). Gestiona las entradas para tu grupo en este enlace: ",
+          "itinerary-warning-link": "https://museidelgarda.ticka.it/",
+          "itinerary-warning-link-text": "Ticket Musei del Garda",
+          "itinerary-link": "mailto:lamiaguidadibrescia@proton.me?subject=Prenota_Lago_di_Garda-Desenzano",
+          "itinerary-link-text": "Reserva la ruta del Lago de Garda - Desenzano"
+        },
+        "icon": "water",
+        "itinerarilaghi.yaml": {
+          "id": "rutasdeloslagos",
+          "subtitles": [
+            {
+              "subtitle-title": "Explorar los lagos con una guía turística es como verlos por primera vez",
+              "subtitle-smallfont1": "Descubre los tours por el lago conmigo: Explora el encanto y los paisajes espectaculares de los grandes lagos de la provincia de Brescia. Elige el formato que prefieras (medio día o jornada completa) y diseñemos el itinerario ideal:",
+              "subtitle-smallfont2": "Lago de Garda: Historia, villas y paisajes de ensueño. El lago más grande de Italia ofrece infinitas posibilidades. Podemos adaptarlo a tus gustos visitando: Sirmione: Pasea por su encantador casco histórico, asómate a la imponente fortaleza de la Rocca Scaligera o explora los restos arqueológicos de las Grutas de Catulo.",
+              "subtitle-smallfont3": "Desenzano y Salò: Disfruta de la elegancia de sus paseos marítimos, sus tiendas y su vibrante atmósfera. El Vittoriale degli Italiani: Adéntrate en la fascinante y excéntrica ciudadela de Gabriele D'Annunzio en Gardone Riviera. Paseos en barco: Navega a lo largo de las orillas para descubrir villas señoriales y pueblos característicos desde el agua.",
+              "subtitle-smallfont4": "Lago de Iseo: Naturaleza, arte y tradición. Te propongo un recorrido íntimo y sugerente que combina la belleza sobrecogedora de los paisajes prealpinos con la rica historia local. Un itinerario ideal para dejarse cautivar por el encanto de sus pueblos ribereños y la silueta única de Monte Isola."
+            }
+          ]
+        },
+        "menu": "Lo itinerarios de los lagos",
+        "nav": "8",
+        "pageTitle": "'Los itinerarios de los lagos'",
+        "risorgimento.yaml": {
+          "id": "risorgimento",
+          "title": "Brescia",
+          "title2": "Itinerario risorgimentale",
+          "subtitle": "La Leonessa d'Italia, baluardo della lotta per l'Unità d'Italia",
+          "img-src": "brescia_it_risorgimento.jpg",
+          "img-alt": "Itinerari storici - Itinerari risorgimentali - Maddalena Carnaghi - La mia guida di Brescia",
+          "img-title": "Itinerari storici - Itinerari risorgimentali - Maddalena Carnaghi - La mia guida di Brescia",
+          "itinerary-duration": "1h e mezza",
+          "itinerary-type": "per chi vuole saperne di più sul Risorgimento a Brescia",
+          "itinerary-content": "Il Museo del Risorgimento detto “La Leonessa d’Italia”.",
+          "itinerary-description": "il Risorgimento spiegato in maniera chiara cercando di entrare il più possibile nelle emozioni di chi viveva in quel momento.",
+          "itinerary-warning": "é consigliata la prenotazione per il Museo ed è necessaria se si è in gruppo al seguente link:",
+          "itinerary-warning-link": "https://www.ticketlandia.com/m/fondazione-brescia-musei",
+          "itinerary-warning-text": "Ticket Fondazione Brescia Musei",
+          "itinerary-link": "mailto:lamiaguidadibrescia@proton.me?subject=Prenota_Brescia-Itinerario_risorgimentale",
+          "itinerary-link-text": "Prenota Brescia - Itinerario risorgimentale"
+        },
+        "rsi.yaml": {
+          "id": "rsi",
+          "title": "Brescia",
+          "title2": "Itinerari sui luoghi della RSI e della Resistenza",
+          "subtitle": "Percorrere il passato per dare nuovo valore al nostro incedere nel presente",
+          "img-src": "brescia_it_rsi.jpg",
+          "img-alt": "Itinerari storici - Itinerari sui luoghi della RSI e della Resistenza - Maddalena Carnaghi - La mia guida di Brescia",
+          "img-title": "Itinerari storici - Itinerari sui luoghi della RSI e della Resistenza - Maddalena Carnaghi - La mia guida di Brescia",
+          "itinerary-duration": "1h e mezza",
+          "itinerary-type": "per tutti!",
+          "itinerary-content-opt1": "Itinerario generale che accompagna tra i luoghi  dei partigiani, del potere repubblichino e della tortura per rievocare gli episodi salienti in cui si è compiuta la storia e dove è nata la Resistenza.",
+          "itinerary-content-opt2": "Itinerario sui luoghi del potere della Repubblica sociale Italiana. I luoghi di repressione, di tortura, di spionaggio, di potere attraverso gli episodi e i personaggi salienti.",
+          "itinerary-content-opt3": "Itinerario sui luoghi dei partigiani: i nascondigli, i partiti, i ciclostilati, le repressioni, gli aiuti narrati attraverso gli episodi e i personaggi salienti.",
+          "itinerary-content-opt4": "Itinerario sui luoghi degli eccidi: gli ebrei e la deportazione il tribunale, La Loggetta, l’Ufi narrati attraverso gli episodi e i personaggi salienti.",
+          "itinerary-content-opt5": "Itinerario sui luoghi delle donne della Resistenza.",
+          "itinerary-link": "mailto:lamiaguidadibrescia@proton.me?subject=Prenota_Brescia-Itinerario_Repubblica_Sociale_Italiana_e_Resistenza",
+          "itinerary-link-text": "Prenota Brescia - Itinerario Repubblica Sociale Italiana e Resistenza"
+        },
+        "salo.yaml": {
+          "id": "salo",
+          "title": "Lago de Garda",
+          "title2": "Salò",
+          "subtitle": "Elegancia y tranquilidad",
+          "img-src": "garda_it_salo.jpg",
+          "img-alt": "Rutas de los Lagos - Salò - Maddalena Carnaghi - La mia guida di Brescia",
+          "img-title": "Rutas de los lagos - Salò - Maddalena Carnaghi - La mia guida di Brescia",
+          "itinerary-duration": "1 hora y media",
+          "itinerary-type": "Todos los públicos (familias, parejas y viajeros solitarios)",
+          "itinerary-content": "Un fascinante recorrido y paseo por el Golfo de Salò. Descubriremos la Piazza Carmine y la puerta de entrada al antiguo pueblo, así como los palacios y villas históricos que cobraron protagonismo durante la República Social Italiana. También visitaremos la suntuosa iglesia de Santa María, el Palacio de la Magnífica Patria, las elegantes residencias a orillas del lago y las estatuas de dos de los personajes más ilustres de la ciudad.",
+          "itinerary-description": "Salò es, sin duda, el destino más elegante y sofisticado del Lago de Garda. Un lugar donde la historia, el arte y el relax se unen frente a un golfo espectacular. Un viaje a través del tiempo: Descubre la evolución del lago desde un punto de vista privilegiado. Su bellísima arquitectura te llevará en un recorrido histórico único, con elegantes palacios que van desde la Edad Media y el Renacimiento hasta el encanto Art Nouveau de principios del siglo XX. Paseos con historia: Recorrer su relajante paseo marítimo es descubrir los secretos de la República Social Italiana y admirar la majestuosidad del Palazzo della Magnifica Patria. Una joya renacentista: La Iglesia de Santa Maria Assunta te sorprenderá con su imponente arquitectura y tesoros artísticos incomparables, incluyendo obras de Romanino, Zenon Veronese y Andrea Celesti. Además, podrás contemplar el legendario Cristo de madera, considerado por Andrea Mantegna como \"el más bello jamás visto\".",
+          "itinerary-link": "mailto:lamiaguidadibrescia@proton.me?subject=Prenota_Lago_di_Garda-Salò",
+          "itinerary-link-text": "Reserva Lago de Garda - Salò"
+        },
+        "sirmione.yaml": {
+          "id": "sirmione",
+          "title": "Lago de Garda",
+          "title2": "Sirmione",
+          "subtitle": "mucho más que el paseo habitual",
+          "img-src": "garda_it_sirmione.jpg",
+          "img-alt": "Rutas de los lagos - Sirmione - Maddalena Carnaghi - La mia guida di Brescia",
+          "img-title": "Rutas de los lagos - Sirmione - Maddalena Carnaghi - La mia guida di Brescia",
+          "itinerary-duration": "2h / 2 horas y media",
+          "itinerary-type": "¡Para todos! (Nota práctica: Como el Parque Arqueológico tiene algunas zonas con desniveles y pavimento irregular, se recomienda llevar calzado cómodo o deportivo).",
+          "itinerary-content": "Itinerario Completo: Un recorrido fascinante que incluye la entrada al Parque Arqueológico de las Grutas de Catulo (las ruinas de la villa romana más impresionante del norte de Italia) y la majestuosa fortaleza de la Rocca Scaligera. Además, pasearemos por el encantador pueblo, la orilla del lago y descubriremos la Iglesia de Santa Maria Maggiore y la pintoresca Capilla de Sant'Anna al Ponte. Itinerario Corto (Esencial): Una opción más ligera y económica, ideal si prefieres un paseo panorámico por el pueblo y la orilla del lago, sin entrar en el castillo ni en el parque arqueológico.",
+          "itinerary-description": "Sirmione, la indiscutible “perla del Lago de Garda”, es un lugar verdaderamente mágico donde la belleza desbordante de la naturaleza se funde con la solemnidad de su historia romana y medieval. Caminar por sus estrechas callejuelas, donde reverbera el azul del lago, es una experiencia cautivadora. Durante este recorrido descubriremos: El legado medieval: La historia y fundación de la imponente fortaleza Scaligera y los secretos de la pequeña iglesia protegida por las murallas. Esplendor romano: La enorme e increíble villa romana (las Grutas de Catulo), ubicada estratégicamente en la punta misma de la península. Naturaleza y Glamour: Un agradable paseo por la orilla del lago para admirar el paisaje cambiante, conocer las propiedades termales del célebre manantial de Boiola y contemplar la que fuera la villa residencial de la mítica diva de la ópera, María Callas.",
+          "itinerary-warning": "Para las visitas en grupo, es obligatorio reservar las entradas con antelación tanto para la Rocca Scaligera como para las Grutas de Catulo. Gestiona tus entradas aquí:",
+          "itinerary-warning-link": "https://museiitaliani/musei",
+          "itinerary-warning-link-text": "Musei italiani",
+          "itinerary-link": "mailto:lamiaguidadibrescia@proton.me?subject=Prenota_Lago_di_Garda-Sirmione",
+          "itinerary-link-text": "Reserva Lago de Garda - Sirmione"
+        },
+        "tabTitle": "Los itinerarios de los Lagos - Maddalena Carnaghi - La mia guida di Brescia",
+        "vittoriale.yaml": {
+          "id": "vittoriale",
+          "title": "Lago de Garda",
+          "title2": "Il Vittoriale degli Italiani",
+          "subtitle": "...El lugar que más amo en el lago",
+          "img-src": "garda_it_vittoriale.jpg",
+          "img-alt": "Rutas de los lagos - Il Vittoriale degli Italiani - Maddalena Carnaghi - La mia guida di Brescia",
+          "img-title": "Rutas de los lagos - Il Vittoriale degli Italiani - Maddalena Carnaghi - La mia guida di Brescia",
+          "itinerary-duration": "2 horas / 2 horas y media",
+          "itinerary-type": " Amantes de las caminatas. El recorrido incluye desniveles en el terreno, por lo que se recomienda el uso de calzado deportivo cómodo.",
+          "itinerary-content": "Los espectaculares jardines y el parque del Vittoriale (la visita al interior de la casa -Prioria- no está incluida).",
+          "itinerary-description": "Descubre uno de los rincones más fascinantes y sorprendentes de todo el Lago de Garda: un majestuoso parque de 9 hectáreas que alberga esculturas vanguardistas, una vegetación maravillosa y auténticas joyas históricas, ¡incluyendo un navío de guerra y una lancha torpedera reales! Todo este universo nació de la mente brillante y excéntrica del célebre poeta y soldado Gabriele d’Annunzio. Recorrer este 'libro de piedra' —como él mismo lo llamaba— es la mejor manera de disipar mitos, comprender sus obsesiones, su amor por el lujo y sus grandes hazañas. A través de anécdotas e historias fascinantes, comprenderás su compleja relación con Mussolini, su rol como líder carismático y episodios históricos como los de Viena y Fiume. Una oportunidad única para conocer a fondo una vida llevada al extremo.",
+          "itinerary-warning": "Para realizar este tour, es imprescindible reservar previamente tu entrada al parque en el sitio oficial a través del siguiente enlace: ",
+          "itinerary-warning-link": "https://bottega.vittoriale.it/#/",
+          "itinerary-warning-link-text": "Ticket Museo del Vittoriale degli Italiani",
+          "itinerary-link": "mailto:lamiaguidadibrescia@proton.me?subject=Prenota_Lago_di_Garda-Vittoriale_degli_Italinani",
+          "itinerary-link-text": "Reserva Lago de Garda - Vittoriale degli Italiani"
+        }
+      },
+      "itineraristorici": {
+        "altomedioevo.yaml": {
+          "id": "altomedioevo",
+          "title": "Brescia",
+          "title2": "Los itinerarios del comienzo de la Edad Media",
+          "subtitle": "Un auténtico ducado lombardo",
+          "img-src": "brescia_it_altomedioevo.jpg",
+          "img-alt": "Los itinerarios históricos - Itinerari alto medievali - Maddalena Carnaghi - La mia guida di Brescia",
+          "img-title": "Los itinerarios históricos - Itinerari alto medievali - Maddalena Carnaghi - La mia guida di Brescia",
+          "itinerary-duration": "1 hora y media",
+          "itinerary-type": "Apasionados del arte medieval, personas con curiosidad por descubrir los orígenes de la región y cualquiera que quiera desmentir el mito de los \"bárbaros\" invasores descubriendo la refinada cultura longobarda.",
+          "itinerary-content": "El recorrido principal se realiza dentro de la sección longobarda del Museo de Santa Giulia. Un extra para tu visita: Si dispones de un poco más de tiempo, podemos ampliar el itinerario y terminar en la Piazza Vittoria, el lugar histórico donde se alzaba la antigua Curia Ducis.",
+          "itinerary-description": "Partiendo de las tumbas medievales, exploraremos el fascinante origen de la población longobarda. Reconstruiremos su gran epopeya migratoria: el viaje que comenzó en Escania (Escandinavia), su asentamiento en Panonia y el histórico cruce de los Alpes Julianos. Durante este recorrido: Descubriremos sus costumbres: A través de las piezas de los ajuares funerarios, analizaremos el día a día, las tradiciones y los mitos de este pueblo. Orfebrería y epigrafía: Admiraremos sus icónicos artefactos metálicos y descifraremos las inscripciones grabadas en las láminas de oro. La joya del recorrido: Entraremos en la increíble Iglesia de San Salvatore. Comprenderemos su evolución arquitectónica, el motivo de su fundación y la riqueza de sus aparatos decorativos. Un tesoro imperdible: Como broche de oro, contemplaremos la célebre Cruz de Desiderio, una obra cumbre de la orfebrería (de época carolingia) que te dejará sin aliento.",
+          "itinerary-warning": "Se recomienda reservar la entrada al Museo con antelación. La reserva es obligatoria para grupos. Reserva tus entradas aquí:",
+          "itinerary-warning-link": "https://www.ticketlandia.com/m/fondazione-brescia-musei",
+          "itinerary-warning-link-text": "Ticket Fondazione Brescia Musei",
+          "itinerary-link": "mailto:lamiaguidadibrescia@proton.me?subject=Prenota_Brescia-Itinerari_alto_medievali",
+          "itinerary-link-text": "Reserva Brescia - Los itinerarios del comienzo de la Edad Media"
+        },
+        "bassomedioevo.yaml": {
+          "id": "bassomedioevo",
+          "title": "Brescia",
+          "title2": "Itinerario tardomedieval",
+          "subtitle": "¡No hay nada más románico que esto!",
+          "img-src": "brescia_it_bassomedioevo.jpg",
+          "img-alt": "Itinerarios históricos - Itinerario tardomedieval - Maddalena Carnaghi - La mia guida di Brescia",
+          "img-title": "Itinerarios históricos - Itinerario tardomedieval - Maddalena Carnaghi - La mia guida di Brescia",
+          "itinerary-duration": "1h y media",
+          "itinerary-type": "Apasionados de la historia medieval y personas curiosas que quieran descubrir los secretos, leyendas y la arquitectura de la Brescia de la Edad Media.",
+          "itinerary-monument": "Pasearemos por el corazón del casco antiguo de la ciudad para descubrir la historia y los misterios que esconden las fachadas de sus edificios más emblemáticos: Santa Maria in Solario: El monasterio que custodia tesoros medievales. La Torre d'Ercole: Testigo de las antiguas murallas y fortificaciones. La Chiesa di San Marco: Un rincón medieval con encanto. Il Broletto: El palacio público más antiguo de la región, corazón del poder comunal. El Duomo Vecchio: La fascinante catedral románica de planta circular (Catedral Vieja). San Faustino in Riposo: Una pequeña joya románica escondida.",
+          "itinerary-content": "La visita guiada tiene lugar en el casco antiguo de la ciudad. Se analizarán los siguientes edificios (externos): Santa María en Solario, la Torre d'Ercole, la Chiesa di San Marco, Il Broletto, el Duomo Vecchio y San Faustino in Riposo",
+          "itinerary-description": "Comenzaremos nuestro viaje en la Piazza Tebaldo Brusato, el rincón perfecto para comprender el concepto de plaza en la Edad Media y su relación con las antiguas murallas de la ciudad. A lo largo de esta ruta medieval descubriremos: La vida monástica: Analizaremos la estructura del imponente Monasterio de Santa Giulia, conociendo la función de sus claustros y del antiguo xenodochium (el hospital para peregrinos). Arquitectura civil: Pasearemos contemplando las fachadas de las casas que aún conservan su fisonomía y estructura medieval auténtica. El corazón de la Brescia medieval: Llegaremos a la Piazza Paolo VI, donde se alzan el palacio del Broletto (antigua sede del gobierno municipal) y el Duomo Vecchio, la fascinante catedral románica dedicada a Santa María Mayor. Una joya oculta: Admiraremos la singular Iglesia de San Faustino in Riposo, famosa por su rarísimo y espectacular tejado troncocónico.",
+          "itinerary-link": "mailto:lamiaguidadibrescia@proton.me?subject=Reserva_Brescia-Itinerari_basso_medievali",
+          "itinerary-link-text": "Reserva Brescia - Itinerario tardomedieval"
+        },
+        "description.txt": "",
+        "icon": "building-columns",
+        "itineraristorici.yaml": {
+          "id": "itineraristorici",
+          "subtitles": [
+            {
+              "subtitle-title": "Exploración para todos los gustos y épocas",
+              "subtitle-smallfont1": "Brescia, mi ciudad, te espera con un sinfín de historias por descubrir. Acompáñame en mis recorridos de medio día o de día completo:",
+              "subtitle-smallfont2": "Itinerarios históricos: paseemos juntos por el imponente Castillo y el corazón del centro de la ciudad.",
+              "subtitle-smallfont3": "Viajes en el tiempo: tours guiados por el Parque Arqueológico y el Museo de Santa Giulia."
+            }
+          ]
+        },
+        "menu": "Itinerarios históricos",
+        "nav": "7",
+        "pageTitle": "Itinerarios históricos",
+        "rinascimentale.yaml": {
+          "id": "rinascimentale",
+          "title": "Brescia",
+          "title2": "Itinerarios renacentistas",
+          "subtitle": "Entre los precursores de Caravaggio y la arquitectura veneciana",
+          "img-src": "brescia_it_rinascimentale.jpg",
+          "img-alt": "Itinerarios históricos - Itinerarios renacentistas - Maddalena Carnaghi - La mia guida di Brescia",
+          "img-title": "Itinerarios históricos - Itinerarios renacentistas - Maddalena Carnaghi - La mia guida di Brescia",
+          "itinerary-duration": "1h y media",
+          "itinerary-type": "¡Para todos! Tanto para quienes tienen un primer contacto con la ciudad como para amantes del arte que buscan descubrir joyas ocultas.",
+          "itinerary-content-opt1": "Opción 1: La Pinacoteca Tosio Martinengo: La mejor manera de sumergirse en la riqueza de la pintura lombarda y bresciana del siglo XVI a través de una colección artística de primer nivel.",
+          "itinerary-content-opt2": "Opción 2: Pintura y Arquitectura del Renacimiento: Un recorrido que combina la majestuosidad de la Piazza della Loggia con la riqueza pictórica del siglo XVI lombardo, a elegir entre la Iglesia de San Cristo (la \"Capilla Sixtina\" de Brescia) o la Capilla del Santísimo Sacramento en la Iglesia de San Giovanni Evangelista.",
+          "itinerary-content-opt3": "Opción 3: El Renacimiento Veneciano: Un itinerario centenario centrado en la huella de Venecia en la ciudad. Descubriremos los secretos arquitectónicos de la Piazza della Loggia, la espectacular fachada exterior de la Chiesa di Santa Maria dei Miracoli y el ábside del Duomo Vecchio.",
+          "itinerary-content-opt4": "Opción 4: La \"Tercera Vía\" del Siglo XVI: Una ruta exclusiva dedicada a los grandes maestros de la pintura bresciana (Moretto, Romanino y Savoldo). Incluye la Capilla del Santísimo Sacramento (San Giovanni), la Iglesia del Santissimo Corpo di Cristo, il Duomo Vecchio y la Colegiata de los Santos Nazaro y Celso, donde custodiaremos el célebre Políptico Averoldi de Tiziano.",
+          "itinerary-link": "mailto:lamiaguidadibrescia@proton.me?subject=Prenota_Brescia-Itinerari_rinascimentali",
+          "itinerary-link-text": "Reserva Brescia - Itinerarios renacentistas"
+        },
+        "risorgimento.yaml": {
+          "id": "risorgimento",
+          "title": "Brescia",
+          "title2": "Itinerario Resurgimiento",
+          "subtitle": "La Leonessa d'Italia, Baluarte de la lucha por la Unificación de Italia",
+          "img-src": "brescia_it_risorgimento.jpg",
+          "img-alt": "Itinerarios históricos - Itinerarios del Risorgimento - Maddalena Carnaghi - La mia guida di Brescia",
+          "img-title": "Itinerarios históricos - Itinerarios del Risorgimento - Maddalena Carnaghi - La mia guida di Brescia",
+          "itinerary-duration": "1h y media",
+          "itinerary-type": "Apasionados de la historia decimonónica, amantes de las gestas heroicas y cualquiera que quiera descubrir por qué Brescia se ganó el glorioso título de \"La Leona de Italia\".",
+          "itinerary-content": "Nos sumergiremos en una visita guiada dentro del Museo del Risorgimento Leonessa d’Italia (ubicado en el icónico Castillo de Brescia). A través de su moderna e interactiva colección, reviviremos los ideales, las batallas y el valor de los ciudadanos durante los célebres Diez Días de Brescia (Dieci Giornate) y el camino hacia la unificación italiana.",
+          "itinerary-description": "El Risorgimento explicado de forma clara, amena y rigurosa. En este recorrido no nos limitaremos a hablar de fechas y estrategias militares; viajaremos al pasado para conectar con las emociones, los miedos, las esperanzas e ideales di quienes vivieron en aquella época tan crucial. Una experiencia inmersiva para comprender la historia desde el lado más humano y vibrante de \"La Leona de Italia\".",
+          "itinerary-warning": "Se recomienda reservar para el Museo y es obligatorio si vais en grupo, en el siguiente enlace:",
+          "itinerary-warning-link": "https://www.ticketlandia.com/m/fondazione-brescia-musei",
+          "itinerary-warning-link-text": "Ticket Fondazione Brescia Musei",
+          "itinerary-link": "mailto:lamiaguidadibrescia@proton.me?subject=Prenota_Brescia-Itinerario_risorgimentale",
+          "itinerary-link-text": "Reserva Brescia - Itinerario Resurgimiento"
+        },
+        "romano.yaml": {
+          "id": "romano",
+          "title": "Brescia",
+          "title2": "Itinerarios romanos",
+          "subtitle": "de los galos a los romanos es un momento!",
+          "img-src": "brescia_it_romano.jpg",
+          "img-alt": "Itinerarios históricos - Itinerarios romanos - Maddalena Carnaghi - La mia guida di Brescia",
+          "img-title": "Itinerarios históricos - Itinerarios romanos - Maddalena Carnaghi - La mia guida di Brescia",
+          "itinerary-duration": "1h y media",
+          "itinerary-type": "Apasionados del arte romano y mentes curiosas que quieran descubrir cómo era la vida en la antigua Brixia, así como la fascinante evolución cultural entre celtas y romanos.",
+          "itinerary-content-opt1": "Opción 1: El Parque Arqueológico a fondo. Descubriremos el Parque Arqueológico de Brixia, incluyendo el interior de una celda del templo de la época republicana perfectamente conservada, la icónica Victoria Alada y el primitivo Museo Patrio.",
+          "itinerary-content-opt2": "Opción 2: Recorrido al aire libre (Sin entrada). Una ruta exterior ideal para pasear sin necesidad de entrada. Admiraremos el Pronao, el teatro romano, la columna del foro, la basílica, un cardo y los vestigios de las termas romanas.",
+          "itinerary-content-opt3": "Opción 3: El legado en Santa Giulia. Una inmersión guiada centrada exclusivamente en la impresionante sección romana del Museo de Santa Giulia.",
+          "itinerary-description": "Brixia, la capital de la Galia Cisalpina, se alió con Roma de forma temprana, lo que permitió una romanización pacífica y única a diferencia de otras tribus celtas. Gracias a esto, hoy podemos admirar frescos que datan del período republicano y seguir su evolución a lo largo de los siglos.",
+          "itinerary-monument": "Mosaicos espectaculares: Obras magníficamente conservadas que demuestran la increíble destreza de los artesanos locales. La vida en una Domus: Comprenderás cómo vivían las familias más ricas de la ciudad gracias al excelente estado de conservación de muros y pavimentos. Ingeniería romana: Veremos de cerca el hipocausto (el avanzado sistema de calefacción central) y la distribución y uso de las distintas estancias.",
+          "itinerary-warning": "Para garantizar la preservación de este magnífico yacimiento arqueológico, el acceso al Parque se realiza exclusivamente en grupos reducidos con turnos cada 20 minutos. Es imprescindible reservar las entradas con antelación, incluyendo la del guía (que es gratuita, pero obligatoria por cuestiones de aforo).",
+          "itinerary-warning-link": "https://www.ticketlandia.com/m/fondazione-brescia-musei",
+          "itinerary-warning-link-text": "Ticket Fondazione Brescia Musei",
+          "itinerary-link": "mailto:lamiaguidadibrescia@proton.me?subject=Prenota_Brescia-Itinerari_romani",
+          "itinerary-link-text": "Reserva Brescia - Itinerarios romanos"
+        },
+        "rsi.yaml": {
+          "id": "rsi",
+          "title": "Brescia",
+          "title2": "Itinerarios sobre los lugares del RSI y la Resistencia",
+          "subtitle": "Caminar por el pasado para dar un nuevo valor a nuestro vivir en el presente",
+          "img-src": "brescia_it_rsi.jpg",
+          "img-alt": "Itinerarios históricos - Itinerarios sobre los lugares de la RSI y la Resistencia - Maddalena Carnaghi - La mia guida di Brescia",
+          "img-title": "Itinerarios históricos - Itinerarios sobre los lugares de la RSI y la Resistencia - Maddalena Carnaghi - La mia guida di Brescia",
+          "itinerary-duration": "1h y media",
+          "itinerary-type": "¡Para todos! Especialmente para mentes curiosas, amantes de la historia contemporánea y quienes deseen descubrir los capítulos más profundos de la memoria histórica de Brescia.",
+          "itinerary-content-opt1": "Opción 1: Itinerario General de la Resistencia: Un recorrido completo para evocar los episodios más destacados donde nació la Resistencia. Caminaremos por los escenarios clave que conectan las acciones partisanas, los centros de poder de la RSI y los lugares de represión.",
+          "itinerary-content-opt2": "Opción 2: Los Lugares de Poder de la RSI: Una ruta centrada en la República Social Italiana en Brescia: los centros de mando, el espionaje, los lugares de detención y tortura, y el análisis de los personajes más destacados del régimen.",
+          "itinerary-content-opt3": "Opción 3: La Ruta Partisana y la Clandestinidad: Descubre el día a día de los partisanos a través de sus refugios, la organización de las brigadas, los ciclostilos (impresión de la prensa clandestina) y las redes de ayuda mutua, todo narrado a través de sus protagonistas.",
+          "itinerary-content-opt4": "Opción 4: Memoria de las Masacres e Injusticias: Un itinerario solemne dedicado a la persecución de la comunidad judía, las deportaciones, el papel del tribunal, la Loggetta y el UFI (Ufficio Informazioni), reviviendo los episodios más oscuros de la ocupación.",
+          "itinerary-content-opt5": "Opción 5: Las Mujeres de la Resistencia: Un emotivo recorrido monográfico dedicado exclusivamente al papel crucial, valiente y muchas veces silenciado de las mujeres en la lucha partisana de Brescia.",
+          "itinerary-link": "mailto:lamiaguidadibrescia@proton.me?subject=Prenota_Brescia-Itinerario_Repubblica_Sociale_Italiana_e_Resistenza",
+          "itinerary-link-text": "Reserva Brescia - Itinerarios sobre los lugares de la RSI y la Resistencia"
+        },
+        "settecentesco.yaml": {
+          "id": "settecentesco",
+          "title": "Brescia",
+          "title2": "El Grand Tour de bracete con Angelo Maria Querini",
+          "img-src": "brescia_it_settecentesco.jpg",
+          "img-alt": "Itinerarios históricos - Itinerarios del siglo XVIII - Maddalena Carnaghi - La mia guida di Brescia",
+          "img-title": "Itinerarios históricos - Itinerarios del siglo XVIII - Maddalena Carnaghi - La mia guida di Brescia",
+          "itinerary-duration": "1h y media",
+          "itinerary-type": "¡Para todos! Perfecto para quienes buscan un recorrido elegante, combinando arte, espiritualidad e historia local.",
+          "itinerary-content": "Un itinerario sofisticado por los espacios más refinados de la ciudad: La Nueva Catedral (Duomo Nuovo): Imprescindible en cualquier gran viaje histórico por Brescia. Arquitectura civil y encanto local: Admiraremos la fachada del Palazzo Chiappa y pasearemos por la encantadora Piazzetta Legnano, contemplando la Casa Vantini y la Iglesia de la Caridad. Joyas institucionales: Visitaremos el espectacular vestíbulo central de la Biblioteca Queriniana (itinerario principal, sujeto a horarios de apertura). Nota sobre el recorrido: En caso de que la biblioteca no esté accesible, adaptaremos la ruta visitando las magníficas escaleras del Convento de Santa Chiara o los claustros del Convento de los Santos Faustino y Giovita (bajo petición y disponibilidad de los espacios universitarios).",
+          "itinerary-warning": "Si eres amante del arte Rococó y realizas el tour en sábado o domingo, podemos gestionar la reserva para incluir el impresionante Ridotto del Teatro Grande, uno de los espacios más lujosos y fotogénicos de la ciudad. (Requiere reserva previa obligatoria).",
+          "itinerary-link": "mailto:lamiaguidadibrescia@proton.me?subject=Prenota_Brescia-Itinerario_settecentesco",
+          "itinerary-link-text": "Reserva Brescia - Itinerarios del siglo XVIII"
+        },
+        "tabTitle": "Itinerarios históricos - Maddalena Carnaghi - La mia guida di Brescia"
+      },
+      "itineraritema": {
+        "amore.yaml": {
+          "id": "amore",
+          "title": "Brescia",
+          "title2": "Amor en cada rincón",
+          "subtitle": "Episodios destacados de la historia de la ciudad a través de las vicisitudes amorosas de algunos protagonistas",
+          "img-src": "brescia_it_amore.jpg",
+          "img-alt": "Itinerarios temáticos - Amor en cada rincón - Maddalena Carnaghi - La mia guida di Brescia",
+          "img-title": "Itinerarios temáticos - Amor en cada rincón - Maddalena Carnaghi - La mia guida di Brescia",
+          "itinerary-type": "ideal para quienes desean descubrir el lado más humano de los personajes que forjaron nuestra historia y conocer las historias de amor que tuvieron a Brescia como escenario inolvidable.",
+          "itinerary-duration": "1 hora y 45 ideal para quienes desean descubrir el lado más humano de los personajes que forjaron nuestra historia y conocer las historias de amor que tuvieron a Brescia como escenario inolvidable.'",
+          "itinerary-content": "lugares que han sido escenario de amores, a menudo contrastados, entre algunos de los protagonistas de la historia de la ciudad. Desde la Alta Edad Media, pasando por el período de los señoríos, los amantes en el convento a finales del siglo XVII, la gran temporada de los salones del siglo XVIII, luego la novela que tiene por protagonista al héroe de los X Días y, para concluir, dos protagonistas del siglo XX en Brescia.",
+          "itinerary-description": "Descubriremos los rincones de la ciudad que fueron testigos de romances legendarios, a menudo marcados por el conflicto y el destino. Nuestro recorrido nos llevará desde los dramas de la Alta Edad Media y las intrigas del periodo de los Señoríos, hasta las historias de amantes furtivos en los conventos de finales del siglo XVII. Exploraremos la sofisticada atmósfera de los salones del siglo XVIII, donde el amor se mezclaba con la política, y reviviremos la novela real protagonizada por uno de los héroes de las Diez Jornadas de Brescia. Para finalizar, pondremos rostro a la pasión de dos grandes protagonistas del siglo XX bresciano. Un itinerario para redescubrir la historia de la ciudad a través del corazón de quienes la vivieron.",
+          "itinerary-link": "mailto:lamiaguidadibrescia@proton.me?subject=Prenota_Brescia-L'amore_in_ogni_angolo",
+          "itinerary-link-text": "Reserva Brescia - Amor en cada rincón"
+        },
+        "castello.yaml": {
+          "id": "castello",
+          "title": "Brescia",
+          "title2": "El castillo o El Halcón de Italia",
+          "subtitle": "Máxima defensa de la ciudad y control enemigo",
+          "img-src": "brescia_it_castello.jpg",
+          "img-alt": "Itinerarios temáticos - El castillo o El Halcón de Italia - Maddalena Carnaghi - La mia guida di Brescia",
+          "img-title": "Itinerarios temáticos - El castillo o El Halcón de Italia - Maddalena Carnaghi - La mia guida di Brescia",
+          "itinerary-duration": "2 horas",
+          "itinerary-type": "Qué visitamos: Todo el castillo, lo conoceremos a través de los puentes levadizos, la torre del homenaje, las cañoneras y los baluartes. Solo se planifican visitas al aire libre (sin entrar en los museos).",
+          "itinerary-monument": "Una fortaleza viva. ¡Es asombroso cuánto se puede aprender sobre defensa militar mientras disfrutas de un paseo único! Desde la entrada principal hasta el descenso por la Porta del Soccorso, descubriremos la función de cada baluarte y cómo la llegada de la pólvora transformó por completo la arquitectura defensiva. El punto culminante de la experiencia nos llevará a la parte más antigua de la fortaleza: la Torre de los Visconti, que oculta en su interior un corazón romano aún más remoto. El viaje continúa recorriendo las murallas para revivir los episodios más intensos de nuestra historia: desde el dramático saqueo francés de 1512 hasta la heroica resistencia de las Diez Jornadas de Brescia contra los austríacos en 1849. Entenderemos, sobre el terreno, por qué dominar el castillo significaba controlar el destino de toda la ciudad.",
+          "itinerary-description": "¡Es asombroso cuánto se puede aprender sobre defensa militar mientras disfrutas de un paseo único! Desde la entrada principal hasta el descenso por la Porta del Soccorso, descubriremos la función de cada baluarte y cómo la llegada de la pólvora transformó por completo la arquitectura defensiva.El punto culminante de la experiencia nos llevará a la parte más antigua de la fortaleza: la Torre de los Visconti, que oculta en su interior un corazón romano aún más remoto. El viaje continúa recorriendo las murallas para revivir los episodios más intensos de nuestra historia: desde el dramático saqueo francés de 1512 hasta la heroica resistencia de las Diez Jornadas de Brescia contra los austríacos en 1849. Entenderemos, sobre el terreno, por qué dominar el castillo significaba controlar el destino de toda la ciudad.",
+          "itinerary-link": "mailto:lamiaguidadibrescia@proton.me?subject=Prenota_Brescia-Il_castello",
+          "itinerary-link-text": "Reserva Brescia - El castillo",
+          "itinerary-warning": "La visita permite disfrutar de una de las mejores vistas panorámicas de Brescia mientras desvelamos los secretos de este coloso de piedra."
+        },
+        "description.txt": "",
+        "donne.yaml": {
+          "id": "donne",
+          "title": "Brescia",
+          "title2": "Brescia en femenino",
+          "subtitle": "Cuatro rutas para redescubrir los rostros de mujeres que la historia ha ocultado en nuestra ciudad.",
+          "img-src": "brescia_it_donne.jpg",
+          "img-alt": "Itinerarios temáticos - Los caminos sobre las mujeres - Maddalena Carnaghi - La mia guida di Brescia",
+          "img-title": "Itinerarios temáticos - Los caminos sobre las mujeres- Maddalena Carnaghi - La mia guida di Brescia",
+          "itinerary-duration": "1h y media",
+          "itinerary-type": "¡Todos!",
+          "itinerary-content-opt1": "Opción 1: Las voces femeninas del Museo de Santa Giulia: Un recorrido por el monasterio para descubrir la influencia y el legado de las mujeres que habitaron y dieron forma a este espacio sagrado.",
+          "itinerary-content-opt2": "Opción 2: Rostros y protagonistas femeninas en la Pinacoteca Tosio Martinengo: Una visita para redescubrir la colección a través de las mujeres representadas en sus lienzos y las historias que esconden sus rostros.",
+          "itinerary-content-opt3": "Opción 3: Las mujeres que se narran en la historia de Brescia: Un viaje a través del tiempo donde las propias protagonistas toman la palabra para contarnos la evolución de la ciudad desde su perspectiva.",
+          "itinerary-content-opt4": "Opción 4: Las heroínas de la Resistencia bresciana: Un itinerario dedicado a las mujeres que, con valentía y determinación, formaron parte activa de la lucha por la libertad en un momento crucial de la historia de Brescia y de Italia.",
+          "itinerary-description": null,
+          "itinerary-link": "mailto:lamiaguidadibrescia@proton.me?subject=Prenota_Brescia-I_percorsi_sulle_donne",
+          "itinerary-link-text": "Contacta conmigo para saber más"
+        },
+        "icon": "bullseye",
+        "itineraritema.yaml": {
+          "id": "itineraritema",
+          "title": "te espera una Brescia toda por descubrir",
+          "title2": null,
+          "subtitles": [
+            {
+              "subtitle-smallfont1": "¿Quieres descubrir los secretos de la ciudad o volver a ver sus monumentos de siempre con otros ojos? Te acompaño a explorar las colecciones y rincones de Brescia de una forma única."
+            }
+          ]
+        },
+        "menu": "Itinerarios temáticos",
+        "nav": "6",
+        "pageTitle": "Itinerarios temáticos",
+        "pinacoteca.yaml": {
+          "id": "pinacoteca",
+          "title": "Brescia",
+          "title2": "La Pinacoteca Tosio-Martinengo",
+          "subtitle": "Paseando por el palacio para descubrir las obras maestras",
+          "img-src": "brescia_it_pinacoteca.jpg",
+          "img-alt": "Itinerarios temáticos - La Pinacoteca Tosio-Martinengo - Maddalena Carnaghi - La mia guida di Brescia",
+          "img-title": "Itinerarios temáticos - La Pinacoteca Tosio-Martinengo - Maddalena Carnaghi - La mia guida di Brescia",
+          "itinerary-duration": "2 horas",
+          "itinerary-type": "Para todos y aún más para los aficionionados a la pintura.",
+          "itinerary-description": "Es sorprendente pensar que mientras la National Gallery de Londres exhibe con orgullo obras de nuestros maestros brescianos del siglo XVI, nosotros tenemos la suerte de custodiarlas en un espacio sencillamente superlativo. La profunda restauración y el nuevo acondicionamiento de 2018 han devuelto a la Pinacoteca su esplendor de casa señorial, optimizando el recorrido circular, la iluminación y la recuperación de sus magníficos techos. En este entorno noble y elegante, las paredes revestidas de terciopelo ofrecen una paleta de colores que dialoga armoniosamente con las pinturas, presentando una colección de un valor excepcional. El viaje comienza con el gran maestro Vincenzo Foppa y continúa con la delicada visión de dos joyas de un joven Rafael. El recorrido atraviesa el siglo XVI lombardo con las obras maestras de Romanino, Moretto, Lotto y Savoldo, se detiene ante el fascinante ciclo de Padernello de \"Il Pitocchetto\" y culmina, en una sucesión asombrosa, con el genio de Hayez y Canova.",
+          "itinerary-warning": "Se recomienda realizar la reserva con antelación para particulares y es obligatoria para grupos. Puede gestionar sus entradas en el siguiente enlace:",
+          "itinerary-warning-link": "https://www.ticketlandia.com/m/fondazione-brescia-musei",
+          "itinerary-warning-link-text": "Ticket Fondazione Brescia Musei",
+          "itinerary-link": "mailto:lamiaguidadibrescia@proton.me",
+          "itinerary-link-text": "Reserva Brescia - La Pinacoteca Tosio-Martinengo"
+        },
+        "tabTitle": "Itinerarios temáticos - Maddalena Carnaghi - La mia guida di Brescia"
+      },
+      "regalavisita": {
+        "buono.yaml": {
+          "id": "buono",
+          "subtitles": [
+            {
+              "subtitle-id": "0",
+              "subtitle-title": "Regala un cupón para mis visitas guiadas",
+              "subtitle-smallfont1": "El cupón mínimo corresponde a la participación en dos tours 18 euros (9 euros + 9 euros), pero también puedes regalar una visita exclusiva ¡Hablamolo!"
+            }
+          ]
+        },
+        "description.txt": "",
+        "icon": "gift",
+        "idee.yaml": {
+          "id": "ideas",
+          "subtitles": [
+            {
+              "subtitle-description": "Si no tienes una idea clara, ¡no te preocupes! ¡Escríbeme un correo electrónico diciéndome cuáles son tus deseos y te ayudaré a encontrar el regalo perfecto para ti"
+            }
+          ]
+        },
+        "itinerario.yaml": {
+          "id": "itinerario",
+          "subtitles": [
+            {
+              "subtitle-title": "¡Elige el itinerario ylisto!",
+              "subtitle-smallfont1": "Haz clic en el enlace de abajo y elige el itinerario que mejor se adapta a ti o a la persona a quien lo quieres regalar"
+            }
+          ],
+          "vlinks": [
+            {
+              "vlink-id": "0",
+              "vlink-link": "itinerariclassici",
+              "vlink-text": "los itinerarios <strong>clásicos</strong>"
+            },
+            {
+              "vlink-id": "1",
+              "vlink-link": "itinerarididattici",
+              "vlink-text": "los itinerarios <strong>educativos</strong>"
+            },
+            {
+              "vlink-id": "2",
+              "vlink-link": "itineraritema",
+              "vlink-text": "los itinerarios <strong>temáticos</strong>"
+            },
+            {
+              "vlink-id": "3",
+              "vlink-link": "itineraristorici",
+              "vlink-text": "los itinerarios <strong>históricos</strong>"
+            },
+            {
+              "vlink-id": "4",
+              "vlink-link": "itinerarilaghi",
+              "vlink-text": "los itinerarios <strong>de los lagos</strong>"
+            }
+          ]
+        },
+        "menu": "Regala una visita",
+        "nav": "11",
+        "pageTitle": "Regala una visita",
+        "scadenza.yaml": {
+          "id": "scadenza",
+          "subtitles": [
+            {
+              "subtitle-description": " ¡Los cupones no caducan aunque sea mejor no dejar pasar décadas!",
+              "subtitle-mail-link": "mailto:lamiaguidadibrescia@proton.me?subject=Contattami_per_regalare_una_visita",
+              "subtitle-mail-link-text": "¡Contactame para regalar una visita!"
+            }
+          ]
+        },
+        "tabTitle": "Regala una visita - Maddalena Carnaghi - La mia guida di Brescia"
+      }
+    }
   },
   "navbar": {
     "es": {
@@ -4657,7 +6983,7 @@
         "name": "home"
       },
       "2": {
-        "icon": "heart",
+        "icon": "heart-circle-check",
         "menu": "Una guía para ti",
         "name": "guidaperte"
       },
@@ -4720,7 +7046,7 @@
         "name": "home"
       },
       "2": {
-        "icon": "heart",
+        "icon": "heart-circle-check",
         "menu": "Una guida per te",
         "name": "guidaperte"
       },
@@ -4775,7 +7101,69 @@
         "name": "contatti"
       }
     },
-    "pl": {}
+    "pl": {},
+    "pt": {
+      "1": {
+        "icon": "house",
+        "menu": "Home",
+        "name": "home"
+      },
+      "2": {
+        "icon": "heart-circle-check",
+        "menu": "Una guía para ti",
+        "name": "guidaperte"
+      },
+      "3": {
+        "icon": "calendar",
+        "menu": "El calendario",
+        "name": "calendario"
+      },
+      "4": {
+        "icon": "landmark-dome",
+        "menu": "Los itinerarios clásicos",
+        "name": "itinerariclassici"
+      },
+      "5": {
+        "icon": "graduation-cap",
+        "menu": "Itinerarios educativos",
+        "name": "itinerarididattici"
+      },
+      "6": {
+        "icon": "bullseye",
+        "menu": "Itinerarios temáticos",
+        "name": "itineraritema"
+      },
+      "7": {
+        "icon": "building-columns",
+        "menu": "Itinerarios históricos",
+        "name": "itineraristorici"
+      },
+      "8": {
+        "icon": "water",
+        "menu": "Lo itinerarios de los lagos",
+        "name": "itinerarilaghi"
+      },
+      "9": {
+        "icon": "highlighter",
+        "menu": "Visitas destacadas",
+        "name": "evidenza"
+      },
+      "10": {
+        "icon": "video",
+        "menu": "Descubrir Brescia",
+        "name": "dascoprire"
+      },
+      "11": {
+        "icon": "gift",
+        "menu": "Regala una visita",
+        "name": "regalavisita"
+      },
+      "12": {
+        "icon": "envelope-open-text",
+        "menu": "Contactos",
+        "name": "contatti"
+      }
+    }
   },
   "settings": {
     "logoImg": "/images/logo.png",
